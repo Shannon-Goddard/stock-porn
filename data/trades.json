@@ -4930,7 +4930,50 @@
         "sector_etf_change": null,
         "auto_note": "SEDG PUT | $+1.49 (+8.18%) | dollar_gainer_1 | Strike $19.5 exp 2026-12-04 (6DTE) | IV 96.5% | SPY +1.62% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-11-30 14:25:33 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "bullish",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [
+          "surge"
+        ],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "SolarEdge (SEDG) Stock Could Trade Below Fair Value On Cash Flow"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery",
+            "This Covered Call ETF Has Been Paying Income Since 2014, Six Years Before JEPI Existed",
+            "Bill Ackman Says the Stock Market Is \u201cPositioned for a Bull Run\u201d to Finish 2026",
+            "Palantir Went From Defense Contractor to AI Powerhouse. Here\u2019s What Early Investors Made",
+            "Jordi Visser Expects a \u201cV Bottom\u201d for Stocks, Not a Long Slump",
+            "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?",
+            "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street\u2019s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
+            "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+            "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
+            "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback \u2014 VZ, ANT, ADBE, TSLA In Focus"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
+            "Are we entering a bear market?",
+            "Michael Dell wants parents to claim their children's Trump account money \u2014 90% haven't",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery",
+            "Own D.R. Horton? You're Also Betting On Rates",
+            "Bernstein names top chip stocks to buy at a discount",
+            "What Did Autodesk's Quarter Change For Shareholders?",
+            "Was ATI Stock's Rise Hiding In Plain Sight?",
+            "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
+            "Is One Cancer Drug Reason Enough To Own Exelixis?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
