@@ -5072,7 +5072,46 @@
         "sector_etf_change": null,
         "auto_note": "SEDG PUT | $+1.49 (+8.18%) | dollar_gainer_1 | Strike $19.5 exp 2026-12-04 (4DTE) | IV 106.2% | SPY +0.88% | No macro triggers"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-01 04:49:00 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  \u2014 ANT, NVDA, HOOD, BE In Focus",
+            "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027\u2014But How Reliable Are His Calls?",
+            "U.S. Stock Futures Build on Last Week\u2019s Tech Recovery; All Eyes on Huang\u2019s Congressional Hearings",
+            "Costco Just Paid Another Special Dividend. Here\u2019s What a $1,000 Investment 20 Years Ago Would Be Worth",
+            "Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
+            "Can Qualcomm Keep Paying More Than It Brings In?",
+            "4 Utility Dividend Stocks That Lagged in 2026 Still Pay Dependable Passive Income",
+            "Pre-Markets Up Ahead of \"Jobs Week\" Data",
+            "Jim Cramer Says Stocks May Have Hit a Turning Point on Friday",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery"
+          ],
+          "spx": [
+            "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+            "Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
+            "Cyber Monday and the fight inside the White House over Nvidia",
+            "Michael Dell wants parents to claim their children's Trump account money \u2014 90% haven't",
+            "Are we entering a bear market?",
+            "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+            "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+            "Long-term bonds: A safer bet than the S&P 500 if inflation eases?",
+            "The Market Just Gave Up All of Its Gains From This Year. Is a Market Crash Around the Corner?",
+            "The Stock Market Had Its Best Week Since April 2025. History Says What Comes Next."
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -5118,7 +5157,46 @@
         "sector_etf_change": null,
         "auto_note": "AMBA CALL | $-8.79 (-19.77%) | dollar_loser_1 | Strike $39.0 exp 2026-12-04 (4DTE) | IV 90.0% | SPY +0.88% | No macro triggers"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-01 04:49:00 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  \u2014 ANT, NVDA, HOOD, BE In Focus",
+            "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027\u2014But How Reliable Are His Calls?",
+            "U.S. Stock Futures Build on Last Week\u2019s Tech Recovery; All Eyes on Huang\u2019s Congressional Hearings",
+            "Costco Just Paid Another Special Dividend. Here\u2019s What a $1,000 Investment 20 Years Ago Would Be Worth",
+            "Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
+            "Can Qualcomm Keep Paying More Than It Brings In?",
+            "4 Utility Dividend Stocks That Lagged in 2026 Still Pay Dependable Passive Income",
+            "Pre-Markets Up Ahead of \"Jobs Week\" Data",
+            "Jim Cramer Says Stocks May Have Hit a Turning Point on Friday",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery"
+          ],
+          "spx": [
+            "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+            "Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
+            "Cyber Monday and the fight inside the White House over Nvidia",
+            "Michael Dell wants parents to claim their children's Trump account money \u2014 90% haven't",
+            "Are we entering a bear market?",
+            "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+            "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+            "Long-term bonds: A safer bet than the S&P 500 if inflation eases?",
+            "The Market Just Gave Up All of Its Gains From This Year. Is a Market Crash Around the Corner?",
+            "The Stock Market Had Its Best Week Since April 2025. History Says What Comes Next."
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
