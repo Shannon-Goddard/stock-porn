@@ -5305,6 +5305,119 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 59,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-01",
+        "time": "15:55 PST",
+        "ticker": "COHR",
+        "name": "COHERENT CORP COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 230.0,
+        "expiration": "2026-12-04",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 242.64,
+        "premium": 1.0,
+        "cost": 100.0,
+        "bid": 0.7,
+        "spread": 0.3,
+        "iv_at_entry": 0.9756,
+        "otm_pct": 5.21,
+        "expected_move": {
+          "one_sigma_pct": 8.84,
+          "upper": 264.1,
+          "lower": 221.18,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 8.42,
+        "signal_dollar": 18.85,
+        "signal_first_appeared": "2026-12-01 09:11:58 UTC",
+        "spy_change": 0.81,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.724,
+        "volume_ratio": 0.87,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "COHR PUT | $+18.85 (+8.42%) | dollar_gainer_1 | Strike $230.0 exp 2026-12-04 (3DTE) | IV 97.6% | SPY +0.81% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 60,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-01",
+        "time": "15:55 PST",
+        "ticker": "LULU",
+        "name": "LULULEMON ATHLETICA INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 107.0,
+        "expiration": "2026-12-04",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 101.06,
+        "premium": 0.76,
+        "cost": 76.0,
+        "bid": 0.6,
+        "spread": 0.16,
+        "iv_at_entry": 0.4546,
+        "otm_pct": 5.88,
+        "expected_move": {
+          "one_sigma_pct": 4.12,
+          "upper": 105.23,
+          "lower": 96.89,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -6.43,
+        "signal_dollar": -6.95,
+        "signal_first_appeared": "2026-12-01 09:11:59 UTC",
+        "spy_change": 0.81,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.791,
+        "volume_ratio": 0.81,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "LULU CALL | $-6.95 (-6.43%) | dollar_loser_1 | Strike $107.0 exp 2026-12-04 (3DTE) | IV 45.5% | SPY +0.81% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    }
+  ],
+  "entry_log": [
+    {
+      "date": "2026-12-01",
+      "trades_entered": [
+        59,
+        60
+      ],
+      "skipped": [
+        {
+          "ticker": "STX",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
     }
   ]
 }

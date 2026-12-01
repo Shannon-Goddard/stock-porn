@@ -810,5 +810,27 @@
     "subtitle": "AMBA closed at $35.68 on 2026-11-30, ranking dollar_loser_1 with -19.77% ($-8.79). Strike $39.0 CALL exp 2026-12-04 (4DTE). IV at entry: 90.0%. Cost: $90.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.3214 (stock open $35.64) at 2026-11-30 09:30:00-05:00. P&L: $-57.86. Left on table: $+22.28. Stock opened against thesis (-0.11%). Contract OTM at open, premium decayed.",
     "pnl": -57.86,
     "won": false
+  },
+  {
+    "id": 59,
+    "date": "2026-12-01",
+    "ticker": "COHR",
+    "type": "PUT",
+    "trade_id": 59,
+    "title": "COHR PUT \u2014 2026-12-01",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 60,
+    "date": "2026-12-01",
+    "ticker": "LULU",
+    "type": "CALL",
+    "trade_id": 60,
+    "title": "LULU CALL \u2014 2026-12-01",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
