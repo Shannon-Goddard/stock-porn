@@ -9,8 +9,8 @@
       4
     ]
   },
-  "balance": -3040.07,
-  "clean_balance": -2913.33,
+  "balance": -3104.95,
+  "clean_balance": -2978.21,
   "starting_balance": 0.0,
   "first_trade_date": "2026-08-24",
   "trades": [
@@ -5034,7 +5034,7 @@
     },
     {
       "id": 57,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-11-30",
         "time": "15:55 PST",
@@ -5112,14 +5112,66 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-11-30",
+        "time": "2026-11-30 09:30:00-05:00",
+        "stock_open_price": 20.947,
+        "sell_option_price": 0.3498,
+        "sell_contract_value": 34.98,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "against_thesis",
+        "gap_pct": 6.33,
+        "pnl": -7.02
+      },
+      "fomo": {
+        "sell_contract_value": 34.98,
+        "sell_pnl": -7.02,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.027364,
+        "day_high": {
+          "stock_price": 21.4399,
+          "time": "2026-11-30 09:45:00-05:00",
+          "bs_contract_value": 24.34,
+          "theoretical_pnl": -17.66
+        },
+        "day_low": {
+          "stock_price": 20.58,
+          "time": "2026-11-30 09:30:00-05:00",
+          "bs_contract_value": 44.75,
+          "theoretical_pnl": 2.75
+        },
+        "best_case": {
+          "value": 44.75,
+          "pnl": 2.75,
+          "time": "2026-11-30 09:30:00-05:00"
+        },
+        "worst_case": {
+          "value": 24.34,
+          "pnl": -17.66,
+          "time": "2026-11-30 09:45:00-05:00"
+        },
+        "left_on_table": 9.77,
+        "theta_note": "4DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-01 04:52:11 UTC",
+        "outcome": "loss",
+        "pnl": -7.02,
+        "primary_reason": "Stock opened against thesis (+6.33%). Contract OTM at open, premium decayed.",
+        "factors": [
+          "gap_opposed_thesis (+6.33%)",
+          "strike_inside_expected_move",
+          "news_decision_sell_correct",
+          "left_on_table: $+9.77 (+23.3% of cost)",
+          "spy_day: +0.88%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     },
     {
       "id": 58,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-11-30",
         "time": "15:55 PST",
@@ -5197,9 +5249,61 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-11-30",
+        "time": "2026-11-30 09:30:00-05:00",
+        "stock_open_price": 35.64,
+        "sell_option_price": 0.3214,
+        "sell_contract_value": 32.14,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "against_thesis",
+        "gap_pct": -0.11,
+        "pnl": -57.86
+      },
+      "fomo": {
+        "sell_contract_value": 32.14,
+        "sell_pnl": -57.86,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.029137,
+        "day_high": {
+          "stock_price": 36.6684,
+          "time": "2026-11-30 09:59:00-05:00",
+          "bs_contract_value": 54.42,
+          "theoretical_pnl": -35.58
+        },
+        "day_low": {
+          "stock_price": 35.0,
+          "time": "2026-11-30 09:42:00-05:00",
+          "bs_contract_value": 21.67,
+          "theoretical_pnl": -68.33
+        },
+        "best_case": {
+          "value": 54.42,
+          "pnl": -35.58,
+          "time": "2026-11-30 09:59:00-05:00"
+        },
+        "worst_case": {
+          "value": 21.67,
+          "pnl": -68.33,
+          "time": "2026-11-30 09:42:00-05:00"
+        },
+        "left_on_table": 22.28,
+        "theta_note": "4DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-01 04:52:11 UTC",
+        "outcome": "loss",
+        "pnl": -57.86,
+        "primary_reason": "Stock opened against thesis (-0.11%). Contract OTM at open, premium decayed.",
+        "factors": [
+          "gap_opposed_thesis (-0.11%)",
+          "strike_inside_expected_move",
+          "news_decision_sell_correct",
+          "left_on_table: $+22.28 (+24.8% of cost)",
+          "spy_day: +0.88%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     }
   ]
