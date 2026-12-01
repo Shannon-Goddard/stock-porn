@@ -238,28 +238,28 @@ def main():
     print(f"Top {TOP_N} dollar gainers: {[s['ticker'] for s in dollar_gainers]}")
     print(f"Top {TOP_N} dollar losers:  {[s['ticker'] for s in dollar_losers]}")
 
-    # Filter top candidates to those with liquid options — prevents CGON-style no-contract entries
+    # Pre-check options liquidity on all dollar candidates — reorder so liquid ones come first
+    # paper_trade.py will walk the list in order and take the first one with a qualifying contract
     print("Checking options liquidity on top candidates...")
-    def liquid_filter(candidates):
-        out = []
+    def liquid_sort(candidates):
+        liquid, illiquid = [], []
         for s in candidates:
             if has_liquid_options(s['ticker'], s['price']):
-                out.append(s)
-                if len(out) == 1:  # only need #1 per list
-                    break
+                liquid.append(s)
             else:
-                print(f"  {s['ticker']} rejected — no liquid contract within budget")
-        return out
+                print(f"  {s['ticker']} — no liquid contract within budget (moved to back)")
+                illiquid.append(s)
+        return liquid + illiquid  # liquid candidates first, illiquid last as fallback
 
-    dollar_gainers_filtered = liquid_filter(dollar_gainers)
-    dollar_losers_filtered  = liquid_filter(dollar_losers)
+    dollar_gainers_sorted = liquid_sort(dollar_gainers)
+    dollar_losers_sorted  = liquid_sort(dollar_losers)
 
-    # Write signals.json
+    # Write signals.json — full sorted list so paper_trade.py can walk all candidates
     signals = {
         'topGainers':    top_gainers,
         'topLosers':     top_losers,
-        'dollarGainers': dollar_gainers_filtered if dollar_gainers_filtered else dollar_gainers,
-        'dollarLosers':  dollar_losers_filtered  if dollar_losers_filtered  else dollar_losers,
+        'dollarGainers': dollar_gainers_sorted,
+        'dollarLosers':  dollar_losers_sorted,
     }
 
     with open(SIGNALS_FILE, 'w', encoding='utf-8') as f:

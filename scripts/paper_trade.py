@@ -464,45 +464,51 @@ def main():
     # Select candidates:
     # Contract 1 — top dollar gainer → PUT  (fade the move — expect reversal overnight)
     # Contract 2 — top dollar loser  → CALL (fade the move — expect bounce overnight)
-    candidates = []
-    if signals.get('dollarGainers'):
-        candidates.append((signals['dollarGainers'][0], 'PUT', 'dollar_gainer_1'))
-    if signals.get('dollarLosers'):
-        candidates.append((signals['dollarLosers'][0], 'CALL', 'dollar_loser_1'))
+    # Walk the full list per side — take first candidate that gets a qualifying contract
+    gainer_candidates = [(s, 'PUT',  'dollar_gainer_1') for s in signals.get('dollarGainers', [])]
+    loser_candidates  = [(s, 'CALL', 'dollar_loser_1')  for s in signals.get('dollarLosers',  [])]
 
-    print(f"\nProcessing {len(candidates)} candidate(s)...")
+    print(f"\nProcessing candidates — {len(gainer_candidates)} gainer(s), {len(loser_candidates)} loser(s)...")
     new_trade_ids = []
-
-    for signal, option_type, rank_label in candidates:
-        trade_id = process_signal(
-            signal, option_type, rank_label, today, today_str,
-            spy_change, macro_active, macro_keywords, trades_data
-        )
-        if trade_id:
-            new_trade_ids.append(trade_id)
-            # Add blog skeleton entry
-            trade = next(t for t in trades_data['trades'] if t['id'] == trade_id)
-            blog.append(build_blog_entry(trade_id, trade['entry']))
-
-    # Log entry summary to metadata for front-end display
     skipped = []
-    for signal, option_type, rank_label in candidates:
-        tid = next((i for i in new_trade_ids
-                    if any(t['id'] == i and t['entry']['ticker'] == signal['ticker']
-                           for t in trades_data['trades'])), None)
-        if tid is None:
-            skipped.append({
-                'ticker':      signal['ticker'],
-                'type':        option_type,
-                'rank':        rank_label,
-                'reason':      'no qualifying contract (budget $100, 7d max expiry, OTM filter)'
-            })
-    metadata['paper_trade_entry'] = {
-        'date':          today_str,
+
+    for side_candidates in [gainer_candidates, loser_candidates]:
+        entered = False
+        for signal, option_type, rank_label in side_candidates:
+            trade_id = process_signal(
+                signal, option_type, rank_label, today, today_str,
+                spy_change, macro_active, macro_keywords, trades_data
+            )
+            if trade_id:
+                new_trade_ids.append(trade_id)
+                trade = next(t for t in trades_data['trades'] if t['id'] == trade_id)
+                blog.append(build_blog_entry(trade_id, trade['entry']))
+                entered = True
+                break  # got one for this side, move on
+            else:
+                skipped.append({
+                    'ticker': signal['ticker'],
+                    'type':   option_type,
+                    'rank':   rank_label,
+                    'reason': 'no qualifying contract (budget $100, 7d max expiry, OTM filter)'
+                })
+        if not entered:
+            side_label = 'dollar_gainer' if side_candidates is gainer_candidates else 'dollar_loser'
+            print(f"  No qualifying contract found on any {side_label} candidate")
+
+    # Log entry summary — metadata for front-end display (current day)
+    entry_log = {
+        'date':           today_str,
         'trades_entered': new_trade_ids,
         'skipped':        skipped
     }
+    metadata['paper_trade_entry'] = entry_log
     save_json(METADATA_FILE, metadata)
+
+    # Archive to trades_data for permanent history — never overwritten
+    if 'entry_log' not in trades_data:
+        trades_data['entry_log'] = []
+    trades_data['entry_log'].append(entry_log)
 
     if not new_trade_ids:
         print("\nNo trades entered today — no qualifying contracts found")
