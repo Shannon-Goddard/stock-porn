@@ -5638,6 +5638,72 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "trades_entered": [],
+      "skipped": [
+        {
+          "ticker": "ASTX",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "MRNA",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "IREX",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "DCI",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SNDQ",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "ALAB",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "NTAP",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "TSEM",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "CRDO",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "DNTH",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
     }
   ]
 }
