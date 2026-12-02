@@ -5348,7 +5348,63 @@
         "sector_etf_change": null,
         "auto_note": "COHR PUT | $+18.85 (+8.42%) | dollar_gainer_1 | Strike $230.0 exp 2026-12-04 (3DTE) | IV 97.6% | SPY +0.81% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-02 12:32:43 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "revenue growth",
+          "surge"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "revenue growth": null,
+          "surge": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "AXTI Ramps Up InP Capacity: Can It Fuel Sustained Revenue Growth?",
+            "MRVL Surges 60.2% in a Year: Should You Buy, Sell or Hold the Stock?",
+            "Here's How Much a $1000 Investment in Coherent Made 10 Years Ago Would Be Worth Today",
+            "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today\u2019s Market",
+            "Top Analyst Reports for Tesla, GE Vernova & Vertex",
+            "Coherent (COHR) Stock Looks About Right On Fresh AI Optics News",
+            "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound",
+            "Coherent Cascaded 40% Lower Over 6 Months: This Massive Bank Predicts 96% Gains From Here",
+            "Own Coherent Stock? Brace For Marvell's Report Day",
+            "Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock"
+          ],
+          "spy": [
+            "Is Jensen Huang Nvidia's biggest risk?",
+            "There\u2019s a Time to Hedge. Now Isn\u2019t It.",
+            "Stock Market: Will S&P 500 Open Up or Down Today?",
+            "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+            "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
+            "Two 62-Year-Olds Will Retire With $800,000 Each. One Will Collect About $2,100 a Month and the Other More Than Twice That. Three Funds Explain the Gap",
+            "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
+            "Morgan Stanley\u2019s Mike Wilson Says the Stock Market Correction Is Over",
+            "Here\u2019s What Happened to $1,000 Invested in Lowe\u2019s Before the 2008 Housing Crash",
+            "Fundstrat\u2019s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500"
+          ],
+          "spx": [
+            "Wall Street just got a December start that's 11 for 11: Chart of the Day",
+            "Is Jensen Huang Nvidia's biggest risk?",
+            "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+            "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure",
+            "S&P 500 Sell-Off: History Says This Is the Best Move Investors Can Make Right Now",
+            "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+            "Warren Buffett Leaves a Six-Decade Lesson in Compounding",
+            "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
+            "The S&P 500 Has Risen in December More Than 70% of the Time. What 2026 Could Have in Store.",
+            "Here's How Many Shares of VOO You'd Need to Match the Average Social Security Check"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -5396,7 +5452,63 @@
         "sector_etf_change": null,
         "auto_note": "LULU CALL | $-6.95 (-6.43%) | dollar_loser_1 | Strike $107.0 exp 2026-12-04 (3DTE) | IV 45.5% | SPY +0.81% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-02 12:32:43 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bearish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "concern",
+          "weak"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bearish ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {
+          "concern": null,
+          "weak": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Is Jensen Huang Nvidia's biggest risk?",
+            "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.",
+            "Lululemon faces subdued Q3 outlook as UBS warns of further US sales weakness",
+            "What Pushed Lululemon Stock Lower?",
+            "Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns",
+            "Cyber Monday was the biggest online shopping day of all time. Here's why.",
+            "Lululemon has a brand problem. Its billionaire founder Chip Wilson just made it a whole lot worse.",
+            "Lululemon can't fire its founder as 'Thai brides' backlash grows",
+            "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+            "Lululemon Was the S&P 500\u2019s Worst Stock Monday. Buy the Dip Before Dec. 8 Earnings?"
+          ],
+          "spy": [
+            "Is Jensen Huang Nvidia's biggest risk?",
+            "There\u2019s a Time to Hedge. Now Isn\u2019t It.",
+            "Stock Market: Will S&P 500 Open Up or Down Today?",
+            "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+            "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
+            "Two 62-Year-Olds Will Retire With $800,000 Each. One Will Collect About $2,100 a Month and the Other More Than Twice That. Three Funds Explain the Gap",
+            "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
+            "Morgan Stanley\u2019s Mike Wilson Says the Stock Market Correction Is Over",
+            "Here\u2019s What Happened to $1,000 Invested in Lowe\u2019s Before the 2008 Housing Crash",
+            "Fundstrat\u2019s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500"
+          ],
+          "spx": [
+            "Wall Street just got a December start that's 11 for 11: Chart of the Day",
+            "Is Jensen Huang Nvidia's biggest risk?",
+            "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+            "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure",
+            "S&P 500 Sell-Off: History Says This Is the Best Move Investors Can Make Right Now",
+            "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+            "Warren Buffett Leaves a Six-Decade Lesson in Compounding",
+            "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
+            "The S&P 500 Has Risen in December More Than 70% of the Time. What 2026 Could Have in Store.",
+            "Here's How Many Shares of VOO You'd Need to Match the Average Social Security Check"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
