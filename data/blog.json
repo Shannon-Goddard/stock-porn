@@ -817,10 +817,13 @@
     "ticker": "COHR",
     "type": "PUT",
     "trade_id": 59,
-    "title": "COHR PUT \u2014 2026-12-01",
+    "title": "COHR PUT \u2014 2026-12-01: Made $97.56",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "COHR closed at $242.64 on 2026-12-01, ranking dollar_gainer_1 with +8.42% ($+18.85). Strike $230.0 PUT exp 2026-12-04 (3DTE). IV at entry: 97.6%. Cost: $100.00. News scan: bullish \u2014 decision: sell. Sold at option value $1.9756 (stock open $249.84) at 2026-12-01 09:30:00-05:00. P&L: $+97.56. Left on table: $+72.78. Thesis confirmed. against_thesis. News: sell. P&L: $+97.56.",
+    "pnl": 97.56,
+    "won": true
   },
   {
     "id": 60,
@@ -828,9 +831,12 @@
     "ticker": "LULU",
     "type": "CALL",
     "trade_id": 60,
-    "title": "LULU CALL \u2014 2026-12-01",
+    "title": "LULU CALL \u2014 2026-12-01: Lost $65.27",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "LULU closed at $101.06 on 2026-12-01, ranking dollar_loser_1 with -6.43% ($-6.95). Strike $107.0 CALL exp 2026-12-04 (3DTE). IV at entry: 45.5%. Cost: $76.00. News scan: bearish \u2014 decision: sell. Sold at option value $0.1073 (stock open $100.27) at 2026-12-01 09:30:00-05:00. P&L: $-65.27. Left on table: $+14.18. Stock opened against thesis (-0.78%). Contract OTM at open, premium decayed.",
+    "pnl": -65.27,
+    "won": false
   }
 ]
