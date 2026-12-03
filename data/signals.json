@@ -1,310 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "ASTX",
-      "name": "Tradr 2X Long ASTS Daily ETF",
+      "ticker": "IONX",
+      "name": "TIDAL TRUST II DEF LON ION ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.13,
-      "changePct": 1157.07,
-      "changeDollar": 21.29,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 12.55,
+      "changePct": 37.01,
+      "changeDollar": 3.39,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "IREX",
-      "name": "Tradr 2X Long IREN Daily ETF",
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.19,
-      "changePct": 1103.35,
-      "changeDollar": 14.84,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 469.61,
+      "changePct": 16.07,
+      "changeDollar": 65.03,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "UMAC",
-      "name": "UNUSUAL MACHS INC COM SHS",
+      "ticker": "RGTI",
+      "name": "RIGETTI COMPUTING INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.7,
-      "changePct": 15.66,
-      "changeDollar": 1.72,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 11.98,
+      "changePct": 15.64,
+      "changeDollar": 1.62,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "SNDQ",
-      "name": "Tradr 2X Short SNDK Daily ETF",
+      "ticker": "OKTA",
+      "name": "OKTA INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 31.95,
-      "changePct": 13.66,
-      "changeDollar": 3.84,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 242.76,
+      "changePct": 15.41,
+      "changeDollar": 32.42,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "SMMT",
-      "name": "SUMMIT THERAPEUTICS INC COM",
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HLDGS INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 26.25,
-      "changePct": 11.8,
-      "changeDollar": 2.77,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 273.29,
+      "changePct": 14.23,
+      "changeDollar": 34.04,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "SOXS",
-      "name": "DIREXION SHARES ETF TRUST DAI SEM 3X ETF",
+      "ticker": "SAIL",
+      "name": "SAILPOINT INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 45.03,
-      "changePct": 8.56,
-      "changeDollar": 3.55,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 26.35,
+      "changePct": 12.9,
+      "changeDollar": 3.01,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "DCI",
-      "name": "DONALDSON INC COM",
+      "ticker": "BUG",
+      "name": "GLOBAL X FDS CYBRSCURTY ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 92.15,
-      "changePct": 7.77,
-      "changeDollar": 6.64,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 56.76,
+      "changePct": 11.51,
+      "changeDollar": 5.86,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "MRNA",
-      "name": "MODERNA INC COM",
+      "ticker": "SKUU",
+      "name": "GRANITESHARES ETF TR 2X LNG SK HYNIX",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 256.76,
-      "changePct": 7.64,
-      "changeDollar": 18.23,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 13.22,
+      "changePct": 10.63,
+      "changeDollar": 1.27,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "CLMT",
-      "name": "CALUMET INC COM",
+      "ticker": "MULL",
+      "name": "GRANITESHARES ETF TR 2X LO MU DA ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 31.13,
-      "changePct": 7.01,
-      "changeDollar": 2.04,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 10.07,
+      "changePct": 9.34,
+      "changeDollar": 0.86,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "NVDQ",
-      "name": "T-Rex 2X Inverse NVIDIA Daily Target ETF",
+      "ticker": "AKAM",
+      "name": "AKAMAI TECHNOLOGIES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.13,
-      "changePct": 6.97,
-      "changeDollar": 0.66,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 103.8,
+      "changePct": 9.3,
+      "changeDollar": 8.83,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "M",
-      "name": "MACYS INC COM",
+      "ticker": "BBW",
+      "name": "BUILD-A-BEAR WORKSHOP INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 21.45,
-      "changePct": -13.44,
-      "changeDollar": -3.33,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 17.31,
+      "changePct": -35.6,
+      "changeDollar": -9.57,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "ALAB",
-      "name": "ASTERA LABS INC COM",
+      "ticker": "MSTR",
+      "name": "STRATEGY INC CL A NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 199.19,
-      "changePct": -11.99,
-      "changeDollar": -27.14,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 73.15,
+      "changePct": -12.89,
+      "changeDollar": -10.82,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "SOXL",
-      "name": "DIREXION SHARES ETF TRUST DAI SEM BUL ETF",
+      "ticker": "BITO",
+      "name": "PROSHARES TR BITCOIN ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 41.91,
+      "price": 14.34,
+      "changePct": -9.07,
+      "changeDollar": -1.43,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
+    },
+    {
+      "ticker": "BTC",
+      "name": "GRAYSCALE BITCOIN MINI TR ETF SHS NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 23.95,
+      "changePct": -9.04,
+      "changeDollar": -2.38,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
+    },
+    {
+      "ticker": "CGON",
+      "name": "CG ONCOLOGY INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 85.53,
+      "changePct": -8.72,
+      "changeDollar": -8.17,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
+    },
+    {
+      "ticker": "CBIO",
+      "name": "CRESCENT BIOPHARMA INC. COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 24.3,
       "changePct": -8.23,
-      "changeDollar": -3.76,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "changeDollar": -2.18,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "ARE",
-      "name": "ALEXANDRIA REAL ESTATE EQ INC COM",
+      "ticker": "NCNO",
+      "name": "NCINO INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 40.42,
-      "changePct": -8.03,
-      "changeDollar": -3.53,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 19.3,
+      "changePct": -6.04,
+      "changeDollar": -1.24,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "CRDO",
-      "name": "CREDO TECHNOLOGY GROUP HOLDING ORDINARY SHARES",
+      "ticker": "ROBN",
+      "name": "T-Rex 2X Long HOOD Daily Target ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 108.48,
-      "changePct": -7.3,
-      "changeDollar": -8.54,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 12.16,
+      "changePct": -5.96,
+      "changeDollar": -0.77,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "NVDL",
-      "name": "GRANITESHARES ETF TR 2X LONG NVDA ETF",
+      "ticker": "GDDY",
+      "name": "GODADDY INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 13.84,
-      "changePct": -7.11,
-      "changeDollar": -1.06,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 98.12,
+      "changePct": -5.01,
+      "changeDollar": -5.18,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "TSEM",
-      "name": "TOWER SEMICONDUCTOR LTD SHS NEW",
+      "ticker": "NVDU",
+      "name": "DIREXION SHARES ETF TRUST DLY NVDA BULL 2X",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 138.0,
-      "changePct": -7.03,
-      "changeDollar": -10.43,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
-    },
-    {
-      "ticker": "AXTI",
-      "name": "AXT INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 37.37,
-      "changePct": -6.65,
-      "changeDollar": -2.66,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
-    },
-    {
-      "ticker": "DNTH",
-      "name": "DIANTHUS THERAPEUTICS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 91.84,
-      "changePct": -6.6,
-      "changeDollar": -6.49,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
-    },
-    {
-      "ticker": "NTAP",
-      "name": "NETAPP INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 168.59,
-      "changePct": -6.2,
-      "changeDollar": -11.15,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 52.99,
+      "changePct": -4.93,
+      "changeDollar": -2.75,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "ASTX",
-      "name": "Tradr 2X Long ASTS Daily ETF",
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.13,
-      "changePct": 1157.07,
-      "changeDollar": 21.29,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 469.61,
+      "changePct": 16.07,
+      "changeDollar": 65.03,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "MRNA",
-      "name": "MODERNA INC COM",
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HLDGS INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 256.76,
-      "changePct": 7.64,
-      "changeDollar": 18.23,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 273.29,
+      "changePct": 14.23,
+      "changeDollar": 34.04,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "IREX",
-      "name": "Tradr 2X Long IREN Daily ETF",
+      "ticker": "OKTA",
+      "name": "OKTA INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.19,
-      "changePct": 1103.35,
-      "changeDollar": 14.84,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 242.76,
+      "changePct": 15.41,
+      "changeDollar": 32.42,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "DCI",
-      "name": "DONALDSON INC COM",
+      "ticker": "AKAM",
+      "name": "AKAMAI TECHNOLOGIES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 92.15,
-      "changePct": 7.77,
-      "changeDollar": 6.64,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 103.8,
+      "changePct": 9.3,
+      "changeDollar": 8.83,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "SNDQ",
-      "name": "Tradr 2X Short SNDK Daily ETF",
+      "ticker": "BUG",
+      "name": "GLOBAL X FDS CYBRSCURTY ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 31.95,
-      "changePct": 13.66,
-      "changeDollar": 3.84,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 56.76,
+      "changePct": 11.51,
+      "changeDollar": 5.86,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "ALAB",
-      "name": "ASTERA LABS INC COM",
+      "ticker": "MSTR",
+      "name": "STRATEGY INC CL A NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 199.19,
-      "changePct": -11.99,
-      "changeDollar": -27.14,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 73.15,
+      "changePct": -12.89,
+      "changeDollar": -10.82,
+      "signal_first_appeared": "2026-12-03 15:48:29 UTC"
     },
     {
-      "ticker": "NTAP",
-      "name": "NETAPP INC COM",
+      "ticker": "BBW",
+      "name": "BUILD-A-BEAR WORKSHOP INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 168.59,
-      "changePct": -6.2,
-      "changeDollar": -11.15,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 17.31,
+      "changePct": -35.6,
+      "changeDollar": -9.57,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "TSEM",
-      "name": "TOWER SEMICONDUCTOR LTD SHS NEW",
+      "ticker": "CGON",
+      "name": "CG ONCOLOGY INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 138.0,
-      "changePct": -7.03,
-      "changeDollar": -10.43,
-      "signal_first_appeared": "2026-12-02 15:54:11 UTC"
+      "price": 85.53,
+      "changePct": -8.72,
+      "changeDollar": -8.17,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "CRDO",
-      "name": "CREDO TECHNOLOGY GROUP HOLDING ORDINARY SHARES",
+      "ticker": "GDDY",
+      "name": "GODADDY INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 108.48,
-      "changePct": -7.3,
-      "changeDollar": -8.54,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 98.12,
+      "changePct": -5.01,
+      "changeDollar": -5.18,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     },
     {
-      "ticker": "DNTH",
-      "name": "DIANTHUS THERAPEUTICS INC COM",
+      "ticker": "NVDU",
+      "name": "DIREXION SHARES ETF TRUST DLY NVDA BULL 2X",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 91.84,
-      "changePct": -6.6,
-      "changeDollar": -6.49,
-      "signal_first_appeared": "2026-12-02 15:54:10 UTC"
+      "price": 52.99,
+      "changePct": -4.93,
+      "changeDollar": -2.75,
+      "signal_first_appeared": "2026-12-03 15:48:28 UTC"
     }
   ]
 }
