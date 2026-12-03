@@ -838,5 +838,27 @@
     "subtitle": "LULU closed at $101.06 on 2026-12-01, ranking dollar_loser_1 with -6.43% ($-6.95). Strike $107.0 CALL exp 2026-12-04 (3DTE). IV at entry: 45.5%. Cost: $76.00. News scan: bearish \u2014 decision: sell. Sold at option value $0.1073 (stock open $100.27) at 2026-12-01 09:30:00-05:00. P&L: $-65.27. Left on table: $+14.18. Stock opened against thesis (-0.78%). Contract OTM at open, premium decayed.",
     "pnl": -65.27,
     "won": false
+  },
+  {
+    "id": 61,
+    "date": "2026-12-03",
+    "ticker": "NET",
+    "type": "PUT",
+    "trade_id": 61,
+    "title": "NET PUT \u2014 2026-12-03",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 62,
+    "date": "2026-12-03",
+    "ticker": "DXCM",
+    "type": "CALL",
+    "trade_id": 62,
+    "title": "DXCM CALL \u2014 2026-12-03",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

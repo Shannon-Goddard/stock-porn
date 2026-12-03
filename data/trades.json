@@ -5621,6 +5621,102 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 61,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-03",
+        "time": "15:55 PST",
+        "ticker": "NET",
+        "name": "CLOUDFLARE INC CL A COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 345.0,
+        "expiration": "2026-12-04",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 378.7,
+        "premium": 0.99,
+        "cost": 99.0,
+        "bid": 0.49,
+        "spread": 0.5,
+        "iv_at_entry": 0.7637,
+        "otm_pct": 8.9,
+        "expected_move": {
+          "one_sigma_pct": 4.0,
+          "upper": 393.84,
+          "lower": 363.56,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 14.76,
+        "signal_dollar": 48.72,
+        "signal_first_appeared": "2026-12-03 20:24:06 UTC",
+        "spy_change": -0.02,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed"
+        ],
+        "iv_rank": 1.003,
+        "volume_ratio": 2.11,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "NET PUT | $+48.72 (+14.76%) | dollar_gainer_1 | Strike $345.0 exp 2026-12-04 (1DTE) | IV 76.4% | SPY -0.02% | MACRO: fed"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 62,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-03",
+        "time": "15:55 PST",
+        "ticker": "DXCM",
+        "name": "DEXCOM INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 75.0,
+        "expiration": "2026-12-04",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 72.04,
+        "premium": 0.55,
+        "cost": 55.0,
+        "bid": 0.15,
+        "spread": 0.4,
+        "iv_at_entry": 0.7451,
+        "otm_pct": 4.11,
+        "expected_move": {
+          "one_sigma_pct": 3.9,
+          "upper": 74.85,
+          "lower": 69.23,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -15.34,
+        "signal_dollar": -13.05,
+        "signal_first_appeared": "2026-12-03 20:24:06 UTC",
+        "spy_change": -0.02,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed"
+        ],
+        "iv_rank": 2.371,
+        "volume_ratio": 2.96,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "DXCM CALL | $-13.05 (-15.34%) | dollar_loser_1 | Strike $75.0 exp 2026-12-04 (1DTE) | IV 74.5% | SPY -0.02% | MACRO: fed"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -5770,6 +5866,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "trades_entered": [
+        61,
+        62
+      ],
+      "skipped": []
     }
   ]
 }
