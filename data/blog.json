@@ -845,10 +845,13 @@
     "ticker": "NET",
     "type": "PUT",
     "trade_id": 61,
-    "title": "NET PUT \u2014 2026-12-03",
+    "title": "NET PUT \u2014 2026-12-03: Lost $82.94",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "NET closed at $378.7 on 2026-12-03, ranking dollar_gainer_1 with +14.76% ($+48.72). Strike $345.0 PUT exp 2026-12-04 (1DTE). IV at entry: 76.4%. Cost: $99.00. News scan: bearish \u2014 decision: hold. Sold at option value $0.1606 (stock open $372.09) at 2026-12-03 09:39:00-05:00. P&L: $-82.94. Left on table: $+50.87. Strike outside 1sigma expected move \u2014 needed outsized gap that didn't materialize.",
+    "pnl": -82.94,
+    "won": false
   },
   {
     "id": 62,
@@ -856,9 +859,12 @@
     "ticker": "DXCM",
     "type": "CALL",
     "trade_id": 62,
-    "title": "DXCM CALL \u2014 2026-12-03",
+    "title": "DXCM CALL \u2014 2026-12-03: Lost $21.70",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "DXCM closed at $72.04 on 2026-12-03, ranking dollar_loser_1 with -15.34% ($-13.05). Strike $75.0 CALL exp 2026-12-04 (1DTE). IV at entry: 74.5%. Cost: $55.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.333 (stock open $72.625) at 2026-12-03 09:30:00-05:00. P&L: $-21.70. Left on table: $+37.32. Thesis did not play out. Gap: +0.81% (with_thesis). No single dominant factor.",
+    "pnl": -21.7,
+    "won": false
   }
 ]
