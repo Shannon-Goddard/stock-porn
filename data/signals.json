@@ -1,310 +1,130 @@
 {
   "topGainers": [
     {
-      "ticker": "AXTQ",
-      "name": "Tradr 2X Short AXTI Daily ETF",
+      "ticker": "OFG",
+      "name": "OFG BANCORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 29.01,
-      "changePct": 22.46,
-      "changeDollar": 5.32,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
+      "price": 45.67,
+      "changePct": 0.37,
+      "changeDollar": 0.17,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     },
     {
-      "ticker": "MSTZ",
-      "name": "T-Rex 2X Inverse MSTR Daily Target ETF",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.11,
-      "changePct": 18.66,
-      "changeDollar": 1.59,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
+      "price": 23.14,
+      "changePct": 0.17,
+      "changeDollar": 0.04,
+      "signal_first_appeared": "2026-12-05 02:11:54 UTC"
     },
     {
-      "ticker": "BV",
-      "name": "BRIGHTVIEW HLDGS INC COM",
+      "ticker": "TCBI",
+      "name": "TEXAS CAP BANCSHARES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.26,
-      "changePct": 9.5,
-      "changeDollar": 0.89,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "FTNT",
-      "name": "FORTINET INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 178.25,
-      "changePct": 8.31,
-      "changeDollar": 13.67,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "SQQQ",
-      "name": "PROSHARES TR ULTRAPRO SHORT",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 44.74,
-      "changePct": 8.07,
-      "changeDollar": 3.34,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "BBW",
-      "name": "BUILD-A-BEAR WORKSHOP INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 19.13,
-      "changePct": 7.41,
-      "changeDollar": 1.32,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "TYRA",
-      "name": "TYRA BIOSCIENCES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 26.91,
-      "changePct": 7.21,
-      "changeDollar": 1.81,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "VIXY",
-      "name": "ProShares VIX Short-Term Futures ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 19.6,
-      "changePct": 7.16,
-      "changeDollar": 1.31,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "ETON",
-      "name": "ETON PHARMACEUTICALS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 72.16,
-      "changePct": 6.92,
-      "changeDollar": 4.67,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "DFTX",
-      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 35.81,
-      "changePct": 6.83,
-      "changeDollar": 2.29,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
+      "price": 90.44,
+      "changePct": -0.55,
+      "changeDollar": -0.5,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "IONX",
-      "name": "TIDAL TRUST II DEF LON ION ETF",
+      "ticker": "TCBI",
+      "name": "TEXAS CAP BANCSHARES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.12,
-      "changePct": -21.49,
-      "changeDollar": -2.77,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
+      "price": 90.44,
+      "changePct": -0.55,
+      "changeDollar": -0.5,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     },
     {
-      "ticker": "WULF",
-      "name": "TERAWULF INC COM",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 11.03,
-      "changePct": -14.5,
-      "changeDollar": -1.87,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
+      "price": 23.14,
+      "changePct": 0.17,
+      "changeDollar": 0.04,
+      "signal_first_appeared": "2026-12-05 02:11:54 UTC"
     },
     {
-      "ticker": "OKLO",
-      "name": "OKLO INC COM CL A",
+      "ticker": "OFG",
+      "name": "OFG BANCORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 19.76,
-      "changePct": -13.03,
-      "changeDollar": -2.96,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "SKUU",
-      "name": "GRANITESHARES ETF TR 2X LNG SK HYNIX",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.97,
-      "changePct": -11.86,
-      "changeDollar": -1.61,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "AEVA",
-      "name": "AEVA TECHNOLOGIES INC COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.82,
-      "changePct": -11.82,
-      "changeDollar": -1.45,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "NBIS",
-      "name": "NEBIUS GROUP N.V. SHS CLASS A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 101.65,
-      "changePct": -11.49,
-      "changeDollar": -13.2,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "TTMI",
-      "name": "TTM TECHNOLOGIES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 65.43,
-      "changePct": -10.96,
-      "changeDollar": -8.05,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "AIP",
-      "name": "ARTERIS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 18.01,
-      "changePct": -10.84,
-      "changeDollar": -2.19,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "APLD",
-      "name": "APPLIED DIGITAL CORP COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 14.49,
-      "changePct": -10.39,
-      "changeDollar": -1.68,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "BEX",
-      "name": "Tradr 2X Long BE Daily ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 16.05,
-      "changePct": -10.39,
-      "changeDollar": -1.86,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
+      "price": 45.67,
+      "changePct": 0.37,
+      "changeDollar": 0.17,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "FTNT",
-      "name": "FORTINET INC COM",
+      "ticker": "OFG",
+      "name": "OFG BANCORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 178.25,
-      "changePct": 8.31,
-      "changeDollar": 13.67,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
+      "price": 45.67,
+      "changePct": 0.37,
+      "changeDollar": 0.17,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     },
     {
-      "ticker": "SQQQ",
-      "name": "PROSHARES TR ULTRAPRO SHORT",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 44.74,
-      "changePct": 8.07,
-      "changeDollar": 3.34,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
+      "price": 23.14,
+      "changePct": 0.17,
+      "changeDollar": 0.04,
+      "signal_first_appeared": "2026-12-05 02:11:54 UTC"
     },
     {
-      "ticker": "AXTQ",
-      "name": "Tradr 2X Short AXTI Daily ETF",
+      "ticker": "TCBI",
+      "name": "TEXAS CAP BANCSHARES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 29.01,
-      "changePct": 22.46,
-      "changeDollar": 5.32,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "ETON",
-      "name": "ETON PHARMACEUTICALS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 72.16,
-      "changePct": 6.92,
-      "changeDollar": 4.67,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
-    },
-    {
-      "ticker": "DFTX",
-      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 35.81,
-      "changePct": 6.83,
-      "changeDollar": 2.29,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
+      "price": 90.44,
+      "changePct": -0.55,
+      "changeDollar": -0.5,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "OKLO",
-      "name": "OKLO INC COM CL A",
+      "ticker": "TCBI",
+      "name": "TEXAS CAP BANCSHARES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 19.76,
-      "changePct": -13.03,
-      "changeDollar": -2.96,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
+      "price": 90.44,
+      "changePct": -0.55,
+      "changeDollar": -0.5,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     },
     {
-      "ticker": "NBIS",
-      "name": "NEBIUS GROUP N.V. SHS CLASS A",
+      "ticker": "OFG",
+      "name": "OFG BANCORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 101.65,
-      "changePct": -11.49,
-      "changeDollar": -13.2,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
+      "price": 45.67,
+      "changePct": 0.37,
+      "changeDollar": 0.17,
+      "signal_first_appeared": "2026-12-05 02:11:55 UTC"
     },
     {
-      "ticker": "TTMI",
-      "name": "TTM TECHNOLOGIES INC COM",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 65.43,
-      "changePct": -10.96,
-      "changeDollar": -8.05,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "IONX",
-      "name": "TIDAL TRUST II DEF LON ION ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.12,
-      "changePct": -21.49,
-      "changeDollar": -2.77,
-      "signal_first_appeared": "2026-12-04 21:28:13 UTC"
-    },
-    {
-      "ticker": "AIP",
-      "name": "ARTERIS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 18.01,
-      "changePct": -10.84,
-      "changeDollar": -2.19,
-      "signal_first_appeared": "2026-12-04 21:28:12 UTC"
+      "price": 23.14,
+      "changePct": 0.17,
+      "changeDollar": 0.04,
+      "signal_first_appeared": "2026-12-05 02:11:54 UTC"
     }
   ]
 }
