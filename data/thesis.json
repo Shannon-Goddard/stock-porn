@@ -233,6 +233,75 @@
         1,
         2
       ]
+    },
+    {
+      "id": 4,
+      "written_date": "2026-12-07",
+      "resolve_by": "2027-02-01",
+      "sector": "Tech",
+      "signal_etf": "QTUM",
+      "direction": "bullish",
+      "thesis": "Sector rotation signal: Tech. QTUM +6.74% (1wk) / +3.13% (2wk) vs SPY. Options flow anomaly on QTUM: 34.45x avg call volume. Top keywords this week: 'nvidia', 'futures', 'nasdaq', 'huang', 'openai'. Direction: bullish. Top picks: RGTI (+36.0% wk), IONQ (+31.6% wk), IBM (+11.2% wk).",
+      "evidence": {
+        "etf_week_return": 6.74,
+        "etf_two_week_return": 3.13,
+        "options_flow_ratio": 34.45,
+        "top_keywords": [
+          "nvidia",
+          "futures",
+          "nasdaq",
+          "huang",
+          "openai",
+          "jensen",
+          "dexcom",
+          "report",
+          "focus",
+          "funds"
+        ],
+        "spy_week_return": -0.03
+      },
+      "top_keywords": [
+        "nvidia",
+        "futures",
+        "nasdaq",
+        "huang",
+        "openai",
+        "jensen",
+        "dexcom",
+        "report",
+        "focus",
+        "funds"
+      ],
+      "picks": [
+        {
+          "ticker": "RGTI",
+          "direction": "bullish",
+          "price_at_prediction": 10.68,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "IONQ",
+          "direction": "bullish",
+          "price_at_prediction": 30.99,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "IBM",
+          "direction": "bullish",
+          "price_at_prediction": 270.61,
+          "price_at_resolution": null,
+          "pct_change": null
+        }
+      ],
+      "status": "open",
+      "resolution": null,
+      "linked_thesis_ids": [
+        1,
+        2,
+        3
+      ]
     }
   ]
 }
