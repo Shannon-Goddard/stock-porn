@@ -866,5 +866,27 @@
     "subtitle": "DXCM closed at $72.04 on 2026-12-03, ranking dollar_loser_1 with -15.34% ($-13.05). Strike $75.0 CALL exp 2026-12-04 (1DTE). IV at entry: 74.5%. Cost: $55.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.333 (stock open $72.625) at 2026-12-03 09:30:00-05:00. P&L: $-21.70. Left on table: $+37.32. Thesis did not play out. Gap: +0.81% (with_thesis). No single dominant factor.",
     "pnl": -21.7,
     "won": false
+  },
+  {
+    "id": 63,
+    "date": "2026-12-08",
+    "ticker": "COIN",
+    "type": "PUT",
+    "trade_id": 63,
+    "title": "COIN PUT \u2014 2026-12-08",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 64,
+    "date": "2026-12-08",
+    "ticker": "TSLA",
+    "type": "CALL",
+    "trade_id": 64,
+    "title": "TSLA CALL \u2014 2026-12-08",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

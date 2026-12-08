@@ -5938,6 +5938,106 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 63,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-08",
+        "time": "15:55 PST",
+        "ticker": "COIN",
+        "name": "COINBASE GLOBAL INC COM CL A",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 90.0,
+        "expiration": "2026-12-11",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 98.55,
+        "premium": 0.85,
+        "cost": 85.0,
+        "bid": 0.78,
+        "spread": 0.07,
+        "iv_at_entry": 0.9268,
+        "otm_pct": 8.68,
+        "expected_move": {
+          "one_sigma_pct": 8.4,
+          "upper": 106.83,
+          "lower": 90.27,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 7.92,
+        "signal_dollar": 7.23,
+        "signal_first_appeared": "2026-12-08 06:39:18 UTC",
+        "spy_change": 0.53,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike",
+          "war"
+        ],
+        "iv_rank": 1.441,
+        "volume_ratio": 0.74,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "COIN PUT | $+7.23 (+7.92%) | dollar_gainer_1 | Strike $90.0 exp 2026-12-11 (3DTE) | IV 92.7% | SPY +0.53% | MACRO: fed, rate hike, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 64,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-08",
+        "time": "15:55 PST",
+        "ticker": "TSLA",
+        "name": "TESLA INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 377.5,
+        "expiration": "2026-12-09",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 368.12,
+        "premium": 0.8,
+        "cost": 80.0,
+        "bid": 0.79,
+        "spread": 0.01,
+        "iv_at_entry": 0.3948,
+        "otm_pct": 2.55,
+        "expected_move": {
+          "one_sigma_pct": 2.07,
+          "upper": 375.73,
+          "lower": 360.51,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -10.36,
+        "signal_dollar": -42.53,
+        "signal_first_appeared": "2026-12-08 06:39:19 UTC",
+        "spy_change": 0.53,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike",
+          "war"
+        ],
+        "iv_rank": 0.181,
+        "volume_ratio": 0.97,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "TSLA CALL | $-42.53 (-10.36%) | dollar_loser_1 | Strike $377.5 exp 2026-12-09 (1DTE) | IV 39.5% | SPY +0.53% | MACRO: fed, rate hike, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -6377,6 +6477,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "trades_entered": [
+        63,
+        64
+      ],
+      "skipped": []
     }
   ]
 }
