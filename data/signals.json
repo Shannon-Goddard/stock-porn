@@ -1,16 +1,6 @@
 {
   "topGainers": [
     {
-      "ticker": "MANU",
-      "name": "MANCHESTER UTD PLC NEW ORD CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 24.26,
-      "changePct": 13.9,
-      "changeDollar": 2.96,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
-    },
-    {
       "ticker": "USNA",
       "name": "USANA HEALTH SCIENCES INC COM",
       "sector": "Unknown",
@@ -18,67 +8,77 @@
       "price": 17.23,
       "changePct": 13.73,
       "changeDollar": 2.08,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "signal_first_appeared": "2026-12-09 04:27:49 UTC"
     },
     {
-      "ticker": "CHTR",
-      "name": "CHARTER COMMUNICATIONS INC CL A",
+      "ticker": "OC",
+      "name": "OWENS CORNING NEW COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 178.39,
-      "changePct": 11.48,
-      "changeDollar": 18.37,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
+      "price": 131.22,
+      "changePct": 9.52,
+      "changeDollar": 11.41,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "RPD",
-      "name": "RAPID7 INC COM",
+      "ticker": "EXTR",
+      "name": "EXTREME NETWORKS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 19.35,
-      "changePct": 10.7,
-      "changeDollar": 1.87,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 30.59,
+      "changePct": 9.45,
+      "changeDollar": 2.64,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "RBRK",
-      "name": "RUBRIK INC. CL A",
+      "ticker": "FSLY",
+      "name": "FASTLY INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 119.79,
-      "changePct": 8.44,
-      "changeDollar": 9.32,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 20.67,
+      "changePct": 9.31,
+      "changeDollar": 1.76,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "BBNX",
-      "name": "BETA BIONICS INC COM",
+      "ticker": "CRTO",
+      "name": "CRITEO S A ORD SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 18.77,
-      "changePct": 8.31,
-      "changeDollar": 1.44,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
+      "price": 24.3,
+      "changePct": 8.68,
+      "changeDollar": 1.94,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "MOD",
-      "name": "MODINE MFG CO COM",
+      "ticker": "OOMA",
+      "name": "OOMA INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 204.57,
-      "changePct": 8.2,
-      "changeDollar": 15.51,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 22.71,
+      "changePct": 8.61,
+      "changeDollar": 1.8,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "TTD",
-      "name": "THE TRADE DESK INC COM CL A",
+      "ticker": "AVEX",
+      "name": "AEVEX CORP COM CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 15.35,
-      "changePct": 8.17,
-      "changeDollar": 1.16,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 16.5,
+      "changePct": 8.55,
+      "changeDollar": 1.3,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "COMCAST CORP NEW CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 27.31,
+      "changePct": 8.55,
+      "changeDollar": 2.15,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
       "ticker": "MITK",
@@ -88,49 +88,89 @@
       "price": 19.77,
       "changePct": 7.62,
       "changeDollar": 1.4,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "ZM",
-      "name": "ZOOM COMMUNICATIONS INC CL A",
+      "ticker": "RBLX",
+      "name": "ROBLOX CORP CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 95.7,
-      "changePct": 7.56,
-      "changeDollar": 6.73,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 68.43,
+      "changePct": 6.09,
+      "changeDollar": 3.93,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "NKTR",
-      "name": "NEKTAR THERAPEUTICS COM NEW",
+      "ticker": "COGT",
+      "name": "COGENT BIOSCIENCES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.92,
-      "changePct": -7.49,
-      "changeDollar": -2.34,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 26.2,
+      "changePct": -31.89,
+      "changeDollar": -12.27,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "BHVN",
-      "name": "BIOHAVEN LTD COM",
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 14.31,
-      "changePct": -6.59,
-      "changeDollar": -1.01,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
+      "price": 39.38,
+      "changePct": -8.44,
+      "changeDollar": -3.63,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "SWBI",
-      "name": "SMITH & WESSON BRANDS INC COM",
+      "ticker": "CRVS",
+      "name": "CORVUS PHARMACEUTICALS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 14.79,
-      "changePct": -6.51,
-      "changeDollar": -1.03,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 10.57,
+      "changePct": -7.28,
+      "changeDollar": -0.83,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
+    },
+    {
+      "ticker": "THO",
+      "name": "THOR INDS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 68.08,
+      "changePct": -7.17,
+      "changeDollar": -5.26,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
+    },
+    {
+      "ticker": "DFTX",
+      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 32.17,
+      "changePct": -7.08,
+      "changeDollar": -2.45,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
+    },
+    {
+      "ticker": "AAP",
+      "name": "ADVANCE AUTO PARTS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 40.75,
+      "changePct": -6.98,
+      "changeDollar": -3.06,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
+    },
+    {
+      "ticker": "LYFT",
+      "name": "LYFT INC CL A COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.41,
+      "changePct": -6.89,
+      "changeDollar": -1.14,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
       "ticker": "UVXY",
@@ -140,17 +180,17 @@
       "price": 20.01,
       "changePct": -6.45,
       "changeDollar": -1.38,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "SEZL",
-      "name": "SEZZLE INC COM",
+      "ticker": "BEX",
+      "name": "Tradr 2X Long BE Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 149.31,
-      "changePct": -6.25,
-      "changeDollar": -9.96,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 12.17,
+      "changePct": -6.38,
+      "changeDollar": -0.83,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
       "ticker": "TNGX",
@@ -160,151 +200,111 @@
       "price": 26.0,
       "changePct": -6.24,
       "changeDollar": -1.73,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
-    },
-    {
-      "ticker": "MLTX",
-      "name": "MOONLAKE IMMUNOTHERAPEUTICS CLASS A ORD",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 13.99,
-      "changePct": -5.98,
-      "changeDollar": -0.89,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
-    },
-    {
-      "ticker": "CBIO",
-      "name": "CRESCENT BIOPHARMA INC. COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 21.3,
-      "changePct": -5.79,
-      "changeDollar": -1.31,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
-    },
-    {
-      "ticker": "YOU",
-      "name": "CLEAR SECURE INC COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 53.48,
-      "changePct": -5.65,
-      "changeDollar": -3.2,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
-    },
-    {
-      "ticker": "W",
-      "name": "WAYFAIR INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 93.46,
-      "changePct": -5.22,
-      "changeDollar": -5.15,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "CHTR",
-      "name": "CHARTER COMMUNICATIONS INC CL A",
+      "ticker": "OC",
+      "name": "OWENS CORNING NEW COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 178.39,
-      "changePct": 11.48,
-      "changeDollar": 18.37,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
+      "price": 131.22,
+      "changePct": 9.52,
+      "changeDollar": 11.41,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "MOD",
-      "name": "MODINE MFG CO COM",
+      "ticker": "RBLX",
+      "name": "ROBLOX CORP CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 204.57,
-      "changePct": 8.2,
-      "changeDollar": 15.51,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 68.43,
+      "changePct": 6.09,
+      "changeDollar": 3.93,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "RBRK",
-      "name": "RUBRIK INC. CL A",
+      "ticker": "EXTR",
+      "name": "EXTREME NETWORKS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 119.79,
-      "changePct": 8.44,
-      "changeDollar": 9.32,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 30.59,
+      "changePct": 9.45,
+      "changeDollar": 2.64,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "ZM",
-      "name": "ZOOM COMMUNICATIONS INC CL A",
+      "ticker": "CMCSA",
+      "name": "COMCAST CORP NEW CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 95.7,
-      "changePct": 7.56,
-      "changeDollar": 6.73,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 27.31,
+      "changePct": 8.55,
+      "changeDollar": 2.15,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "MANU",
-      "name": "MANCHESTER UTD PLC NEW ORD CL A",
+      "ticker": "USNA",
+      "name": "USANA HEALTH SCIENCES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 24.26,
-      "changePct": 13.9,
-      "changeDollar": 2.96,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 17.23,
+      "changePct": 13.73,
+      "changeDollar": 2.08,
+      "signal_first_appeared": "2026-12-09 04:27:49 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "SEZL",
-      "name": "SEZZLE INC COM",
+      "ticker": "COGT",
+      "name": "COGENT BIOSCIENCES INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 149.31,
-      "changePct": -6.25,
-      "changeDollar": -9.96,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 26.2,
+      "changePct": -31.89,
+      "changeDollar": -12.27,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "W",
-      "name": "WAYFAIR INC CL A",
+      "ticker": "THO",
+      "name": "THOR INDS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 93.46,
-      "changePct": -5.22,
-      "changeDollar": -5.15,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 68.08,
+      "changePct": -7.17,
+      "changeDollar": -5.26,
+      "signal_first_appeared": "2026-12-09 04:27:48 UTC"
     },
     {
-      "ticker": "YOU",
-      "name": "CLEAR SECURE INC COM CL A",
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 53.48,
-      "changePct": -5.65,
-      "changeDollar": -3.2,
-      "signal_first_appeared": "2026-12-09 00:02:32 UTC"
+      "price": 39.38,
+      "changePct": -8.44,
+      "changeDollar": -3.63,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "NKTR",
-      "name": "NEKTAR THERAPEUTICS COM NEW",
+      "ticker": "AAP",
+      "name": "ADVANCE AUTO PARTS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.92,
-      "changePct": -7.49,
-      "changeDollar": -2.34,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 40.75,
+      "changePct": -6.98,
+      "changeDollar": -3.06,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     },
     {
-      "ticker": "TNGX",
-      "name": "TANGO THERAPEUTICS INC COM",
+      "ticker": "DFTX",
+      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 26.0,
-      "changePct": -6.24,
-      "changeDollar": -1.73,
-      "signal_first_appeared": "2026-12-09 00:02:33 UTC"
+      "price": 32.17,
+      "changePct": -7.08,
+      "changeDollar": -2.45,
+      "signal_first_appeared": "2026-12-09 04:27:47 UTC"
     }
   ]
 }
