@@ -6254,6 +6254,108 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 65,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-09",
+        "time": "15:55 PST",
+        "ticker": "RBLX",
+        "name": "ROBLOX CORP CL A",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 67.0,
+        "expiration": "2026-12-11",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 68.43,
+        "premium": 0.93,
+        "cost": 93.0,
+        "bid": 0.72,
+        "spread": 0.21,
+        "iv_at_entry": 0.7617,
+        "otm_pct": 2.09,
+        "expected_move": {
+          "one_sigma_pct": 5.64,
+          "upper": 72.29,
+          "lower": 64.57,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 6.09,
+        "signal_dollar": 3.93,
+        "signal_first_appeared": "2026-12-09 04:27:48 UTC",
+        "spy_change": -0.15,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "inflation",
+          "rate hike",
+          "war"
+        ],
+        "iv_rank": -0.338,
+        "volume_ratio": 0.66,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "RBLX PUT | $+3.93 (+6.09%) | dollar_gainer_1 | Strike $67.0 exp 2026-12-11 (2DTE) | IV 76.2% | SPY -0.15% | MACRO: fed, inflation, rate hike, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 66,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-09",
+        "time": "15:55 PST",
+        "ticker": "AAP",
+        "name": "ADVANCE AUTO PARTS INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 42.0,
+        "expiration": "2026-12-11",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 40.75,
+        "premium": 0.75,
+        "cost": 75.0,
+        "bid": 0.45,
+        "spread": 0.3,
+        "iv_at_entry": 0.4492,
+        "otm_pct": 3.07,
+        "expected_move": {
+          "one_sigma_pct": 3.32,
+          "upper": 42.1,
+          "lower": 39.4,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -6.98,
+        "signal_dollar": -3.06,
+        "signal_first_appeared": "2026-12-09 04:27:47 UTC",
+        "spy_change": -0.15,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "inflation",
+          "rate hike",
+          "war"
+        ],
+        "iv_rank": 0.869,
+        "volume_ratio": 0.63,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "AAP CALL | $-3.06 (-6.98%) | dollar_loser_1 | Strike $42.0 exp 2026-12-11 (2DTE) | IV 44.9% | SPY -0.15% | MACRO: fed, inflation, rate hike, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -6762,6 +6864,39 @@
         },
         {
           "ticker": "DFTX",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "trades_entered": [
+        65,
+        66
+      ],
+      "skipped": [
+        {
+          "ticker": "OC",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "COGT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "THO",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "UVIX",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
