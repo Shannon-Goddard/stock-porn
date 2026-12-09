@@ -5983,7 +5983,60 @@
         "sector_etf_change": null,
         "auto_note": "COIN PUT | $+7.23 (+7.92%) | dollar_gainer_1 | Strike $90.0 exp 2026-12-11 (3DTE) | IV 92.7% | SPY +0.53% | MACRO: fed, rate hike, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-09 00:52:22 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "upgrade",
+          "jumps"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
+            "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+            "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
+            "Coinbase is \u2018racing\u2019 to harden systems against cyber attacks, CFO says",
+            "Ethena Is the Stablecoin War\u2019s Swing State",
+            "Anthropic bans Claude usage for cracking 'widely used cryptography'",
+            "Wall Street Joins Race to Save Crypto From Existential AI Threat",
+            "Bitcoin treasury companies sell holdings to repay debt and fund data centers",
+            "Ken Fisher, Cathie Wood and Another Famous Investor Own Robinhood Markets. Here\u2019s Who Sold Recently",
+            "CFTC Roundtable Puts 24/7 Derivatives Questions on the Agenda"
+          ],
+          "spy": [
+            "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday\u2019s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
+            "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+            "Norfolk Southern Has Paid Dividends Since 1982. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+            "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+            "Is $2 Million Enough To Retire At 60? Timing Decides",
+            "SPY And The 4% Rule: Your Start Year Decides",
+            "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+            "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
+            "Should S&P 500 Owners Sell Before Wednesday's Fed Hike?"
+          ],
+          "spx": [
+            "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+            "Why investors should care about the 10-year yield",
+            "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+            "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+            "Why SailPoint Stock Trounced the Market on Tuesday",
+            "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+            "Meet the Dividend Stock I'm Putting My Last $1,000 of 2026 Into",
+            "AI Data Centers Need Landlords. 2 ETFs Own Them, and One Yields 5.11%",
+            "Stock Market Today, Dec. 8: UiPath Edges Higher on Sovereign-Cloud Partnership",
+            "J&J Issues Mixed Profit Outlook, But Eyes Four $15-Billion Drugs"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -6033,7 +6086,64 @@
         "sector_etf_change": null,
         "auto_note": "TSLA CALL | $-42.53 (-10.36%) | dollar_loser_1 | Strike $377.5 exp 2026-12-09 (1DTE) | IV 39.5% | SPY +0.53% | MACRO: fed, rate hike, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-09 00:52:22 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bearish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [
+          "falls"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "upgrade",
+          "jumps"
+        ],
+        "decision": "sell",
+        "decision_reason": "bearish ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {
+          "falls": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Why Tesla was so hard to value in the SpaceX merger talks",
+            "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
+            "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
+            "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
+            "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+            "Here\u2019s Why You Should Buy Tesla (TSLA) Heading into 2027",
+            "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+            "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+            "Tesla\u2019s China Business Was \u201cat the Epicenter\u201d of the SpaceX Deal\u2019s Collapse, per William Blair. Gary Black Disagrees",
+            "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia\u2019s Maguire Says"
+          ],
+          "spy": [
+            "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday\u2019s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
+            "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+            "Norfolk Southern Has Paid Dividends Since 1982. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+            "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+            "Is $2 Million Enough To Retire At 60? Timing Decides",
+            "SPY And The 4% Rule: Your Start Year Decides",
+            "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+            "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
+            "Should S&P 500 Owners Sell Before Wednesday's Fed Hike?"
+          ],
+          "spx": [
+            "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+            "Why investors should care about the 10-year yield",
+            "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+            "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+            "Why SailPoint Stock Trounced the Market on Tuesday",
+            "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+            "Meet the Dividend Stock I'm Putting My Last $1,000 of 2026 Into",
+            "AI Data Centers Need Landlords. 2 ETFs Own Them, and One Yields 5.11%",
+            "Stock Market Today, Dec. 8: UiPath Edges Higher on Sovereign-Cloud Partnership",
+            "J&J Issues Mixed Profit Outlook, But Eyes Four $15-Billion Drugs"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
