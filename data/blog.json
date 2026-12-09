@@ -873,10 +873,13 @@
     "ticker": "COIN",
     "type": "PUT",
     "trade_id": 63,
-    "title": "COIN PUT \u2014 2026-12-08",
+    "title": "COIN PUT \u2014 2026-12-08: Lost $28.89",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "COIN closed at $98.55 on 2026-12-08, ranking dollar_gainer_1 with +7.92% ($+7.23). Strike $90.0 PUT exp 2026-12-11 (3DTE). IV at entry: 92.7%. Cost: $85.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.5611 (stock open $98.5325) at 2026-12-08 09:30:00-05:00. P&L: $-28.89. Left on table: $+24.43. Thesis did not play out. Gap: -0.02% (flat). No single dominant factor.",
+    "pnl": -28.89,
+    "won": false
   },
   {
     "id": 64,
@@ -884,9 +887,12 @@
     "ticker": "TSLA",
     "type": "CALL",
     "trade_id": 64,
-    "title": "TSLA CALL \u2014 2026-12-08",
+    "title": "TSLA CALL \u2014 2026-12-08: Lost $77.61",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "TSLA closed at $368.12 on 2026-12-08, ranking dollar_loser_1 with -10.36% ($-42.53). Strike $377.5 CALL exp 2026-12-09 (1DTE). IV at entry: 39.5%. Cost: $80.00. News scan: bearish \u2014 decision: sell. Sold at option value $0.0239 (stock open $359.545) at 2026-12-08 09:30:00-05:00. P&L: $-77.61. Left on table: $+4.66. Stock opened against thesis (-2.33%). Contract OTM at open, premium decayed.",
+    "pnl": -77.61,
+    "won": false
   }
 ]
