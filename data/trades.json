@@ -6564,6 +6564,55 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 67,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-10",
+        "time": "15:55 PST",
+        "ticker": "VKTX",
+        "name": "VIKING THERAPEUTICS INC COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 35.0,
+        "expiration": "2026-12-11",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 34.95,
+        "premium": 0.21,
+        "cost": 21.0,
+        "bid": 0.06,
+        "spread": 0.15,
+        "iv_at_entry": 1.3359,
+        "otm_pct": -0.14,
+        "expected_move": {
+          "one_sigma_pct": 6.99,
+          "upper": 37.39,
+          "lower": 32.51,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 13.07,
+        "signal_dollar": 4.04,
+        "signal_first_appeared": "2026-12-10 08:41:10 UTC",
+        "spy_change": -2.75,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike"
+        ],
+        "iv_rank": -0.684,
+        "volume_ratio": 3.61,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "VKTX PUT | $+4.04 (+13.07%) | dollar_gainer_1 | Strike $35.0 exp 2026-12-11 (1DTE) | IV 133.6% | SPY -2.75% | MACRO: fed, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -7141,6 +7190,62 @@
         },
         {
           "ticker": "VOR",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "CAMT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SOXS",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "PLAB",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "WLY",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "LAZ",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "trades_entered": [
+        67
+      ],
+      "skipped": [
+        {
+          "ticker": "MOD",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "FN",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VAC",
           "type": "PUT",
           "rank": "dollar_gainer_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"

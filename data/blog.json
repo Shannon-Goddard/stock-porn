@@ -922,5 +922,16 @@
     "subtitle": "AAP closed at $40.75 on 2026-12-09, ranking dollar_loser_1 with -6.98% ($-3.06). Strike $42.0 CALL exp 2026-12-11 (2DTE). IV at entry: 44.9%. Cost: $75.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.1253 (stock open $40.68) at 2026-12-09 09:30:00-05:00. P&L: $-62.47. Left on table: $+8.54. Stock opened against thesis (-0.17%). Contract OTM at open, premium decayed.",
     "pnl": -62.47,
     "won": false
+  },
+  {
+    "id": 67,
+    "date": "2026-12-10",
+    "ticker": "VKTX",
+    "type": "PUT",
+    "trade_id": 67,
+    "title": "VKTX PUT \u2014 2026-12-10",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
