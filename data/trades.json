@@ -7110,6 +7110,72 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "trades_entered": [],
+      "skipped": [
+        {
+          "ticker": "MOD",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "FN",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VAC",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VKTX",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VOR",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "CAMT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SOXS",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "PLAB",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "WLY",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "LAZ",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
     }
   ]
 }
