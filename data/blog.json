@@ -901,10 +901,13 @@
     "ticker": "RBLX",
     "type": "PUT",
     "trade_id": 65,
-    "title": "RBLX PUT \u2014 2026-12-09",
+    "title": "RBLX PUT \u2014 2026-12-09: Lost $4.69",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "RBLX closed at $68.43 on 2026-12-09, ranking dollar_gainer_1 with +6.09% ($+3.93). Strike $67.0 PUT exp 2026-12-11 (2DTE). IV at entry: 76.2%. Cost: $93.00. News scan: bullish \u2014 decision: sell. Sold at option value $0.8831 (stock open $68.5) at 2026-12-09 09:30:00-05:00. P&L: $-4.69. Left on table: $+17.58. Stock opened against thesis (+0.10%). Contract OTM at open, premium decayed.",
+    "pnl": -4.69,
+    "won": false
   },
   {
     "id": 66,
@@ -912,9 +915,12 @@
     "ticker": "AAP",
     "type": "CALL",
     "trade_id": 66,
-    "title": "AAP CALL \u2014 2026-12-09",
+    "title": "AAP CALL \u2014 2026-12-09: Lost $62.47",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "AAP closed at $40.75 on 2026-12-09, ranking dollar_loser_1 with -6.98% ($-3.06). Strike $42.0 CALL exp 2026-12-11 (2DTE). IV at entry: 44.9%. Cost: $75.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.1253 (stock open $40.68) at 2026-12-09 09:30:00-05:00. P&L: $-62.47. Left on table: $+8.54. Stock opened against thesis (-0.17%). Contract OTM at open, premium decayed.",
+    "pnl": -62.47,
+    "won": false
   }
 ]
