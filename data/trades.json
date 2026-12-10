@@ -6300,7 +6300,63 @@
         "sector_etf_change": null,
         "auto_note": "RBLX PUT | $+3.93 (+6.09%) | dollar_gainer_1 | Strike $67.0 exp 2026-12-11 (2DTE) | IV 76.2% | SPY -0.15% | MACRO: fed, inflation, rate hike, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-10 05:08:14 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "upgrade",
+          "soars"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "upgrade": null,
+          "soars": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Bank of America flips on Roblox stock after GTA 6 test",
+            "What Explains The Move In Roblox Stock?",
+            "The Billionaire Behind the Avis Windfall: Karthik Sarma\u2019s Top 5 Stocks",
+            "Is Bernstein Wrong to Give Up on Roblox? Bank of America Just Set an $80 Target",
+            "Roblox Soars 7% as AI Game Builder Hits the US: Creation Should \u201cLive in the 3D World\u201d",
+            "What Roblox Bears Saw Before The Fall",
+            "Does Roblox Stock's Run Make Any Sense?",
+            "US Stock Market Today: S&P 500 Futures Edge Higher On Cautious Fed Hike Watch",
+            "Roblox Is Up 14% in a Week as the Nasdaq Fell. Is BofA\u2019s \u201cSupply-Side Boom\u201d Really That Good?",
+            "Roblox (RBLX) Upgrade Puts AI Game Development Tools Back In Focus"
+          ],
+          "spy": [
+            "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
+            "Was JEPI's Calm 2022 Worth About $242,000?",
+            "Michael Platt\u2019s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here\u2019s Why Options Make That Number Misleading.",
+            "Warren Buffett Never Touched His American Express Stock Since 1995\u2014Here\u2019s What $10,000 Invested 25 Years Ago Is Worth Today",
+            "Jim Cramer Says the Fed\u2019s Rate Hike Is \u201cNot Going to Work\u201d",
+            "Trump Tells the Fed \u201cThere Is No Inflation\u201d Before Expected Rate Hike",
+            "Copart Stock Is 29% Off Its High at Under 20 Times Earnings. Jim Cramer Says Hold On",
+            "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+            "DoorDash Went Public 6 Years Ago Today. $10,000 in the Stock Is Now Worth $9,184, While the S&P 500 Turned It Into About $21,500",
+            "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next"
+          ],
+          "spx": [
+            "Fed hikes interest rates by 25 basis points \u2014 without any dissents",
+            "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms \u2014 RIVN, ADBE, NOW, AVGO Stocks In Focus",
+            "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+            "\u2018A New Cyclical Bull Just Started,\u2019 Morgan Stanley\u2019s Mike Wilson Just Said. Here\u2019s How the Last 35 Bounces Like This One Ended for a 67-Year-Old\u2019s $1 Million in an Index Fund",
+            "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
+            "Review & Preview: Hawkish Hike",
+            "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
+            "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031",
+            "Why Micron Stock Just Jumped",
+            "Why Bitcoin Is Gaining Again"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -6351,7 +6407,52 @@
         "sector_etf_change": null,
         "auto_note": "AAP CALL | $-3.06 (-6.98%) | dollar_loser_1 | Strike $42.0 exp 2026-12-11 (2DTE) | IV 44.9% | SPY -0.15% | MACRO: fed, inflation, rate hike, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-10 05:08:14 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Advance Auto Parts vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+            "AZO Q1 Earnings Beat Estimates as DIY and Commercial Sales Grow",
+            "Advance Auto Parts (AAP) Stock Looks Fairly Valued After Its 80% Five Year Slide",
+            "AutoZone's Impressive Earnings Growth Comes With a Catch",
+            "The chip shortage is also putting a squeeze on autos, not just tech"
+          ],
+          "spy": [
+            "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
+            "Was JEPI's Calm 2022 Worth About $242,000?",
+            "Michael Platt\u2019s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here\u2019s Why Options Make That Number Misleading.",
+            "Warren Buffett Never Touched His American Express Stock Since 1995\u2014Here\u2019s What $10,000 Invested 25 Years Ago Is Worth Today",
+            "Jim Cramer Says the Fed\u2019s Rate Hike Is \u201cNot Going to Work\u201d",
+            "Trump Tells the Fed \u201cThere Is No Inflation\u201d Before Expected Rate Hike",
+            "Copart Stock Is 29% Off Its High at Under 20 Times Earnings. Jim Cramer Says Hold On",
+            "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+            "DoorDash Went Public 6 Years Ago Today. $10,000 in the Stock Is Now Worth $9,184, While the S&P 500 Turned It Into About $21,500",
+            "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next"
+          ],
+          "spx": [
+            "Fed hikes interest rates by 25 basis points \u2014 without any dissents",
+            "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms \u2014 RIVN, ADBE, NOW, AVGO Stocks In Focus",
+            "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+            "\u2018A New Cyclical Bull Just Started,\u2019 Morgan Stanley\u2019s Mike Wilson Just Said. Here\u2019s How the Last 35 Bounces Like This One Ended for a 67-Year-Old\u2019s $1 Million in an Index Fund",
+            "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
+            "Review & Preview: Hawkish Hike",
+            "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
+            "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031",
+            "Why Micron Stock Just Jumped",
+            "Why Bitcoin Is Gaining Again"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
