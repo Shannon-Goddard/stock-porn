@@ -6608,7 +6608,68 @@
         "sector_etf_change": null,
         "auto_note": "VKTX PUT | $+4.04 (+13.07%) | dollar_gainer_1 | Strike $35.0 exp 2026-12-11 (1DTE) | IV 133.6% | SPY -2.75% | MACRO: fed, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-11 07:12:28 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "bearish",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "jumps",
+          "rallies"
+        ],
+        "spy_keywords": [
+          "falls"
+        ],
+        "spx_keywords": [
+          "surge",
+          "falls"
+        ],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "jumps": null,
+          "rallies": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director\u2019s $3M Sale Plan",
+            "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
+            "What Sent Viking Therapeutics Stock Higher?",
+            "Novo's 2027 Outlook: What Should Investors Expect From the Stock?",
+            "Does Viking Stock's Run Make Sense Without Any Sales?",
+            "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+            "VKTX Stock Rallies On AbbVie Buzz \u2014 But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+            "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
+            "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
+            "LLY Targets 4 New Obesity Drug Launches by 2030 to Extend Its Lead"
+          ],
+          "spy": [
+            "Morgan Stanley\u2019s Mike Wilson Says New \u2018Cyclical Bull\u2019 Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+            "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes \u2014 NVDA, AFRM, HIMS, CAT In Focus",
+            "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+            "Two Years From Retirement, He Rolls $500,000 of His 401(k) Into Farmland to Ride Out the Next Stock Slump. The Fund Locks Up Every Dollar for 10 Years",
+            "A Government Shutdown Could Start Friday Night. Here\u2019s What It Means for Your Stocks",
+            "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale\u2019s Cash Crunch Is Hitting Market Sentiment",
+            "Lump Sum Vs. Dollar Cost Averaging: What History Says",
+            "ADP Has Raised Its Dividend for 52 Straight Years. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+            "Jim Cramer Changes His Tune on the Fed\u2019s Rate Hike: \u201cShort-Term Pain, Long-Term Gain\u201d",
+            "Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?"
+          ],
+          "spx": [
+            "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+            "Global bonds surge as AI financing rout sends investors fleeing tech",
+            "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
+            "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+            "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
+            "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
+            "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
+            "Morgan Stanley\u2019s Mike Wilson Says New \u2018Cyclical Bull\u2019 Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+            "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+            "Huntington shares fall overnight after report of alleged \u2019Tier-1\u2019 cyber breach"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
