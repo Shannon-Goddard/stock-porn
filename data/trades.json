@@ -6728,6 +6728,55 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 68,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-11",
+        "time": "15:55 PST",
+        "ticker": "BIRK",
+        "name": "BIRKENSTOCK HOLDING PLC COM SHS",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 27.5,
+        "expiration": "2026-12-18",
+        "dte_at_entry": 7,
+        "T_at_entry": 0.019178,
+        "stock_price_at_entry": 25.01,
+        "premium": 0.2,
+        "cost": 20.0,
+        "bid": 0.1,
+        "spread": 0.1,
+        "iv_at_entry": 0.5156,
+        "otm_pct": 9.96,
+        "expected_move": {
+          "one_sigma_pct": 7.14,
+          "upper": 26.8,
+          "lower": 23.22,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -23.05,
+        "signal_dollar": -7.49,
+        "signal_first_appeared": "2026-12-11 09:56:58 UTC",
+        "spy_change": 0.44,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "inflation"
+        ],
+        "iv_rank": 0.353,
+        "volume_ratio": 2.75,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "BIRK CALL | $-7.49 (-23.05%) | dollar_loser_1 | Strike $27.5 exp 2026-12-18 (7DTE) | IV 51.6% | SPY +0.44% | MACRO: fed, inflation"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -7457,6 +7506,62 @@
         },
         {
           "ticker": "TQQQ",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "trades_entered": [
+        68
+      ],
+      "skipped": [
+        {
+          "ticker": "TECS",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "NBIZ",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SQQQ",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SNDQ",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "JDST",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "POWL",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "TECL",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "NBIS",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
