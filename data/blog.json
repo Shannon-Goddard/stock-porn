@@ -929,9 +929,12 @@
     "ticker": "VKTX",
     "type": "PUT",
     "trade_id": 67,
-    "title": "VKTX PUT \u2014 2026-12-10",
+    "title": "VKTX PUT \u2014 2026-12-10: Made $83.84",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "VKTX closed at $34.95 on 2026-12-10, ranking dollar_gainer_1 with +13.07% ($+4.04). Strike $35.0 PUT exp 2026-12-11 (1DTE). IV at entry: 133.6%. Cost: $21.00. News scan: bullish \u2014 decision: sell. Sold at option value $1.0484 (stock open $34.85) at 2026-12-10 09:30:00-05:00. P&L: $+83.84. Left on table: $+35.20. Thesis confirmed. with_thesis. News: sell. P&L: $+83.84.",
+    "pnl": 83.84,
+    "won": true
   }
 ]
