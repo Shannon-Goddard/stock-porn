@@ -943,9 +943,12 @@
     "ticker": "BIRK",
     "type": "CALL",
     "trade_id": 68,
-    "title": "BIRK CALL \u2014 2026-12-11",
+    "title": "BIRK CALL \u2014 2026-12-11: Lost $14.99",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "BIRK closed at $25.01 on 2026-12-11, ranking dollar_loser_1 with -23.05% ($-7.49). Strike $27.5 CALL exp 2026-12-18 (7DTE). IV at entry: 51.6%. Cost: $20.00. News scan: bearish \u2014 decision: sell. Sold at option value $0.0501 (stock open $24.62) at 2026-12-11 09:30:00-05:00. P&L: $-14.99. Left on table: $+16.78. Stock opened against thesis (-1.56%). Contract OTM at open, premium decayed.",
+    "pnl": -14.99,
+    "won": false
   }
 ]

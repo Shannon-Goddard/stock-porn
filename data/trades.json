@@ -9,8 +9,8 @@
       4
     ]
   },
-  "balance": -3267.12,
-  "clean_balance": -3140.38,
+  "balance": -3282.11,
+  "clean_balance": -3155.37,
   "starting_balance": 0.0,
   "first_trade_date": "2026-08-24",
   "trades": [
@@ -6731,7 +6731,7 @@
     },
     {
       "id": 68,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-12-11",
         "time": "15:55 PST",
@@ -6794,11 +6794,11 @@
         "decision": "sell",
         "decision_reason": "bearish ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
         "keyword_outcomes": {
-          "upgrade": null,
-          "upgraded": null,
-          "downgrade": null,
-          "downgraded": null,
-          "weak": null
+          "upgrade": "loss",
+          "upgraded": "loss",
+          "downgrade": "loss",
+          "downgraded": "loss",
+          "weak": "loss"
         },
         "raw_headlines": {
           "ticker": [
@@ -6839,9 +6839,63 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-12-11",
+        "time": "2026-12-11 09:30:00-05:00",
+        "stock_open_price": 24.62,
+        "sell_option_price": 0.0501,
+        "sell_contract_value": 5.01,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "against_thesis",
+        "gap_pct": -1.56,
+        "pnl": -14.99
+      },
+      "fomo": {
+        "sell_contract_value": 5.01,
+        "sell_pnl": -14.99,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.005836,
+        "day_high": {
+          "stock_price": 25.91,
+          "time": "2026-12-11 09:58:00-05:00",
+          "bs_contract_value": 21.79,
+          "theoretical_pnl": 1.79
+        },
+        "day_low": {
+          "stock_price": 24.25,
+          "time": "2026-12-11 09:30:00-05:00",
+          "bs_contract_value": 2.99,
+          "theoretical_pnl": -17.01
+        },
+        "best_case": {
+          "value": 21.79,
+          "pnl": 1.79,
+          "time": "2026-12-11 09:58:00-05:00"
+        },
+        "worst_case": {
+          "value": 2.99,
+          "pnl": -17.01,
+          "time": "2026-12-11 09:30:00-05:00"
+        },
+        "left_on_table": 16.78,
+        "theta_note": "7DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-12 07:10:33 UTC",
+        "outcome": "loss",
+        "pnl": -14.99,
+        "primary_reason": "Stock opened against thesis (-1.56%). Contract OTM at open, premium decayed.",
+        "factors": [
+          "gap_opposed_thesis (-1.56%)",
+          "strike_outside_expected_move",
+          "news_decision_sell_correct",
+          "keywords_fired: upgrade, upgraded, downgrade, downgraded, weak",
+          "macro_active: fed, inflation",
+          "left_on_table: $+16.78 (+83.9% of cost)",
+          "spy_day: +0.44%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     }
   ],
