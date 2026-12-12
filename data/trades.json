@@ -6772,7 +6772,73 @@
         "sector_etf_change": null,
         "auto_note": "BIRK CALL | $-7.49 (-23.05%) | dollar_loser_1 | Strike $27.5 exp 2026-12-18 (7DTE) | IV 51.6% | SPY +0.44% | MACRO: fed, inflation"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-12 07:08:28 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bearish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [
+          "upgrade",
+          "upgraded",
+          "downgrade",
+          "downgraded",
+          "weak"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "soars",
+          "jumps",
+          "drops"
+        ],
+        "decision": "sell",
+        "decision_reason": "bearish ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {
+          "upgrade": null,
+          "upgraded": null,
+          "downgrade": null,
+          "downgraded": null,
+          "weak": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Can Birkenstock Get Back on Track? Analysts Weigh In",
+            "Birkenstock's weaker US demand and reliance on one style prompt UBS downgrade",
+            "Birkenstock: 3 Key Takeaways for Long-Term Investors",
+            "Birkenstock forecasts slower sales growth despite annual revenue rise",
+            "Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls",
+            "Everyday Creators Are Getting Paid to Link Household Brands to Serious Health Risks",
+            "Wall Street analysts downgrade Birkenstock after weak outlook",
+            "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
+            "Birkenstock (BIRK) Q4 2026 Earnings Call Transcript",
+            "Michael Burry Says He\u2019ll Buy More BIRK Stock After 23% Crash \u2013 Adds Birkenstock\u2019s Problem Is \u2018In The US Primarily\u2019"
+          ],
+          "spy": [
+            "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+            "Skydance Stock Was the S&P 500\u2019s Best on a Brutal Day, and an Insider Is Buying",
+            "How Long Did 27 Market Sell-Offs Last?",
+            "What's Happening Under The S&P 500's Nearly 10% Drop",
+            "Prices Fell 0.1% In November. Gasoline Did All Of It. Here's What Stocks Did The Last 6 Times",
+            "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
+            "Sell Tesla Above $350: Why Musk\u2019s Delayed Optimus Timeline Leaves a $20B Spending Gap",
+            "Pre-Markets Fight for Gains After Big Thursday Selloff",
+            "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+            "Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation"
+          ],
+          "spx": [
+            "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+            "MacKenzie Scott Vowed to Give \u2018Until the Safe Is Empty\u2019 as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here\u2019s What Her Pace Would Have Done to a 67-Year-Old\u2019s $1 Million",
+            "\u2018I Hope the Market Goes Down,\u2019 Suze Orman Said 4 Days Before Stocks Fell Almost 3%. Here\u2019s What Selling in the Last Panic Cost a 72-Year-Old With $600,000",
+            "Review & Preview: Baby Bounce",
+            "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros",
+            "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+            "US stocks end mostly higher and bonds gain as oil drops",
+            "Why Micron Stock Was Up Today",
+            "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+            "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
