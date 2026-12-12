@@ -6897,6 +6897,104 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 69,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-12",
+        "time": "15:55 PST",
+        "ticker": "MU",
+        "name": "MICRON TECHNOLOGY INC COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 682.5,
+        "expiration": "2026-12-14",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 756.75,
+        "premium": 0.95,
+        "cost": 95.0,
+        "bid": 0.68,
+        "spread": 0.27,
+        "iv_at_entry": 0.6729,
+        "otm_pct": 9.81,
+        "expected_move": {
+          "one_sigma_pct": 4.98,
+          "upper": 794.44,
+          "lower": 719.06,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 6.62,
+        "signal_dollar": 46.98,
+        "signal_first_appeared": "2026-12-12 10:23:10 UTC",
+        "spy_change": 0.25,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike"
+        ],
+        "iv_rank": 0.171,
+        "volume_ratio": 1.15,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "MU PUT | $+46.98 (+6.62%) | dollar_gainer_1 | Strike $682.5 exp 2026-12-14 (2DTE) | IV 67.3% | SPY +0.25% | MACRO: fed, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 70,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-12",
+        "time": "15:55 PST",
+        "ticker": "GUSH",
+        "name": "DIREXION SHARES ETF TRUST DAILY S&P OIL &",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 32.0,
+        "expiration": "2026-12-18",
+        "dte_at_entry": 6,
+        "T_at_entry": 0.016438,
+        "stock_price_at_entry": 30.04,
+        "premium": 0.6,
+        "cost": 60.0,
+        "bid": 0.1,
+        "spread": 0.5,
+        "iv_at_entry": 0.6143,
+        "otm_pct": 6.52,
+        "expected_move": {
+          "one_sigma_pct": 7.88,
+          "upper": 32.41,
+          "lower": 27.67,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -11.26,
+        "signal_dollar": -3.81,
+        "signal_first_appeared": "2026-12-12 10:23:10 UTC",
+        "spy_change": 0.25,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike"
+        ],
+        "iv_rank": 0.496,
+        "volume_ratio": 1.31,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "GUSH CALL | $-3.81 (-11.26%) | dollar_loser_1 | Strike $32.0 exp 2026-12-18 (6DTE) | IV 61.4% | SPY +0.25% | MACRO: fed, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -7682,6 +7780,33 @@
         },
         {
           "ticker": "NBIS",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "trades_entered": [
+        69,
+        70
+      ],
+      "skipped": [
+        {
+          "ticker": "CHRD",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "INSW",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "TDW",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
