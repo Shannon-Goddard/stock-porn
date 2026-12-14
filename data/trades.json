@@ -6941,7 +6941,63 @@
         "sector_etf_change": null,
         "auto_note": "MU PUT | $+46.98 (+6.62%) | dollar_gainer_1 | Strike $682.5 exp 2026-12-14 (2DTE) | IV 67.3% | SPY +0.25% | MACRO: fed, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-14 14:25:24 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "bearish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [
+          "tumbles"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "tumbles"
+        ],
+        "decision": "hold",
+        "decision_reason": "bearish ticker sentiment confirmed PUT thesis",
+        "keyword_outcomes": {
+          "tumbles": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Futures rise after the worst December start since the 1980s",
+            "AI trade set for 2 key rebuttals, Lutnick heads for Congress, G20 kicks off: What to watch this week",
+            "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+            "Wall St set for muted open as AI sector wobbles after losses\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+            "Dow Jones, Nasdaq, S&P 500 preview: Unsettled investors eye Micron, Oracle results",
+            "Micron Could Pass Nvidia as the S&P 500\u2019s Fastest Profit Grower",
+            "Micron and Wall Street are on different sides of a big question",
+            "HBM Could Take About 30% of \u201cGlobal DRAM Wafer Capacity\u201d in 2027, per Channel Checks. Bernstein\u2019s DRAM Worry Shrinks",
+            "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+            "Update: US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff"
+          ],
+          "spy": [
+            "1 Simple Idea To Cut The Deficit 30%. The Catch: 2072",
+            "Does The $2.1 Trillion Deficit Make Inflation Worse?",
+            "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+            "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+            "5 Sector ETFs That Beat the S&P 500 in 2026",
+            "Deficits Met Inflation Twice. T-Bills Kept $5 Million Safer Both Times",
+            "When The Mill Closed In The 1980s, He Took His Payout And Invested It In Stocks And Mutual Funds. He Took A Job As The Caretaker Of A Mobile Home Park. By 2023, Geoffrey Holt Had Enough To Leave His Town $3.8 Million",
+            "Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag",
+            "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+            "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus",
+            "Investors may be underestimating the risk of an economic slowdown, Goldman Sachs strategist warns",
+            "Wall St set for muted open as AI sector wobbles after losses\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+            "Dow Jones, Nasdaq, S&P 500 preview: Unsettled investors eye Micron, Oracle results",
+            "What Sent Shopify (SHOP) Stock Higher?",
+            "Do Dominion's Dividends Make Up For A Lagging Stock?",
+            "Micron Could Pass Nvidia as the S&P 500\u2019s Fastest Profit Grower",
+            "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+            "How Big Could Dell Stock's Next Fall Be?",
+            "Futures rise after the worst December start since the 1980s"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -6990,7 +7046,48 @@
         "sector_etf_change": null,
         "auto_note": "GUSH CALL | $-3.81 (-11.26%) | dollar_loser_1 | Strike $32.0 exp 2026-12-18 (6DTE) | IV 61.4% | SPY +0.25% | MACRO: fed, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-14 14:25:24 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "tumbles"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "1 Simple Idea To Cut The Deficit 30%. The Catch: 2072",
+            "Does The $2.1 Trillion Deficit Make Inflation Worse?",
+            "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+            "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+            "5 Sector ETFs That Beat the S&P 500 in 2026",
+            "Deficits Met Inflation Twice. T-Bills Kept $5 Million Safer Both Times",
+            "When The Mill Closed In The 1980s, He Took His Payout And Invested It In Stocks And Mutual Funds. He Took A Job As The Caretaker Of A Mobile Home Park. By 2023, Geoffrey Holt Had Enough To Leave His Town $3.8 Million",
+            "Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag",
+            "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+            "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus",
+            "Investors may be underestimating the risk of an economic slowdown, Goldman Sachs strategist warns",
+            "Wall St set for muted open as AI sector wobbles after losses\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+            "Dow Jones, Nasdaq, S&P 500 preview: Unsettled investors eye Micron, Oracle results",
+            "What Sent Shopify (SHOP) Stock Higher?",
+            "Do Dominion's Dividends Make Up For A Lagging Stock?",
+            "Micron Could Pass Nvidia as the S&P 500\u2019s Fastest Profit Grower",
+            "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+            "How Big Could Dell Stock's Next Fall Be?",
+            "Futures rise after the worst December start since the 1980s"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
