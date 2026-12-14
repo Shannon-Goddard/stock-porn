@@ -302,6 +302,74 @@
         2,
         3
       ]
+    },
+    {
+      "id": 5,
+      "written_date": "2026-12-14",
+      "resolve_by": "2027-02-08",
+      "sector": "Energy",
+      "signal_etf": "UNG",
+      "direction": "bullish",
+      "thesis": "Sector rotation signal: Energy. UNG +12.60% (1wk) / +14.20% (2wk) vs SPY. Options flow anomaly on UNG: 3.93x avg call volume. Top keywords this week: 'futures', 'worth', 'street', 'years', 'tesla'. Direction: bullish. Top picks: SLB (-10.2% wk), AR (-10.0% wk), COP (-6.7% wk).",
+      "evidence": {
+        "etf_week_return": 12.6,
+        "etf_two_week_return": 14.2,
+        "options_flow_ratio": 3.93,
+        "top_keywords": [
+          "futures",
+          "worth",
+          "street",
+          "years",
+          "tesla",
+          "roblox",
+          "higher",
+          "bitcoin",
+          "nvidia",
+          "spacex"
+        ],
+        "spy_week_return": -3.13
+      },
+      "top_keywords": [
+        "futures",
+        "worth",
+        "street",
+        "years",
+        "tesla",
+        "roblox",
+        "higher",
+        "bitcoin",
+        "nvidia",
+        "spacex"
+      ],
+      "picks": [
+        {
+          "ticker": "SLB",
+          "direction": "bullish",
+          "price_at_prediction": 44.11,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "AR",
+          "direction": "bullish",
+          "price_at_prediction": 33.83,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "COP",
+          "direction": "bullish",
+          "price_at_prediction": 128.37,
+          "price_at_resolution": null,
+          "pct_change": null
+        }
+      ],
+      "status": "open",
+      "resolution": null,
+      "linked_thesis_ids": [
+        1,
+        4
+      ]
     }
   ]
 }
