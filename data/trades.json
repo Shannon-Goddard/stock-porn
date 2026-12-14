@@ -7199,6 +7199,106 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 71,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-14",
+        "time": "15:55 PST",
+        "ticker": "SHOP",
+        "name": "SHOPIFY INC CL A SUB VTG SHS",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 150.0,
+        "expiration": "2026-12-18",
+        "dte_at_entry": 4,
+        "T_at_entry": 0.010959,
+        "stock_price_at_entry": 161.28,
+        "premium": 0.92,
+        "cost": 92.0,
+        "bid": 0.64,
+        "spread": 0.28,
+        "iv_at_entry": 0.6924,
+        "otm_pct": 6.99,
+        "expected_move": {
+          "one_sigma_pct": 7.25,
+          "upper": 172.97,
+          "lower": 149.59,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 10.31,
+        "signal_dollar": 15.08,
+        "signal_first_appeared": "2026-12-12 10:23:10 UTC",
+        "spy_change": -0.89,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "inflation",
+          "rate hike"
+        ],
+        "iv_rank": 0.64,
+        "volume_ratio": 1.24,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SHOP PUT | $+15.08 (+10.31%) | dollar_gainer_1 | Strike $150.0 exp 2026-12-18 (4DTE) | IV 69.2% | SPY -0.89% | MACRO: fed, inflation, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 72,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-14",
+        "time": "15:55 PST",
+        "ticker": "CHRD",
+        "name": "CHORD ENERGY CORPORATION COM NEW",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 125.0,
+        "expiration": "2026-12-18",
+        "dte_at_entry": 4,
+        "T_at_entry": 0.010959,
+        "stock_price_at_entry": 114.24,
+        "premium": 0.3,
+        "cost": 30.0,
+        "bid": 0.05,
+        "spread": 0.25,
+        "iv_at_entry": 0.4463,
+        "otm_pct": 9.42,
+        "expected_move": {
+          "one_sigma_pct": 4.67,
+          "upper": 119.58,
+          "lower": 108.9,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -7.82,
+        "signal_dollar": -9.69,
+        "signal_first_appeared": "2026-12-12 10:23:10 UTC",
+        "spy_change": -0.89,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "inflation",
+          "rate hike"
+        ],
+        "iv_rank": 1.372,
+        "volume_ratio": 0.75,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "CHRD CALL | $-9.69 (-7.82%) | dollar_loser_1 | Strike $125.0 exp 2026-12-18 (4DTE) | IV 44.6% | SPY -0.89% | MACRO: fed, inflation, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -8013,6 +8113,21 @@
           "ticker": "TDW",
           "type": "CALL",
           "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "trades_entered": [
+        71,
+        72
+      ],
+      "skipped": [
+        {
+          "ticker": "MU",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]

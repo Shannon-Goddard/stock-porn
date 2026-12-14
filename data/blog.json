@@ -978,5 +978,27 @@
     "subtitle": "GUSH closed at $30.04 on 2026-12-12, ranking dollar_loser_1 with -11.26% ($-3.81). Strike $32.0 CALL exp 2026-12-18 (6DTE). IV at entry: 61.4%. Cost: $60.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.8786 (stock open $31.72) at 2026-12-11 09:30:00-05:00. P&L: $+27.86. Left on table: $+0.00. Thesis confirmed. with_thesis. News: sell. P&L: $+27.86.",
     "pnl": 27.86,
     "won": true
+  },
+  {
+    "id": 71,
+    "date": "2026-12-14",
+    "ticker": "SHOP",
+    "type": "PUT",
+    "trade_id": 71,
+    "title": "SHOP PUT \u2014 2026-12-14",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 72,
+    "date": "2026-12-14",
+    "ticker": "CHRD",
+    "type": "CALL",
+    "trade_id": 72,
+    "title": "CHRD CALL \u2014 2026-12-14",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
