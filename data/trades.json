@@ -9,8 +9,8 @@
       4
     ]
   },
-  "balance": -3282.11,
-  "clean_balance": -3155.37,
+  "balance": -3265.06,
+  "clean_balance": -3138.32,
   "starting_balance": 0.0,
   "first_trade_date": "2026-08-24",
   "trades": [
@@ -6900,7 +6900,7 @@
     },
     {
       "id": 69,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-12-12",
         "time": "15:55 PST",
@@ -6957,7 +6957,7 @@
         "decision": "hold",
         "decision_reason": "bearish ticker sentiment confirmed PUT thesis",
         "keyword_outcomes": {
-          "tumbles": null
+          "tumbles": "loss"
         },
         "raw_headlines": {
           "ticker": [
@@ -6998,14 +6998,68 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-12-11",
+        "time": "2026-12-11 09:49:00-05:00",
+        "stock_open_price": 737.6201,
+        "sell_option_price": 0.8419,
+        "sell_contract_value": 84.19,
+        "sell_trigger": "hold_20min",
+        "gap_direction": "with_thesis",
+        "gap_pct": -2.53,
+        "pnl": -10.81
+      },
+      "fomo": {
+        "sell_contract_value": 84.19,
+        "sell_pnl": -10.81,
+        "theta_burned_at_sell": -1.99,
+        "theta_per_min": -0.104964,
+        "day_high": {
+          "stock_price": 744.0,
+          "time": "2026-12-11 09:34:00-05:00",
+          "bs_contract_value": 58.36,
+          "theoretical_pnl": -36.64
+        },
+        "day_low": {
+          "stock_price": 719.57,
+          "time": "2026-12-11 09:59:00-05:00",
+          "bs_contract_value": 240.76,
+          "theoretical_pnl": 145.76
+        },
+        "best_case": {
+          "value": 240.76,
+          "pnl": 145.76,
+          "time": "2026-12-11 09:59:00-05:00"
+        },
+        "worst_case": {
+          "value": 58.36,
+          "pnl": -36.64,
+          "time": "2026-12-11 09:34:00-05:00"
+        },
+        "left_on_table": 156.57,
+        "theta_note": "2DTE: Theta minimal at open, stock direction dominates. Est. $1.99 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-14 14:31:28 UTC",
+        "outcome": "loss",
+        "pnl": -10.81,
+        "primary_reason": "Strike outside 1sigma expected move \u2014 needed outsized gap that didn't materialize.",
+        "factors": [
+          "gap_confirmed_thesis (-2.53%)",
+          "strike_outside_expected_move",
+          "news_decision_hold_incorrect",
+          "keywords_fired: tumbles",
+          "macro_active: fed, rate hike",
+          "left_on_table: $+156.57 (+164.8% of cost)",
+          "spy_day: +0.25%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     },
     {
       "id": 70,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-12-12",
         "time": "15:55 PST",
@@ -7088,9 +7142,62 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-12-11",
+        "time": "2026-12-11 09:30:00-05:00",
+        "stock_open_price": 31.72,
+        "sell_option_price": 0.8786,
+        "sell_contract_value": 87.86,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "with_thesis",
+        "gap_pct": 5.59,
+        "pnl": 27.86
+      },
+      "fomo": {
+        "sell_contract_value": 87.86,
+        "sell_pnl": 27.86,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.015421,
+        "day_high": {
+          "stock_price": 31.72,
+          "time": "2026-12-11 09:30:00-05:00",
+          "bs_contract_value": 87.86,
+          "theoretical_pnl": 27.86
+        },
+        "day_low": {
+          "stock_price": 30.43,
+          "time": "2026-12-11 10:00:00-05:00",
+          "bs_contract_value": 39.02,
+          "theoretical_pnl": -20.98
+        },
+        "best_case": {
+          "value": 87.86,
+          "pnl": 27.86,
+          "time": "2026-12-11 09:30:00-05:00"
+        },
+        "worst_case": {
+          "value": 39.02,
+          "pnl": -20.98,
+          "time": "2026-12-11 10:00:00-05:00"
+        },
+        "left_on_table": 0.0,
+        "theta_note": "6DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-14 14:31:28 UTC",
+        "outcome": "win",
+        "pnl": 27.86,
+        "primary_reason": "Thesis confirmed. with_thesis. News: sell. P&L: $+27.86.",
+        "factors": [
+          "gap_confirmed_thesis (+5.59%)",
+          "strike_inside_expected_move",
+          "news_decision_sell_incorrect",
+          "macro_active: fed, rate hike",
+          "left_on_table: $+0.00 (+0.0% of cost)",
+          "spy_day: +0.25%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     }
   ],
