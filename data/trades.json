@@ -7244,7 +7244,60 @@
         "sector_etf_change": null,
         "auto_note": "SHOP PUT | $+15.08 (+10.31%) | dollar_gainer_1 | Strike $150.0 exp 2026-12-18 (4DTE) | IV 69.2% | SPY -0.89% | MACRO: fed, inflation, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-15 11:34:19 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "falls",
+          "drops"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Cathie Wood\u2019s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+            "Top 5 Non-AI Stocks to Buy and Hold for Next 5 Years",
+            "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
+            "Shopify (SHOP) Stock Looks Overvalued Despite Strong Cash Flow Growth",
+            "Five Below vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
+            "Cathie Wood Just Bought $18.5 Million of Nvidia's Biggest Rival",
+            "Musk: Asking Grok Bot First \u201cWill Save You Thousands of Dollars.\u201d Meta\u2019s Muse Got There First",
+            "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus",
+            "What Sent Shopify (SHOP) Stock Higher?",
+            "What Did Shopify Say Before Its Stock Took Off?"
+          ],
+          "spy": [
+            "Barron\u2019s Jack Hough Says Dividends Gave Rise to the Stock Market, Not the Other Way Around",
+            "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down.",
+            "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
+            "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+            "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: \u2018It\u2019s Just Lazy\u2019",
+            "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
+            "Fastenal More Than Tripled Its Regular Dividend. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Now",
+            "Suze Orman Says the S&P 500 Needs to Reclaim 7,400 Before the Market Can Turn Around",
+            "Big Week of Data and G20 News, but Starting Quietly",
+            "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next"
+          ],
+          "spx": [
+            "The stock market is pricing in an earnings collapse that may never come",
+            "It's Not Just \"Trumpflation\" -- President Trump's Policies Are Driving Investors Away From U.S. Stocks. See What Global Pension Experts Had to Say.",
+            "How Much More Could Occidental Stock Fall?",
+            "Can Johnson & Johnson Stock Jump 30%?",
+            "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+            "Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus",
+            "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
+            "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
+            "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
+            "Stocks Set to Rebound After Oracle Eases AI Jitters"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -7294,7 +7347,58 @@
         "sector_etf_change": null,
         "auto_note": "CHRD CALL | $-9.69 (-7.82%) | dollar_loser_1 | Strike $125.0 exp 2026-12-18 (4DTE) | IV 44.6% | SPY -0.89% | MACRO: fed, inflation, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-15 11:34:19 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bearish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [
+          "downgrade"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "falls",
+          "drops"
+        ],
+        "decision": "sell",
+        "decision_reason": "bearish ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {
+          "downgrade": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Chord Energy (CHRD) Stock Gets Fair Value Trim As Analysts Weigh Cost Pressures",
+            "Chord Energy (CHRD) Stock Looks Reasonable Following Its 49% 5 Year Return",
+            "Why Chord Energy Stock Is Under Pressure After Analyst Downgrades",
+            "Is Chord Energy (CHRD) Undervalued After UBS Turned Neutral?"
+          ],
+          "spy": [
+            "Barron\u2019s Jack Hough Says Dividends Gave Rise to the Stock Market, Not the Other Way Around",
+            "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down.",
+            "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
+            "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+            "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: \u2018It\u2019s Just Lazy\u2019",
+            "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
+            "Fastenal More Than Tripled Its Regular Dividend. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Now",
+            "Suze Orman Says the S&P 500 Needs to Reclaim 7,400 Before the Market Can Turn Around",
+            "Big Week of Data and G20 News, but Starting Quietly",
+            "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next"
+          ],
+          "spx": [
+            "The stock market is pricing in an earnings collapse that may never come",
+            "It's Not Just \"Trumpflation\" -- President Trump's Policies Are Driving Investors Away From U.S. Stocks. See What Global Pension Experts Had to Say.",
+            "How Much More Could Occidental Stock Fall?",
+            "Can Johnson & Johnson Stock Jump 30%?",
+            "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+            "Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus",
+            "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
+            "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
+            "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
+            "Stocks Set to Rebound After Oracle Eases AI Jitters"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
