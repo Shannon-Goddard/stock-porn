@@ -7510,6 +7510,102 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 73,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-15",
+        "time": "15:55 PST",
+        "ticker": "CEG",
+        "name": "CONSTELLATION ENERGY CORP COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 227.5,
+        "expiration": "2026-12-18",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 245.46,
+        "premium": 1.0,
+        "cost": 100.0,
+        "bid": 0.65,
+        "spread": 0.35,
+        "iv_at_entry": 0.6257,
+        "otm_pct": 7.32,
+        "expected_move": {
+          "one_sigma_pct": 5.67,
+          "upper": 259.38,
+          "lower": 231.54,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 4.14,
+        "signal_dollar": 9.76,
+        "signal_first_appeared": "2026-12-15 14:53:24 UTC",
+        "spy_change": -0.64,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.257,
+        "volume_ratio": 0.54,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "CEG PUT | $+9.76 (+4.14%) | dollar_gainer_1 | Strike $227.5 exp 2026-12-18 (3DTE) | IV 62.6% | SPY -0.64% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 74,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-15",
+        "time": "15:55 PST",
+        "ticker": "VIRT",
+        "name": "VIRTU FINL INC CL A",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 55.0,
+        "expiration": "2026-12-18",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 52.24,
+        "premium": 0.5,
+        "cost": 50.0,
+        "bid": 0.2,
+        "spread": 0.3,
+        "iv_at_entry": 0.7295,
+        "otm_pct": 5.28,
+        "expected_move": {
+          "one_sigma_pct": 6.61,
+          "upper": 55.69,
+          "lower": 48.79,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -5.89,
+        "signal_dollar": -3.27,
+        "signal_first_appeared": "2026-12-15 14:53:25 UTC",
+        "spy_change": -0.64,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 1.708,
+        "volume_ratio": 0.79,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "VIRT CALL | $-3.27 (-5.89%) | dollar_loser_1 | Strike $55.0 exp 2026-12-18 (3DTE) | IV 73.0% | SPY -0.64% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -8339,6 +8435,21 @@
           "ticker": "MU",
           "type": "PUT",
           "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "trades_entered": [
+        73,
+        74
+      ],
+      "skipped": [
+        {
+          "ticker": "NBIZ",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
