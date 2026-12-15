@@ -985,10 +985,13 @@
     "ticker": "SHOP",
     "type": "PUT",
     "trade_id": 71,
-    "title": "SHOP PUT \u2014 2026-12-14",
+    "title": "SHOP PUT \u2014 2026-12-14: Made $4.54",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "SHOP closed at $161.28 on 2026-12-14, ranking dollar_gainer_1 with +10.31% ($+15.08). Strike $150.0 PUT exp 2026-12-18 (4DTE). IV at entry: 69.2%. Cost: $92.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.9654 (stock open $161.01) at 2026-12-14 09:30:00-05:00. P&L: $+4.54. Left on table: $+13.30. Thesis confirmed. with_thesis. News: sell. P&L: $+4.54.",
+    "pnl": 4.54,
+    "won": true
   },
   {
     "id": 72,
@@ -996,9 +999,12 @@
     "ticker": "CHRD",
     "type": "CALL",
     "trade_id": 72,
-    "title": "CHRD CALL \u2014 2026-12-14",
+    "title": "CHRD CALL \u2014 2026-12-14: Lost $18.73",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "CHRD closed at $114.24 on 2026-12-14, ranking dollar_loser_1 with -7.82% ($-9.69). Strike $125.0 CALL exp 2026-12-18 (4DTE). IV at entry: 44.6%. Cost: $30.00. News scan: bearish \u2014 decision: sell. Sold at option value $0.1127 (stock open $115.6) at 2026-12-14 09:30:00-05:00. P&L: $-18.73. Left on table: $+15.22. Strike outside 1sigma expected move \u2014 needed outsized gap that didn't materialize.",
+    "pnl": -18.73,
+    "won": false
   }
 ]
