@@ -2,10 +2,10 @@ name: Paper Trade Entry
 
 on:
   schedule:
-    # 3:55 PM PST = 23:55 UTC (PST/standard time, UTC-8, Nov-Mar)
-    # 3:55 PM PDT = 22:55 UTC (PDT/daylight time, UTC-7, Mar-Nov)
+    # 12:55 PM PST = 20:55 UTC (PST/standard time, UTC-8, Nov-Mar)
+    # 12:55 PM PDT = 19:55 UTC (PDT/daylight time, UTC-7, Mar-Nov)
     # DST ended Nov 2 2026 — running standard time only until Mar 2027
-    - cron: '55 23 * * 1-5'
+    - cron: '55 20 * * 1-5'
   workflow_dispatch:
 
 jobs:
@@ -31,6 +31,6 @@ jobs:
         run: |
           git config user.email "action@github.com"
           git config user.name "GitHub Action"
-          git add data/trades.json data/blog.json
+          git add data/trades.json data/blog.json data/metadata.json
           git diff --staged --quiet || git commit -m "paper trade entry $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push
