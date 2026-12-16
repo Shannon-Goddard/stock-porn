@@ -1,50 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "WLY",
-      "name": "WILEY JOHN & SONS INC CL A",
+      "ticker": "SKUU",
+      "name": "GRANITESHARES ETF TR 2X LNG SK HYNIX",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 45.36,
-      "changePct": -1.56,
-      "changeDollar": -0.72,
-      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
+      "price": 10.94,
+      "changePct": 18.27,
+      "changeDollar": 1.69,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "NEBX",
+      "name": "Tradr 2X Long NBIS Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.71,
+      "changePct": 17.95,
+      "changeDollar": 1.63,
+      "signal_first_appeared": "2026-12-16 21:39:41 UTC"
+    },
+    {
+      "ticker": "MULL",
+      "name": "GRANITESHARES ETF TR 2X LO MU DA ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.95,
+      "changePct": 15.27,
+      "changeDollar": 1.45,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "CLS",
+      "name": "CELESTICA INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 230.11,
+      "changePct": 13.12,
+      "changeDollar": 26.69,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "TPB",
+      "name": "TURNING PT BRANDS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 56.71,
+      "changePct": 12.3,
+      "changeDollar": 6.21,
+      "signal_first_appeared": "2026-12-16 21:39:41 UTC"
+    },
+    {
+      "ticker": "ENTG",
+      "name": "ENTEGRIS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 151.25,
+      "changePct": 12.2,
+      "changeDollar": 16.45,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "UCTT",
+      "name": "ULTRA CLEAN HLDGS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 38.02,
+      "changePct": 11.99,
+      "changeDollar": 4.07,
+      "signal_first_appeared": "2026-12-16 21:39:41 UTC"
+    },
+    {
+      "ticker": "P",
+      "name": "EVERPURE INC CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 121.16,
+      "changePct": 11.88,
+      "changeDollar": 12.87,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "AXTI",
+      "name": "AXT INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 35.26,
+      "changePct": 11.3,
+      "changeDollar": 3.58,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 347.8,
+      "changePct": 11.06,
+      "changeDollar": 34.64,
+      "signal_first_appeared": "2026-12-16 21:39:41 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "WLY",
-      "name": "WILEY JOHN & SONS INC CL A",
+      "ticker": "SOXS",
+      "name": "DIREXION SHARES ETF TRUST DAI SEM 3X ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 45.36,
-      "changePct": -1.56,
-      "changeDollar": -0.72,
-      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
+      "price": 43.95,
+      "changePct": -19.3,
+      "changeDollar": -10.51,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 45.21,
+      "changePct": -8.8,
+      "changeDollar": -4.36,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "BETA",
+      "name": "BETA TECHNOLOGIES INC COM SHS CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 14.21,
+      "changePct": -6.51,
+      "changeDollar": -0.99,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "LVS",
+      "name": "LAS VEGAS SANDS CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 34.24,
+      "changePct": -6.09,
+      "changeDollar": -2.22,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "SLS",
+      "name": "SELLAS LIFE SCIENCES GROUP INC COM NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.72,
+      "changePct": -5.8,
+      "changeDollar": -0.66,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "SCO",
+      "name": "PROSHARES TR II ULSHT BLOOMB OIL",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 21.64,
+      "changePct": -5.5,
+      "changeDollar": -1.26,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "FDMT",
+      "name": "4D MOLECULAR THERAPEUTICS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.0,
+      "changePct": -4.94,
+      "changeDollar": -0.52,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "BBW",
+      "name": "BUILD-A-BEAR WORKSHOP INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 18.65,
+      "changePct": -4.7,
+      "changeDollar": -0.92,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "AVEX",
+      "name": "AEVEX CORP COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 16.05,
+      "changePct": -4.63,
+      "changeDollar": -0.78,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "COIN",
+      "name": "COINBASE GLOBAL INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 86.57,
+      "changePct": -4.13,
+      "changeDollar": -3.73,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "WLY",
-      "name": "WILEY JOHN & SONS INC CL A",
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 45.36,
-      "changePct": -1.56,
-      "changeDollar": -0.72,
-      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
+      "price": 347.8,
+      "changePct": 11.06,
+      "changeDollar": 34.64,
+      "signal_first_appeared": "2026-12-16 21:39:41 UTC"
+    },
+    {
+      "ticker": "CLS",
+      "name": "CELESTICA INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 230.11,
+      "changePct": 13.12,
+      "changeDollar": 26.69,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "ENTG",
+      "name": "ENTEGRIS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 151.25,
+      "changePct": 12.2,
+      "changeDollar": 16.45,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "P",
+      "name": "EVERPURE INC CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 121.16,
+      "changePct": 11.88,
+      "changeDollar": 12.87,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "TPB",
+      "name": "TURNING PT BRANDS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 56.71,
+      "changePct": 12.3,
+      "changeDollar": 6.21,
+      "signal_first_appeared": "2026-12-16 21:39:41 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "WLY",
-      "name": "WILEY JOHN & SONS INC CL A",
+      "ticker": "SOXS",
+      "name": "DIREXION SHARES ETF TRUST DAI SEM 3X ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 45.36,
-      "changePct": -1.56,
-      "changeDollar": -0.72,
-      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
+      "price": 43.95,
+      "changePct": -19.3,
+      "changeDollar": -10.51,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 45.21,
+      "changePct": -8.8,
+      "changeDollar": -4.36,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "COIN",
+      "name": "COINBASE GLOBAL INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 86.57,
+      "changePct": -4.13,
+      "changeDollar": -3.73,
+      "signal_first_appeared": "2026-12-16 21:39:39 UTC"
+    },
+    {
+      "ticker": "LVS",
+      "name": "LAS VEGAS SANDS CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 34.24,
+      "changePct": -6.09,
+      "changeDollar": -2.22,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
+    },
+    {
+      "ticker": "SCO",
+      "name": "PROSHARES TR II ULSHT BLOOMB OIL",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 21.64,
+      "changePct": -5.5,
+      "changeDollar": -1.26,
+      "signal_first_appeared": "2026-12-16 21:39:40 UTC"
     }
   ]
 }
