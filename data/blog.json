@@ -1013,10 +1013,13 @@
     "ticker": "CEG",
     "type": "PUT",
     "trade_id": 73,
-    "title": "CEG PUT \u2014 2026-12-15",
+    "title": "CEG PUT \u2014 2026-12-15: Made $79.89",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "CEG closed at $245.46 on 2026-12-15, ranking dollar_gainer_1 with +4.14% ($+9.76). Strike $227.5 PUT exp 2026-12-18 (3DTE). IV at entry: 62.6%. Cost: $100.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.7989 (stock open $236.97) at 2026-12-15 09:30:00-05:00. P&L: $+79.89. Left on table: $+2.95. Thesis confirmed. with_thesis. News: sell. P&L: $+79.89.",
+    "pnl": 79.89,
+    "won": true
   },
   {
     "id": 74,
@@ -1024,9 +1027,12 @@
     "ticker": "VIRT",
     "type": "CALL",
     "trade_id": 74,
-    "title": "VIRT CALL \u2014 2026-12-15",
+    "title": "VIRT CALL \u2014 2026-12-15: Made $123.33",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "VIRT closed at $52.24 on 2026-12-15, ranking dollar_loser_1 with -5.89% ($-3.27). Strike $55.0 CALL exp 2026-12-18 (3DTE). IV at entry: 73.0%. Cost: $50.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.7333 (stock open $55.5) at 2026-12-15 09:30:00-05:00. P&L: $+123.33. Left on table: $+31.69. Thesis confirmed. with_thesis. News: sell. P&L: $+123.33.",
+    "pnl": 123.33,
+    "won": true
   }
 ]

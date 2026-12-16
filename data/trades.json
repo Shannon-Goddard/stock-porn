@@ -9,8 +9,8 @@
       4
     ]
   },
-  "balance": -3279.25,
-  "clean_balance": -3152.51,
+  "balance": -3076.03,
+  "clean_balance": -2949.29,
   "starting_balance": 0.0,
   "first_trade_date": "2026-08-24",
   "trades": [
@@ -7513,7 +7513,7 @@
     },
     {
       "id": 73,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-12-15",
         "time": "15:55 PST",
@@ -7605,14 +7605,67 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-12-15",
+        "time": "2026-12-15 09:30:00-05:00",
+        "stock_open_price": 236.97,
+        "sell_option_price": 1.7989,
+        "sell_contract_value": 179.89,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "with_thesis",
+        "gap_pct": -3.46,
+        "pnl": 79.89
+      },
+      "fomo": {
+        "sell_contract_value": 179.89,
+        "sell_pnl": 79.89,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.091476,
+        "day_high": {
+          "stock_price": 245.99,
+          "time": "2026-12-15 09:51:00-05:00",
+          "bs_contract_value": 49.04,
+          "theoretical_pnl": -50.96
+        },
+        "day_low": {
+          "stock_price": 236.84,
+          "time": "2026-12-15 09:30:00-05:00",
+          "bs_contract_value": 182.84,
+          "theoretical_pnl": 82.84
+        },
+        "best_case": {
+          "value": 182.84,
+          "pnl": 82.84,
+          "time": "2026-12-15 09:30:00-05:00"
+        },
+        "worst_case": {
+          "value": 49.04,
+          "pnl": -50.96,
+          "time": "2026-12-15 09:51:00-05:00"
+        },
+        "left_on_table": 2.95,
+        "theta_note": "3DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-16 07:06:27 UTC",
+        "outcome": "win",
+        "pnl": 79.89,
+        "primary_reason": "Thesis confirmed. with_thesis. News: sell. P&L: $+79.89.",
+        "factors": [
+          "gap_confirmed_thesis (-3.46%)",
+          "strike_at_edge_expected_move",
+          "news_decision_sell_incorrect",
+          "macro_active: war",
+          "left_on_table: $+2.95 (+3.0% of cost)",
+          "spy_day: -0.64%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     },
     {
       "id": 74,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-12-15",
         "time": "15:55 PST",
@@ -7694,9 +7747,62 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-12-15",
+        "time": "2026-12-15 09:30:00-05:00",
+        "stock_open_price": 55.5,
+        "sell_option_price": 1.7333,
+        "sell_contract_value": 173.33,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "with_thesis",
+        "gap_pct": 6.24,
+        "pnl": 123.33
+      },
+      "fomo": {
+        "sell_contract_value": 173.33,
+        "sell_pnl": 123.33,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.045228,
+        "day_high": {
+          "stock_price": 56.03,
+          "time": "2026-12-15 09:30:00-05:00",
+          "bs_contract_value": 205.02,
+          "theoretical_pnl": 155.02
+        },
+        "day_low": {
+          "stock_price": 51.071,
+          "time": "2026-12-15 09:57:00-05:00",
+          "bs_contract_value": 22.49,
+          "theoretical_pnl": -27.51
+        },
+        "best_case": {
+          "value": 205.02,
+          "pnl": 155.02,
+          "time": "2026-12-15 09:30:00-05:00"
+        },
+        "worst_case": {
+          "value": 22.49,
+          "pnl": -27.51,
+          "time": "2026-12-15 09:57:00-05:00"
+        },
+        "left_on_table": 31.69,
+        "theta_note": "3DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-16 07:06:27 UTC",
+        "outcome": "win",
+        "pnl": 123.33,
+        "primary_reason": "Thesis confirmed. with_thesis. News: sell. P&L: $+123.33.",
+        "factors": [
+          "gap_confirmed_thesis (+6.24%)",
+          "strike_inside_expected_move",
+          "news_decision_sell_incorrect",
+          "macro_active: war",
+          "left_on_table: $+31.69 (+63.4% of cost)",
+          "spy_day: -0.64%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     }
   ],
