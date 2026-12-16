@@ -7553,7 +7553,58 @@
         "sector_etf_change": null,
         "auto_note": "CEG PUT | $+9.76 (+4.14%) | dollar_gainer_1 | Strike $227.5 exp 2026-12-18 (3DTE) | IV 62.6% | SPY -0.64% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-16 07:04:46 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "bearish",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [
+          "warning"
+        ],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Constellation Energy (CEG) Stock May Look Reasonable After Fresh Nuclear Growth News",
+            "Constellation Energy Is Down 36% in 2026 Despite a 66% Earnings Jump: Sell, or Load Up?",
+            "Trump Media Stock Closes at an All-Time Low as Shareholders Approve a Fusion Merger",
+            "Vistra Can\u2019t Shake Its 2026 Slump: Why Wells Fargo Sees 55% Upside",
+            "Constellation Energy Has Lost 38% in a Year. Wells Fargo Still Sees $352",
+            "How Will CEG's Capital Allocation Strategy Support Long-Term Growth?",
+            "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?",
+            "Is Constellation Energy Riskier Than It Looks?",
+            "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks."
+          ],
+          "spy": [
+            "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
+            "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
+            "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two \u201cTimes You Wanted To Be Buying The Market Hand Over Fist.\u201d",
+            "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can\u2019t",
+            "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+            "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
+            "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
+            "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
+            "The $3 Million Retiree and Nvidia\u2019s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
+            "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn\u2019t the Whole Story"
+          ],
+          "spx": [
+            "Have strategists been overly bearish since the 2008 financial crisis?",
+            "How bitcoin is being affected as hot PPI lifts Fed hike odds",
+            "Global Equities Sentiment \u2018A Lot Worse\u2019 Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments\u2019 Drew Pettit",
+            "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
+            "The Stock Market Has Taken 3 Big Hits in 5 Weeks. Here\u2019s What History Says Could Happen in 2027.",
+            "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
+            "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
+            "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+            "Morgan Stanley's Mike Wilson Says Buy the Dip as Fed Hawkishness Peaks",
+            "S&P 500 Is 48 Points From a Red Year 2 Months After Record High"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -7601,7 +7652,48 @@
         "sector_etf_change": null,
         "auto_note": "VIRT CALL | $-3.27 (-5.89%) | dollar_loser_1 | Strike $55.0 exp 2026-12-18 (3DTE) | IV 73.0% | SPY -0.64% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-16 07:04:46 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "bearish",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [
+          "warning"
+        ],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
+            "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
+            "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two \u201cTimes You Wanted To Be Buying The Market Hand Over Fist.\u201d",
+            "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can\u2019t",
+            "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+            "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
+            "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
+            "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
+            "The $3 Million Retiree and Nvidia\u2019s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
+            "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn\u2019t the Whole Story"
+          ],
+          "spx": [
+            "Have strategists been overly bearish since the 2008 financial crisis?",
+            "How bitcoin is being affected as hot PPI lifts Fed hike odds",
+            "Global Equities Sentiment \u2018A Lot Worse\u2019 Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments\u2019 Drew Pettit",
+            "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
+            "The Stock Market Has Taken 3 Big Hits in 5 Weeks. Here\u2019s What History Says Could Happen in 2027.",
+            "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
+            "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
+            "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+            "Morgan Stanley's Mike Wilson Says Buy the Dip as Fed Hawkishness Peaks",
+            "S&P 500 Is 48 Points From a Red Year 2 Months After Record High"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
