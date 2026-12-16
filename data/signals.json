@@ -1,310 +1,50 @@
 {
   "topGainers": [
     {
-      "ticker": "AMBA",
-      "name": "AMBARELLA INC SHS",
+      "ticker": "WLY",
+      "name": "WILEY JOHN & SONS INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 31.74,
-      "changePct": 6.51,
-      "changeDollar": 1.94,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "HSAI",
-      "name": "HESAI GROUP SPONSORED ADS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 14.48,
-      "changePct": 6.16,
-      "changeDollar": 0.84,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "ARM",
-      "name": "ARM HOLDINGS PLC SPONSORED ADS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 160.91,
-      "changePct": 5.93,
-      "changeDollar": 9.01,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "KOD",
-      "name": "KODIAK SCIENCES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 126.1,
-      "changePct": 5.93,
-      "changeDollar": 7.06,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "VSAT",
-      "name": "VIASAT INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 66.06,
-      "changePct": 5.63,
-      "changeDollar": 3.52,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "FDMT",
-      "name": "4D MOLECULAR THERAPEUTICS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.74,
-      "changePct": 5.4,
-      "changeDollar": 0.55,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "CBRS",
-      "name": "CEREBRAS SYSTEMS INC COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 107.35,
-      "changePct": 5.21,
-      "changeDollar": 5.32,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "SOXL",
-      "name": "DIREXION SHARES ETF TRUST DAI SEM BUL ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 32.07,
-      "changePct": 4.43,
-      "changeDollar": 1.36,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "DFTX",
-      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 32.85,
-      "changePct": 4.32,
-      "changeDollar": 1.36,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "CEG",
-      "name": "CONSTELLATION ENERGY CORP COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 245.46,
-      "changePct": 4.14,
-      "changeDollar": 9.76,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
+      "price": 45.36,
+      "changePct": -1.56,
+      "changeDollar": -0.72,
+      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "NBIZ",
-      "name": "Tradr 2X Short NBIS Daily ETF",
+      "ticker": "WLY",
+      "name": "WILEY JOHN & SONS INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 49.49,
-      "changePct": -6.9,
-      "changeDollar": -3.67,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "VIRT",
-      "name": "VIRTU FINL INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 52.24,
-      "changePct": -5.89,
-      "changeDollar": -3.27,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "ARDT",
-      "name": "ARDENT HEALTH INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 16.9,
-      "changePct": -3.98,
-      "changeDollar": -0.7,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "PFE",
-      "name": "PFIZER INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 27.09,
-      "changePct": -3.11,
-      "changeDollar": -0.87,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "UVXY",
-      "name": "ProShares Ultra VIX Short-Term Futures ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 22.39,
-      "changePct": -2.91,
-      "changeDollar": -0.67,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "BSP",
-      "name": "BENDING SPOONS SPA COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 39.73,
-      "changePct": -2.77,
-      "changeDollar": -1.13,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "U",
-      "name": "UNITY SOFTWARE INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 48.47,
-      "changePct": -2.38,
-      "changeDollar": -1.18,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "KEP",
-      "name": "KOREA ELEC PWR CORP SPONSORED ADR",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.33,
-      "changePct": -2.27,
-      "changeDollar": -0.24,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "EFV",
-      "name": "iShares MSCI EAFE Value ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 36.74,
-      "changePct": -2.26,
-      "changeDollar": -0.85,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "MRK",
-      "name": "MERCK & CO INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 135.88,
-      "changePct": -2.24,
-      "changeDollar": -3.11,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
+      "price": 45.36,
+      "changePct": -1.56,
+      "changeDollar": -0.72,
+      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "CEG",
-      "name": "CONSTELLATION ENERGY CORP COM",
+      "ticker": "WLY",
+      "name": "WILEY JOHN & SONS INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 245.46,
-      "changePct": 4.14,
-      "changeDollar": 9.76,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "ARM",
-      "name": "ARM HOLDINGS PLC SPONSORED ADS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 160.91,
-      "changePct": 5.93,
-      "changeDollar": 9.01,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "KOD",
-      "name": "KODIAK SCIENCES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 126.1,
-      "changePct": 5.93,
-      "changeDollar": 7.06,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "CBRS",
-      "name": "CEREBRAS SYSTEMS INC COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 107.35,
-      "changePct": 5.21,
-      "changeDollar": 5.32,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
-    },
-    {
-      "ticker": "VSAT",
-      "name": "VIASAT INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 66.06,
-      "changePct": 5.63,
-      "changeDollar": 3.52,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
+      "price": 45.36,
+      "changePct": -1.56,
+      "changeDollar": -0.72,
+      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "NBIZ",
-      "name": "Tradr 2X Short NBIS Daily ETF",
+      "ticker": "WLY",
+      "name": "WILEY JOHN & SONS INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 49.49,
-      "changePct": -6.9,
-      "changeDollar": -3.67,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "VIRT",
-      "name": "VIRTU FINL INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 52.24,
-      "changePct": -5.89,
-      "changeDollar": -3.27,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "MRK",
-      "name": "MERCK & CO INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 135.88,
-      "changePct": -2.24,
-      "changeDollar": -3.11,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "U",
-      "name": "UNITY SOFTWARE INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 48.47,
-      "changePct": -2.38,
-      "changeDollar": -1.18,
-      "signal_first_appeared": "2026-12-15 14:53:25 UTC"
-    },
-    {
-      "ticker": "BSP",
-      "name": "BENDING SPOONS SPA COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 39.73,
-      "changePct": -2.77,
-      "changeDollar": -1.13,
-      "signal_first_appeared": "2026-12-15 14:53:24 UTC"
+      "price": 45.36,
+      "changePct": -1.56,
+      "changeDollar": -0.72,
+      "signal_first_appeared": "2026-12-16 09:02:58 UTC"
     }
   ]
 }
