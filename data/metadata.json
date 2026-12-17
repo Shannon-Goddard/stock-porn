@@ -17,5 +17,11 @@
     "total_stocks": 5325,
     "optionable": 5325,
     "non_optionable": 0
+  },
+  "paper_trade_entry": {
+    "date": "2026-12-17",
+    "trades_entered": [],
+    "skipped": [],
+    "no_trade": "NO TRADE: SPY moved +3.12% \u2014 extreme day, IV elevated across board, premium too expensive"
   }
 }
