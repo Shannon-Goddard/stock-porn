@@ -312,14 +312,26 @@ def get_entry_context(ticker, stock_price, sector):
     return ctx
 
 
+def get_live_price(ticker):
+    """Fetch current price at entry time — signals.json may be up to 30 min stale."""
+    try:
+        raw = yf.download(ticker, period='1d', interval='1m', auto_adjust=True, progress=False)
+        if raw is not None and len(raw) >= 1:
+            return round(float(raw['Close'].iloc[-1]), 2)
+    except Exception:
+        pass
+    return None
+
 def process_signal(signal, option_type, rank_label, today, today_str,
                    spy_change, macro_active, macro_keywords, trades_data):
     ticker      = signal['ticker']
-    stock_price = signal['price']
     signal['_rank'] = rank_label
 
+    live_price = get_live_price(ticker)
+    stock_price = live_price if live_price else signal['price']
+    print(f"  Live price: ${stock_price} (signals.json had ${signal['price']})")
+
     print(f"\n  {ticker} — {option_type} ({rank_label})")
-    print(f"  Stock price: ${stock_price} | Change: {signal['changeDollar']:+.2f} ({signal['changePct']:+.2f}%)")
 
     # Safety-net context fields
     print(f"  Fetching entry context (iv_rank, volume_ratio, sector_etf_change)...")
