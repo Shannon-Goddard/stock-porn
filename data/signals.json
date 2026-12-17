@@ -1,90 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "IJK",
-      "name": "ISHARES TR S&P MC 400GR ETF",
+      "ticker": "IREX",
+      "name": "Tradr 2X Long IREN Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 105.27,
-      "changePct": 1.16,
-      "changeDollar": 1.21,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 11.06,
+      "changePct": 21.26,
+      "changeDollar": 1.94,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
     },
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "NVDL",
+      "name": "GRANITESHARES ETF TR 2X LONG NVDA ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.04,
-      "changePct": -0.82,
-      "changeDollar": -0.1,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 10.35,
+      "changePct": 15.13,
+      "changeDollar": 1.36,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "GLXY",
+      "name": "GALAXY DIGITAL INC. CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.21,
+      "changePct": 13.19,
+      "changeDollar": 1.19,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "LITX",
+      "name": "Tradr 2X Long LITE Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.27,
+      "changePct": 12.7,
+      "changeDollar": 1.27,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SPACEMOBILE INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 25.71,
+      "changePct": 11.69,
+      "changeDollar": 2.69,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "SOLT",
+      "name": "VOLATILITY SHS TR 2X SOLANA ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.72,
+      "changePct": 11.65,
+      "changeDollar": 1.64,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "INIO",
+      "name": "INNIO NV ORDINARY SHARES",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.47,
+      "changePct": 11.38,
+      "changeDollar": 1.58,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN LIMITED ORDINARY SHARES",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.57,
+      "changePct": 10.41,
+      "changeDollar": 1.28,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "ARM",
+      "name": "ARM HOLDINGS PLC SPONSORED ADS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 188.52,
+      "changePct": 10.38,
+      "changeDollar": 17.73,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "BMNR",
+      "name": "BITMINE IMMERSION TECHS INC COM NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.73,
+      "changePct": 10.04,
+      "changeDollar": 1.07,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "RGTZ",
+      "name": "TIDAL TRUST II DEFIANCE DLY TRG",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.04,
-      "changePct": -0.82,
-      "changeDollar": -0.1,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 12.46,
+      "changePct": -13.48,
+      "changeDollar": -1.94,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
     },
     {
-      "ticker": "IJK",
-      "name": "ISHARES TR S&P MC 400GR ETF",
+      "ticker": "ORCZ",
+      "name": "Tradr 2X Short ORCL Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 105.27,
-      "changePct": 1.16,
-      "changeDollar": 1.21,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 16.48,
+      "changePct": -9.05,
+      "changeDollar": -1.64,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "SPXU",
+      "name": "PROSHARES TR ULTR SHO S&P 500",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 41.48,
+      "changePct": -6.58,
+      "changeDollar": -2.92,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "UNG",
+      "name": "UNITED STS NAT GAS FD LP UNIT PAR",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.23,
+      "changePct": -6.49,
+      "changeDollar": -0.71,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "VXX",
+      "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 21.07,
+      "changePct": -6.23,
+      "changeDollar": -1.4,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "ERY",
+      "name": "DIREXION SHARES ETF TRUST DAI ENE BEA ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.25,
+      "changePct": -4.47,
+      "changeDollar": -0.48,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "SDS",
+      "name": "PROSHARES TR ULTRASHRT S&P500",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 62.12,
+      "changePct": -4.34,
+      "changeDollar": -2.82,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "PPC",
+      "name": "PILGRIMS PRIDE CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 28.69,
+      "changePct": -3.89,
+      "changeDollar": -1.16,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "CMG",
+      "name": "CHIPOTLE MEXICAN GRILL INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 34.24,
+      "changePct": -3.44,
+      "changeDollar": -1.22,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "UNFI",
+      "name": "UNITED NAT FOODS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 53.29,
+      "changePct": -3.25,
+      "changeDollar": -1.79,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "IJK",
-      "name": "ISHARES TR S&P MC 400GR ETF",
+      "ticker": "ARM",
+      "name": "ARM HOLDINGS PLC SPONSORED ADS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 105.27,
-      "changePct": 1.16,
-      "changeDollar": 1.21,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 188.52,
+      "changePct": 10.38,
+      "changeDollar": 17.73,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
     },
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "ASTS",
+      "name": "AST SPACEMOBILE INC COM CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.04,
-      "changePct": -0.82,
-      "changeDollar": -0.1,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 25.71,
+      "changePct": 11.69,
+      "changeDollar": 2.69,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
+    },
+    {
+      "ticker": "IREX",
+      "name": "Tradr 2X Long IREN Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.06,
+      "changePct": 21.26,
+      "changeDollar": 1.94,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "SOLT",
+      "name": "VOLATILITY SHS TR 2X SOLANA ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.72,
+      "changePct": 11.65,
+      "changeDollar": 1.64,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "INIO",
+      "name": "INNIO NV ORDINARY SHARES",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.47,
+      "changePct": 11.38,
+      "changeDollar": 1.58,
+      "signal_first_appeared": "2026-12-17 15:38:07 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "IJK",
-      "name": "ISHARES TR S&P MC 400GR ETF",
+      "ticker": "SPXU",
+      "name": "PROSHARES TR ULTR SHO S&P 500",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 105.27,
-      "changePct": 1.16,
-      "changeDollar": 1.21,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 41.48,
+      "changePct": -6.58,
+      "changeDollar": -2.92,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
     },
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "SDS",
+      "name": "PROSHARES TR ULTRASHRT S&P500",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.04,
-      "changePct": -0.82,
-      "changeDollar": -0.1,
-      "signal_first_appeared": "2026-12-17 01:14:36 UTC"
+      "price": 62.12,
+      "changePct": -4.34,
+      "changeDollar": -2.82,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "RGTZ",
+      "name": "TIDAL TRUST II DEFIANCE DLY TRG",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 12.46,
+      "changePct": -13.48,
+      "changeDollar": -1.94,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "UNFI",
+      "name": "UNITED NAT FOODS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 53.29,
+      "changePct": -3.25,
+      "changeDollar": -1.79,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
+    },
+    {
+      "ticker": "ORCZ",
+      "name": "Tradr 2X Short ORCL Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 16.48,
+      "changePct": -9.05,
+      "changeDollar": -1.64,
+      "signal_first_appeared": "2026-12-17 15:38:08 UTC"
     }
   ]
 }
