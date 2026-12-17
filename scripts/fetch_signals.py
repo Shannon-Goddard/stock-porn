@@ -62,17 +62,26 @@ def load_optionable():
 
 def fetch_prices(tickers):
     print(f"Fetching prices for {len(tickers)} optionable stocks...")
-    # Download all tickers in one batch request
-    raw = yf.download(
+    # 2d/1d for prev close baseline; 1d/5m for live intraday price
+    raw_daily = yf.download(
         tickers=tickers,
-        period='2d',        # need previous close to calc change
+        period='2d',
         interval='1d',
         group_by='ticker',
         auto_adjust=True,
         progress=False,
         threads=True
     )
-    return raw
+    raw_intraday = yf.download(
+        tickers=tickers,
+        period='1d',
+        interval='5m',
+        group_by='ticker',
+        auto_adjust=True,
+        progress=False,
+        threads=True
+    )
+    return raw_daily, raw_intraday
 
 def get_sector_fallback(ticker):
     """Fetch sector from yfinance info when CSV has blank sector."""
@@ -83,6 +92,7 @@ def get_sector_fallback(ticker):
         return 'Unknown'
 
 def parse_prices(raw, tickers, stock_info):
+    raw_daily, raw_intraday = raw
     results = []
     counts = {
         'total': len(tickers),
@@ -95,17 +105,18 @@ def parse_prices(raw, tickers, stock_info):
     }
     for ticker in tickers:
         try:
-            if len(tickers) == 1:
-                df = raw
-            else:
-                df = raw[ticker]
+            df_daily = raw_daily if len(tickers) == 1 else raw_daily[ticker]
+            df_intra = raw_intraday if len(tickers) == 1 else raw_intraday[ticker]
 
-            if df is None or len(df) < 2:
+            if df_daily is None or len(df_daily) < 1:
+                counts['no_data'] += 1
+                continue
+            if df_intra is None or len(df_intra) < 1:
                 counts['no_data'] += 1
                 continue
 
-            prev_close = float(df['Close'].iloc[-2])
-            curr_close = float(df['Close'].iloc[-1])
+            prev_close = float(df_daily['Close'].iloc[-1])  # yesterday's close = today's baseline
+            curr_close = float(df_intra['Close'].iloc[-1])  # latest 5m candle = live price
 
             if math.isnan(prev_close) or math.isnan(curr_close) or prev_close == 0 or curr_close == 0:
                 counts['bad_values'] += 1
@@ -122,7 +133,7 @@ def parse_prices(raw, tickers, stock_info):
             if curr_close < MIN_PRICE:
                 counts['below_min_price'] += 1
                 continue
-            avg_vol = df['Volume'].mean()
+            avg_vol = float(df_daily['Volume'].iloc[-1])  # yesterday's full volume — today's partial skews low
             if math.isnan(avg_vol) or avg_vol < MIN_AVG_VOLUME:
                 counts['below_min_volume'] += 1
                 continue
@@ -216,7 +227,6 @@ def main():
     tickers = list(stock_info.keys())
     print(f"Loaded {len(tickers)} optionable stocks")
 
-    # Fetch all prices in one batch
     raw = fetch_prices(tickers)
 
     # Parse into usable list
