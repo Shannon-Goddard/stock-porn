@@ -1,310 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "WOLF",
-      "name": "WOLFSPEED INC COMMON STOCK",
+      "ticker": "IONX",
+      "name": "TIDAL TRUST II DEF LON ION ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 29.58,
-      "changePct": 36.69,
-      "changeDollar": 7.94,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 13.21,
+      "changePct": 17.95,
+      "changeDollar": 2.01,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "ASTX",
-      "name": "Tradr 2X Long ASTS Daily ETF",
+      "ticker": "QNT",
+      "name": "QUANTINUUM INC CL A COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.38,
-      "changePct": 25.13,
-      "changeDollar": 3.29,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 66.38,
+      "changePct": 13.98,
+      "changeDollar": 8.14,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "ROBN",
-      "name": "T-Rex 2X Long HOOD Daily Target ETF",
+      "ticker": "RGTI",
+      "name": "RIGETTI COMPUTING INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 11.5,
-      "changePct": 24.32,
-      "changeDollar": 2.25,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 12.65,
+      "changePct": 12.44,
+      "changeDollar": 1.4,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "MUU",
-      "name": "DIREXION SHARES ETF TRUST DLY MU BULL 2X",
+      "ticker": "ATEN",
+      "name": "A10 NETWORKS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 17.53,
-      "changePct": 15.18,
-      "changeDollar": 2.31,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 43.9,
+      "changePct": 8.37,
+      "changeDollar": 3.39,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
+    },
+    {
+      "ticker": "NTSK",
+      "name": "NETSKOPE INC CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 39.03,
+      "changePct": 8.3,
+      "changeDollar": 2.99,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
+    },
+    {
+      "ticker": "BB",
+      "name": "BLACKBERRY LTD COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 12.66,
+      "changePct": 8.11,
+      "changeDollar": 0.95,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
+    },
+    {
+      "ticker": "RPD",
+      "name": "RAPID7 INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 20.36,
+      "changePct": 7.5,
+      "changeDollar": 1.42,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
+    },
+    {
+      "ticker": "APP",
+      "name": "APPLOVIN CORP COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 482.51,
+      "changePct": 7.21,
+      "changeDollar": 32.43,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
+    },
+    {
+      "ticker": "TENB",
+      "name": "TENABLE HLDGS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 56.85,
+      "changePct": 7.2,
+      "changeDollar": 3.82,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
+    },
+    {
+      "ticker": "KMX",
+      "name": "CARMAX INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 60.31,
+      "changePct": 7.14,
+      "changeDollar": 4.02,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "SNXX",
+      "name": "Tradr 2X Long SNDK Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.39,
+      "changePct": -16.13,
+      "changeDollar": -2.96,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
       "ticker": "MULL",
       "name": "GRANITESHARES ETF TR 2X LO MU DA ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.6,
-      "changePct": 15.07,
-      "changeDollar": 1.65,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 10.68,
+      "changePct": -15.24,
+      "changeDollar": -1.92,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "AEHR",
-      "name": "AEHR TEST SYS COM",
+      "ticker": "TSLQ",
+      "name": "INVESTMENT MANAGERS SER TR II TRADR 2X SHORT",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 55.01,
-      "changePct": 13.12,
-      "changeDollar": 6.38,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 13.0,
+      "changePct": -7.6,
+      "changeDollar": -1.07,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "TEM",
-      "name": "TEMPUS AI INC CL A",
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 65.79,
-      "changePct": 12.71,
-      "changeDollar": 7.42,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 796.26,
+      "changePct": -7.39,
+      "changeDollar": -63.55,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "AAOI",
-      "name": "APPLIED OPTOELECTRONICS INC COM",
+      "ticker": "RHP",
+      "name": "RYMAN HOSPITALITY PPTYS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 37.24,
-      "changePct": 12.0,
-      "changeDollar": 3.99,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 125.24,
+      "changePct": -6.36,
+      "changeDollar": -8.5,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "BKV",
-      "name": "BKV CORP COM",
+      "ticker": "IMNM",
+      "name": "IMMUNOME INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.59,
-      "changePct": 11.59,
-      "changeDollar": 1.1,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 14.15,
+      "changePct": -5.22,
+      "changeDollar": -0.78,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "LITE",
-      "name": "LUMENTUM HLDGS INC COM",
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 699.42,
-      "changePct": 10.94,
-      "changeDollar": 68.98,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "IONZ",
-      "name": "TIDAL TRUST II DEFI DA IONQ NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 13.4,
-      "changePct": -20.8,
-      "changeDollar": -3.52,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 360.65,
+      "changePct": -5.1,
+      "changeDollar": -19.38,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "SPXS",
-      "name": "DIREXION SHARES ETF TRUST DA 500 BE 3X ETF",
+      "ticker": "XENE",
+      "name": "XENON PHARMACEUTICALS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.51,
-      "changePct": -9.89,
-      "changeDollar": -3.13,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 53.42,
+      "changePct": -4.9,
+      "changeDollar": -2.75,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "SPXU",
-      "name": "PROSHARES TR ULTR SHO S&P 500",
+      "ticker": "BOIL",
+      "name": "PROSHARES TR II ULTRA BLOOMBERG",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 40.04,
-      "changePct": -9.82,
-      "changeDollar": -4.36,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 17.7,
+      "changePct": -4.84,
+      "changeDollar": -0.9,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "VXX",
-      "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
+      "ticker": "QTTB",
+      "name": "Q32 BIO INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 20.37,
-      "changePct": -9.35,
-      "changeDollar": -2.1,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
-    },
-    {
-      "ticker": "QID",
-      "name": "PROSHARES TR ULTRASHORT QQQ",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 61.31,
-      "changePct": -8.86,
-      "changeDollar": -5.96,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
-    },
-    {
-      "ticker": "TZA",
-      "name": "DIREXION SHARES ETF TRUST DAILY SMALL CAP",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 52.29,
-      "changePct": -7.29,
-      "changeDollar": -4.11,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
-    },
-    {
-      "ticker": "SDS",
-      "name": "PROSHARES TR ULTRASHRT S&P500",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 60.67,
-      "changePct": -6.59,
-      "changeDollar": -4.28,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
-    },
-    {
-      "ticker": "FAZ",
-      "name": "DIREXION SHARES ETF TRUST DAILY FINANCIAL",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 37.31,
-      "changePct": -5.97,
-      "changeDollar": -2.37,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
-    },
-    {
-      "ticker": "LEN",
-      "name": "LENNAR CORP CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 66.09,
-      "changePct": -5.49,
-      "changeDollar": -3.84,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
-    },
-    {
-      "ticker": "JDST",
-      "name": "DIREXION SHARES ETF TRUST DAILY JUNIOR GOL",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 30.39,
-      "changePct": -5.33,
-      "changeDollar": -1.71,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 10.95,
+      "changePct": -4.61,
+      "changeDollar": -0.53,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "LITE",
-      "name": "LUMENTUM HLDGS INC COM",
+      "ticker": "APP",
+      "name": "APPLOVIN CORP COM CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 699.42,
-      "changePct": 10.94,
-      "changeDollar": 68.98,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 482.51,
+      "changePct": 7.21,
+      "changeDollar": 32.43,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
     },
     {
-      "ticker": "WOLF",
-      "name": "WOLFSPEED INC COMMON STOCK",
+      "ticker": "QNT",
+      "name": "QUANTINUUM INC CL A COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 29.58,
-      "changePct": 36.69,
-      "changeDollar": 7.94,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 66.38,
+      "changePct": 13.98,
+      "changeDollar": 8.14,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "TEM",
-      "name": "TEMPUS AI INC CL A",
+      "ticker": "KMX",
+      "name": "CARMAX INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 65.79,
-      "changePct": 12.71,
-      "changeDollar": 7.42,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 60.31,
+      "changePct": 7.14,
+      "changeDollar": 4.02,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
     },
     {
-      "ticker": "AEHR",
-      "name": "AEHR TEST SYS COM",
+      "ticker": "TENB",
+      "name": "TENABLE HLDGS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 55.01,
-      "changePct": 13.12,
-      "changeDollar": 6.38,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 56.85,
+      "changePct": 7.2,
+      "changeDollar": 3.82,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "AAOI",
-      "name": "APPLIED OPTOELECTRONICS INC COM",
+      "ticker": "ATEN",
+      "name": "A10 NETWORKS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 37.24,
-      "changePct": 12.0,
-      "changeDollar": 3.99,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 43.9,
+      "changePct": 8.37,
+      "changeDollar": 3.39,
+      "signal_first_appeared": "2026-12-18 18:03:25 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "QID",
-      "name": "PROSHARES TR ULTRASHORT QQQ",
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 61.31,
-      "changePct": -8.86,
-      "changeDollar": -5.96,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 796.26,
+      "changePct": -7.39,
+      "changeDollar": -63.55,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "SPXU",
-      "name": "PROSHARES TR ULTR SHO S&P 500",
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 40.04,
-      "changePct": -9.82,
-      "changeDollar": -4.36,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 360.65,
+      "changePct": -5.1,
+      "changeDollar": -19.38,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "SDS",
-      "name": "PROSHARES TR ULTRASHRT S&P500",
+      "ticker": "RHP",
+      "name": "RYMAN HOSPITALITY PPTYS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 60.67,
-      "changePct": -6.59,
-      "changeDollar": -4.28,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 125.24,
+      "changePct": -6.36,
+      "changeDollar": -8.5,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "TZA",
-      "name": "DIREXION SHARES ETF TRUST DAILY SMALL CAP",
+      "ticker": "SNXX",
+      "name": "Tradr 2X Long SNDK Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 52.29,
-      "changePct": -7.29,
-      "changeDollar": -4.11,
-      "signal_first_appeared": "2026-12-17 23:18:48 UTC"
+      "price": 15.39,
+      "changePct": -16.13,
+      "changeDollar": -2.96,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     },
     {
-      "ticker": "LEN",
-      "name": "LENNAR CORP CL A",
+      "ticker": "XENE",
+      "name": "XENON PHARMACEUTICALS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 66.09,
-      "changePct": -5.49,
-      "changeDollar": -3.84,
-      "signal_first_appeared": "2026-12-17 23:18:49 UTC"
+      "price": 53.42,
+      "changePct": -4.9,
+      "changeDollar": -2.75,
+      "signal_first_appeared": "2026-12-18 18:03:26 UTC"
     }
   ]
 }
