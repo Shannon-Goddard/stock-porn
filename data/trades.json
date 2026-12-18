@@ -7804,6 +7804,55 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 75,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-18",
+        "time": "15:55 PST",
+        "ticker": "APP",
+        "name": "APPLOVIN CORP COM CL A",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 437.5,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 6,
+        "T_at_entry": 0.016438,
+        "stock_price_at_entry": 482.51,
+        "premium": 0.9,
+        "cost": 90.0,
+        "bid": 0.6,
+        "spread": 0.3,
+        "iv_at_entry": 0.5242,
+        "otm_pct": 9.33,
+        "expected_move": {
+          "one_sigma_pct": 6.72,
+          "upper": 514.94,
+          "lower": 450.08,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 7.21,
+        "signal_dollar": 32.43,
+        "signal_first_appeared": "2026-12-18 18:03:25 UTC",
+        "spy_change": 1.04,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike"
+        ],
+        "iv_rank": 0.432,
+        "volume_ratio": 1.17,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "APP PUT | $+32.43 (+7.21%) | dollar_gainer_1 | Strike $437.5 exp 2026-12-24 (6DTE) | IV 52.4% | SPY +1.04% | MACRO: fed, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -8682,6 +8731,44 @@
         },
         {
           "ticker": "WLY",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "trades_entered": [
+        75
+      ],
+      "skipped": [
+        {
+          "ticker": "MU",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "WDC",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "RHP",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SNXX",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "XENE",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"

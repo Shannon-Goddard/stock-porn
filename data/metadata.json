@@ -20,8 +20,40 @@
   },
   "paper_trade_entry": {
     "date": "2026-12-18",
-    "trades_entered": [],
-    "skipped": [],
-    "no_trade": "NO TRADE: SPY moved +3.30% \u2014 extreme day, IV elevated across board, premium too expensive"
+    "trades_entered": [
+      75
+    ],
+    "skipped": [
+      {
+        "ticker": "MU",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
+        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+      },
+      {
+        "ticker": "WDC",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
+        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+      },
+      {
+        "ticker": "RHP",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
+        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+      },
+      {
+        "ticker": "SNXX",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
+        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+      },
+      {
+        "ticker": "XENE",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
+        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+      }
+    ]
   }
 }
