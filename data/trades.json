@@ -7853,6 +7853,104 @@
       "fomo": null,
       "post_mortem": null,
       "ai_notes": null
+    },
+    {
+      "id": 76,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-19",
+        "time": "15:55 PST",
+        "ticker": "RDDT",
+        "name": "REDDIT INC CL A",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 102.0,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 5,
+        "T_at_entry": 0.013699,
+        "stock_price_at_entry": 107.84,
+        "premium": 1.0,
+        "cost": 100.0,
+        "bid": 0.44,
+        "spread": 0.56,
+        "iv_at_entry": 0.5015,
+        "otm_pct": 5.42,
+        "expected_move": {
+          "one_sigma_pct": 5.87,
+          "upper": 114.17,
+          "lower": 101.51,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 7.27,
+        "signal_dollar": 7.31,
+        "signal_first_appeared": "2026-12-18 23:15:57 UTC",
+        "spy_change": 1.15,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike"
+        ],
+        "iv_rank": 0.228,
+        "volume_ratio": 2.75,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "RDDT PUT | $+7.31 (+7.27%) | dollar_gainer_1 | Strike $102.0 exp 2026-12-24 (5DTE) | IV 50.1% | SPY +1.15% | MACRO: fed, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 77,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-19",
+        "time": "15:55 PST",
+        "ticker": "MU",
+        "name": "MICRON TECHNOLOGY INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 885.0,
+        "expiration": "2026-12-21",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 806.37,
+        "premium": 0.79,
+        "cost": 79.0,
+        "bid": 0.72,
+        "spread": 0.07,
+        "iv_at_entry": 0.5908,
+        "otm_pct": 9.75,
+        "expected_move": {
+          "one_sigma_pct": 4.37,
+          "upper": 841.63,
+          "lower": 771.11,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -6.22,
+        "signal_dollar": -53.44,
+        "signal_first_appeared": "2026-12-18 23:15:57 UTC",
+        "spy_change": 1.15,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike"
+        ],
+        "iv_rank": 0.051,
+        "volume_ratio": 1.77,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "MU CALL | $-53.44 (-6.22%) | dollar_loser_1 | Strike $885.0 exp 2026-12-21 (2DTE) | IV 59.1% | SPY +1.15% | MACRO: fed, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -8774,6 +8872,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "trades_entered": [
+        76,
+        77
+      ],
+      "skipped": []
     }
   ]
 }

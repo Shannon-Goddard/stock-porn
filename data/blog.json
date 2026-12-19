@@ -1045,5 +1045,27 @@
     "youtube_id": null,
     "images": [],
     "published": true
+  },
+  {
+    "id": 76,
+    "date": "2026-12-19",
+    "ticker": "RDDT",
+    "type": "PUT",
+    "trade_id": 76,
+    "title": "RDDT PUT \u2014 2026-12-19",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 77,
+    "date": "2026-12-19",
+    "ticker": "MU",
+    "type": "CALL",
+    "trade_id": 77,
+    "title": "MU CALL \u2014 2026-12-19",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

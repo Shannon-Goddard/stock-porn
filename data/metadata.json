@@ -19,41 +19,11 @@
     "non_optionable": 0
   },
   "paper_trade_entry": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "trades_entered": [
-      75
+      76,
+      77
     ],
-    "skipped": [
-      {
-        "ticker": "MU",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "WDC",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "RHP",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "SNXX",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "XENE",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      }
-    ]
+    "skipped": []
   }
 }
