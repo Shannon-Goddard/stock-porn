@@ -7848,7 +7848,59 @@
         "sector_etf_change": null,
         "auto_note": "APP PUT | $+32.43 (+7.21%) | dollar_gainer_1 | Strike $437.5 exp 2026-12-24 (6DTE) | IV 52.4% | SPY +1.04% | MACRO: fed, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-21 14:25:33 PST",
+        "gap_days": 3,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "soars"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "soars": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns for Investors Who Buy in Today",
+            "Are You Overpaying For AppLovin Stock Versus Its Rivals?",
+            "Meta Will Use Muse Chats to Target Ads. Any Extra Ad ROI Is \u201cVery, Very Valuable\u201d for Meta",
+            "AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm",
+            "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside",
+            "US Equity Markets End Higher in Broad Rally",
+            "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing \u201cEncouraging Signs of Life\u201d",
+            "3 AI Stocks Leading the Market Rebound (META, APP, ANET)"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+            "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?",
+            "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
+            "5 International ETFs That Beat the U.S. Market in 2026",
+            "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
+            "Own An S&P 500 Fund? You Own Nvidia's Fall",
+            "Retail Therapy \u2014 Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
+            "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
+            "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+            "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+            "Even if you've never bought AI stocks, they're probably in your portfolio",
+            "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+            "Is Quanta Stock Paying You Enough For The Swings?",
+            "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027",
+            "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+            "Is Reddit Stock Paying You Enough For The Swings?",
+            "Update: US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
+            "Which Dates Could Move Constellation Brands Stock Most?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -7897,7 +7949,57 @@
         "sector_etf_change": null,
         "auto_note": "RDDT PUT | $+7.31 (+7.27%) | dollar_gainer_1 | Strike $102.0 exp 2026-12-24 (5DTE) | IV 50.1% | SPY +1.15% | MACRO: fed, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-21 14:25:33 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "soars"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "soars": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Is Reddit Stock Paying You Enough For The Swings?",
+            "Two of Their Rentals Are Worth 5 Times What They Paid. So Why Can't These Landlords Bring Themselves to Sell?",
+            "Reddit Soars 14% in a Week as Its Update \u201cPuts to Rest\u201d Google Deal Speculation, per B. Riley",
+            "Reddit (RDDT) Valuation Back In Focus As Google Data Deal Nears Final 120 Days",
+            "Reddit Soars 6% as Analysts Cheer Google Talks Update: \u201cOur Conversations Are Ongoing\u201d",
+            "Reddit Says Google Data Deal Has Entered Final Stretch"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+            "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?",
+            "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
+            "5 International ETFs That Beat the U.S. Market in 2026",
+            "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
+            "Own An S&P 500 Fund? You Own Nvidia's Fall",
+            "Retail Therapy \u2014 Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
+            "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
+            "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+            "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+            "Even if you've never bought AI stocks, they're probably in your portfolio",
+            "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+            "Is Quanta Stock Paying You Enough For The Swings?",
+            "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027",
+            "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+            "Is Reddit Stock Paying You Enough For The Swings?",
+            "Update: US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
+            "Which Dates Could Move Constellation Brands Stock Most?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -7946,7 +8048,57 @@
         "sector_etf_change": null,
         "auto_note": "MU CALL | $-53.44 (-6.22%) | dollar_loser_1 | Strike $885.0 exp 2026-12-21 (2DTE) | IV 59.1% | SPY +1.15% | MACRO: fed, rate hike"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-21 14:25:33 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Export controls are the new hottest issue in AI: What to watch this week",
+            "Micron Stock (MU) Is Rebounding in Overnight Trading Following a 6% Drop. Here\u2019s What Analysts Expect After Q1",
+            "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027",
+            "Memory Prices Caused \u201cDemand Destruction on the Consumer Side.\u201d Micron\u2019s Pricing Power Just Hit Its First Wall",
+            "Wall St set to open higher as megacaps, AI stocks fuel year-end rally hopes",
+            "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months",
+            "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
+            "Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat",
+            "Dell Stock Is Up 181% and Still Trades at 10 Times Forward Earnings. Buy or Take Profits?",
+            "Stock markets firmer on AI recovery"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+            "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?",
+            "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
+            "5 International ETFs That Beat the U.S. Market in 2026",
+            "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
+            "Own An S&P 500 Fund? You Own Nvidia's Fall",
+            "Retail Therapy \u2014 Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
+            "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
+            "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+            "He Moves His $1.2 Million 401(k) to Cash at 61 After a Hedge Fund Trader Sees Signs of 1929. That Billionaire Made His Fortune Doing the Opposite"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+            "Even if you've never bought AI stocks, they're probably in your portfolio",
+            "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+            "Is Quanta Stock Paying You Enough For The Swings?",
+            "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027",
+            "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+            "Is Reddit Stock Paying You Enough For The Swings?",
+            "Update: US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
+            "Which Dates Could Move Constellation Brands Stock Most?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
