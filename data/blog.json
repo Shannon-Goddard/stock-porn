@@ -1041,10 +1041,13 @@
     "ticker": "APP",
     "type": "PUT",
     "trade_id": 75,
-    "title": "APP PUT \u2014 2026-12-18",
+    "title": "APP PUT \u2014 2026-12-18: Made $503.16",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "APP closed at $482.51 on 2026-12-18, ranking dollar_gainer_1 with +7.21% ($+32.43). Strike $437.5 PUT exp 2026-12-24 (6DTE). IV at entry: 52.4%. Cost: $90.00. News scan: bullish \u2014 decision: sell. Sold at option value $5.9316 (stock open $452.0) at 2026-12-18 09:30:00-05:00. P&L: $+503.16. Left on table: $+137.81. Thesis confirmed. with_thesis. News: sell. P&L: $+503.16.",
+    "pnl": 503.16,
+    "won": true
   },
   {
     "id": 76,
@@ -1052,10 +1055,13 @@
     "ticker": "RDDT",
     "type": "PUT",
     "trade_id": 76,
-    "title": "RDDT PUT \u2014 2026-12-19",
+    "title": "RDDT PUT \u2014 2026-12-19: Made $129.98",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "RDDT closed at $107.84 on 2026-12-19, ranking dollar_gainer_1 with +7.27% ($+7.31). Strike $102.0 PUT exp 2026-12-24 (5DTE). IV at entry: 50.1%. Cost: $100.00. News scan: bullish \u2014 decision: sell. Sold at option value $2.2998 (stock open $102.11) at 2026-12-18 09:30:00-05:00. P&L: $+129.98. Left on table: $+59.74. Thesis confirmed. with_thesis. News: sell. P&L: $+129.98.",
+    "pnl": 129.98,
+    "won": true
   },
   {
     "id": 77,
@@ -1063,9 +1069,12 @@
     "ticker": "MU",
     "type": "CALL",
     "trade_id": 77,
-    "title": "MU CALL \u2014 2026-12-19",
+    "title": "MU CALL \u2014 2026-12-19: Lost $67.91",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "MU closed at $806.37 on 2026-12-19, ranking dollar_loser_1 with -6.22% ($-53.44). Strike $885.0 CALL exp 2026-12-21 (2DTE). IV at entry: 59.1%. Cost: $79.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.1109 (stock open $797.82) at 2026-12-18 09:30:00-05:00. P&L: $-67.91. Left on table: $+7.52. Stock opened against thesis (-1.06%). Contract OTM at open, premium decayed.",
+    "pnl": -67.91,
+    "won": false
   }
 ]
