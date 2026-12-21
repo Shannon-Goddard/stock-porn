@@ -370,6 +370,76 @@
         1,
         4
       ]
+    },
+    {
+      "id": 6,
+      "written_date": "2026-12-21",
+      "resolve_by": "2027-02-15",
+      "sector": "Tech",
+      "signal_etf": "ARKK",
+      "direction": "bullish",
+      "thesis": "Sector rotation signal: Tech. ARKK +10.69% (1wk) / +3.92% (2wk) vs SPY. Options flow anomaly on ARKK: 13.27x avg call volume. Top keywords this week: 'futures', 'energy', 'nasdaq', 'retiree', 'bitcoin'. Direction: bullish. Top picks: AMD (+25.9% wk), RGTI (+23.9% wk), IONQ (+22.3% wk).",
+      "evidence": {
+        "etf_week_return": 10.69,
+        "etf_two_week_return": 3.92,
+        "options_flow_ratio": 13.27,
+        "top_keywords": [
+          "futures",
+          "energy",
+          "nasdaq",
+          "retiree",
+          "bitcoin",
+          "oracle",
+          "years",
+          "earnings",
+          "shopify",
+          "global"
+        ],
+        "spy_week_return": 3.47
+      },
+      "top_keywords": [
+        "futures",
+        "energy",
+        "nasdaq",
+        "retiree",
+        "bitcoin",
+        "oracle",
+        "years",
+        "earnings",
+        "shopify",
+        "global"
+      ],
+      "picks": [
+        {
+          "ticker": "AMD",
+          "direction": "bullish",
+          "price_at_prediction": 512.84,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "RGTI",
+          "direction": "bullish",
+          "price_at_prediction": 13.21,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "IONQ",
+          "direction": "bullish",
+          "price_at_prediction": 36.72,
+          "price_at_resolution": null,
+          "pct_change": null
+        }
+      ],
+      "status": "open",
+      "resolution": null,
+      "linked_thesis_ids": [
+        1,
+        2,
+        4,
+        5
+      ]
     }
   ]
 }
