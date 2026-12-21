@@ -8309,7 +8309,57 @@
         "sector_etf_change": null,
         "auto_note": "RDDT PUT | $+7.31 (+7.27%) | dollar_gainer_1 | Strike $108.0 exp 2026-12-24 (3DTE) | IV 50.3% | SPY +0.62% | MACRO: fed, inflation, pce"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-21 22:09:36 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [
+          "soars"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "downgrade"
+        ],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "soars": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Reddit Trades at a Premium Valuation: Buy, Sell or Hold the Stock?",
+            "Is Reddit Stock Paying You Enough For The Swings?",
+            "Two of Their Rentals Are Worth 5 Times What They Paid. So Why Can't These Landlords Bring Themselves to Sell?",
+            "Reddit Soars 14% in a Week as Its Update \u201cPuts to Rest\u201d Google Deal Speculation, per B. Riley"
+          ],
+          "spy": [
+            "The S&P 500 Rose 1% Three Days Straight",
+            "Santa Skipped The S&P 500 Three Years Running",
+            "Can Fed Hikes Stop Amazon's AI Build-Out?",
+            "Anthropic, Inflation And Santa: 3 Things To Watch",
+            "A Services Economy Didn't Spare The S&P 500",
+            "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
+            "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
+            "Equal Weight Beat The S&P 500. Switch Now?",
+            "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year",
+            "Corning Once Fell 99%; Optical Now Half Of Sales"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
+            "Even if you've never bought AI stocks, they're probably in your portfolio",
+            "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+            "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+            "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
+            "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
+            "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
+            "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+            "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+            "How major US stock indexes fared Monday 12/21/2026"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -8359,7 +8409,59 @@
         "sector_etf_change": null,
         "auto_note": "MU CALL | $-53.44 (-6.22%) | dollar_loser_1 | Strike $865.0 exp 2026-12-23 (2DTE) | IV 56.3% | SPY +0.62% | MACRO: fed, inflation, pce"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-21 22:09:36 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "downgrade"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Export controls are the new hottest issue in AI: What to watch this week",
+            "Why Sandisk Stock Is Still Going Down",
+            "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
+            "Here\u2019s Why Micron's Profits Could Be Near Their Peak",
+            "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
+            "Anthropic, Inflation And Santa: 3 Things To Watch",
+            "No \u201cSupply Agreements With Customers in China,\u201d Says Micron\u2019s CEO. China\u2019s Order Cuts Can\u2019t Touch Its Backlog",
+            "28 of 30 Chip Stocks Are Now Beating Nvidia",
+            "Wells Fargo's $100 Target Keeps Weighing on Sandisk Stock as NAND Prices Slide",
+            "Freedom Broker Cuts Micron Stock Target to $1,250 After a Record $63.6 Billion Quarter"
+          ],
+          "spy": [
+            "The S&P 500 Rose 1% Three Days Straight",
+            "Santa Skipped The S&P 500 Three Years Running",
+            "Can Fed Hikes Stop Amazon's AI Build-Out?",
+            "Anthropic, Inflation And Santa: 3 Things To Watch",
+            "A Services Economy Didn't Spare The S&P 500",
+            "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
+            "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
+            "Equal Weight Beat The S&P 500. Switch Now?",
+            "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year",
+            "Corning Once Fell 99%; Optical Now Half Of Sales"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
+            "Even if you've never bought AI stocks, they're probably in your portfolio",
+            "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+            "From $1,000 to More Than $12,000 in a Decade: Apple\u2019s Run Continues, With Shares Up More Than 20% in 2026",
+            "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
+            "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
+            "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
+            "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+            "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+            "How major US stock indexes fared Monday 12/21/2026"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
