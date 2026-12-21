@@ -1083,10 +1083,13 @@
     "ticker": "RDDT",
     "type": "PUT",
     "trade_id": 78,
-    "title": "RDDT PUT \u2014 2026-12-21",
+    "title": "RDDT PUT \u2014 2026-12-21: Made $38.48",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "RDDT closed at $107.84 on 2026-12-21, ranking dollar_gainer_1 with +7.27% ($+7.31). Strike $108.0 PUT exp 2026-12-24 (3DTE). IV at entry: 50.3%. Cost: $69.00. News scan: bullish \u2014 decision: sell. Sold at option value $1.0748 (stock open $110.16) at 2026-12-21 09:30:00-05:00. P&L: $+38.48. Left on table: $+1.61. Thesis confirmed. against_thesis. News: sell. P&L: $+38.48.",
+    "pnl": 38.48,
+    "won": true
   },
   {
     "id": 79,
@@ -1094,9 +1097,12 @@
     "ticker": "MU",
     "type": "CALL",
     "trade_id": 79,
-    "title": "MU CALL \u2014 2026-12-21",
+    "title": "MU CALL \u2014 2026-12-21: Lost $33.31",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "MU closed at $806.37 on 2026-12-21, ranking dollar_loser_1 with -6.22% ($-53.44). Strike $865.0 CALL exp 2026-12-23 (2DTE). IV at entry: 56.3%. Cost: $88.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.5469 (stock open $803.555) at 2026-12-21 09:30:00-05:00. P&L: $-33.31. Left on table: $+15.75. Stock opened against thesis (-0.35%). Contract OTM at open, premium decayed.",
+    "pnl": -33.31,
+    "won": false
   }
 ]
