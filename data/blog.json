@@ -1104,5 +1104,27 @@
     "subtitle": "MU closed at $806.37 on 2026-12-21, ranking dollar_loser_1 with -6.22% ($-53.44). Strike $865.0 CALL exp 2026-12-23 (2DTE). IV at entry: 56.3%. Cost: $88.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.5469 (stock open $803.555) at 2026-12-21 09:30:00-05:00. P&L: $-33.31. Left on table: $+15.75. Stock opened against thesis (-0.35%). Contract OTM at open, premium decayed.",
     "pnl": -33.31,
     "won": false
+  },
+  {
+    "id": 80,
+    "date": "2026-12-22",
+    "ticker": "EXE",
+    "type": "PUT",
+    "trade_id": 80,
+    "title": "EXE PUT \u2014 2026-12-22",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 81,
+    "date": "2026-12-22",
+    "ticker": "SNPS",
+    "type": "CALL",
+    "trade_id": 81,
+    "title": "SNPS CALL \u2014 2026-12-22",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

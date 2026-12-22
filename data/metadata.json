@@ -20,52 +20,19 @@
   },
   "paper_trade_entry": {
     "date": "2026-12-22",
-    "trades_entered": [],
+    "trades_entered": [
+      80,
+      81
+    ],
     "skipped": [
       {
-        "ticker": "MSDL",
+        "ticker": "NBIZ",
         "type": "PUT",
         "rank": "dollar_gainer_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "TDTT",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "CPF",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "BFS",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "BFS",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "MSDL",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "CPF",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "TDTT",
+        "ticker": "MPWR",
         "type": "CALL",
         "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"

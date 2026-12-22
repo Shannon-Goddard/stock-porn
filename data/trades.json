@@ -8573,6 +8573,104 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 80,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-22",
+        "time": "15:55 PST",
+        "ticker": "EXE",
+        "name": "EXPAND ENERGY CORPORATION COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 85.0,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 85.42,
+        "premium": 0.5,
+        "cost": 50.0,
+        "bid": 0.3,
+        "spread": 0.2,
+        "iv_at_entry": 0.2979,
+        "otm_pct": 0.49,
+        "expected_move": {
+          "one_sigma_pct": 2.21,
+          "upper": 87.3,
+          "lower": 83.54,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 4.39,
+        "signal_dollar": 3.59,
+        "signal_first_appeared": "2026-12-22 19:54:43 UTC",
+        "spy_change": -0.38,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "war"
+        ],
+        "iv_rank": 2.149,
+        "volume_ratio": 0.72,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "EXE PUT | $+3.59 (+4.39%) | dollar_gainer_1 | Strike $85.0 exp 2026-12-24 (2DTE) | IV 29.8% | SPY -0.38% | MACRO: fed, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 81,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-22",
+        "time": "15:55 PST",
+        "ticker": "SNPS",
+        "name": "SYNOPSYS INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 450.0,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 427.03,
+        "premium": 0.9,
+        "cost": 90.0,
+        "bid": 0.4,
+        "spread": 0.5,
+        "iv_at_entry": 0.5078,
+        "otm_pct": 5.38,
+        "expected_move": {
+          "one_sigma_pct": 3.76,
+          "upper": 443.08,
+          "lower": 410.98,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -9.64,
+        "signal_dollar": -45.54,
+        "signal_first_appeared": "2026-12-22 19:54:44 UTC",
+        "spy_change": -0.38,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "war"
+        ],
+        "iv_rank": 0.562,
+        "volume_ratio": 1.19,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SNPS CALL | $-45.54 (-9.64%) | dollar_loser_1 | Strike $450.0 exp 2026-12-24 (2DTE) | IV 50.8% | SPY -0.38% | MACRO: fed, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -9559,6 +9657,27 @@
         },
         {
           "ticker": "TDTT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "trades_entered": [
+        80,
+        81
+      ],
+      "skipped": [
+        {
+          "ticker": "NBIZ",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "MPWR",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
