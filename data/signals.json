@@ -1,310 +1,170 @@
 {
   "topGainers": [
     {
-      "ticker": "CARS",
-      "name": "CARS COM INC COM",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.93,
-      "changePct": 31.96,
-      "changeDollar": 4.1,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
+      "price": 12.64,
+      "changePct": 2.35,
+      "changeDollar": 0.29,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "ASTS",
-      "name": "AST SPACEMOBILE INC COM CL A",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 32.83,
-      "changePct": 16.75,
-      "changeDollar": 4.71,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
+      "price": 23.06,
+      "changePct": -0.09,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "PAYS",
-      "name": "PAYSIGN INC COM",
+      "ticker": "CPF",
+      "name": "CENTRAL PAC FINL CORP COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.55,
-      "changePct": 10.78,
-      "changeDollar": 1.61,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 32.4,
+      "changePct": -0.49,
+      "changeDollar": -0.16,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "SDGR",
-      "name": "SCHRODINGER INC COM",
+      "ticker": "BFS",
+      "name": "SAUL CTRS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 26.72,
-      "changePct": 9.37,
-      "changeDollar": 2.29,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "XE",
-      "name": "X-ENERGY INC COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.39,
-      "changePct": 9.25,
-      "changeDollar": 0.88,
-      "signal_first_appeared": "2026-12-21 21:39:21 UTC"
-    },
-    {
-      "ticker": "EVC",
-      "name": "ENTRAVISION COMMUNICATIONS CP CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.25,
-      "changePct": 9.22,
-      "changeDollar": 0.95,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
-    },
-    {
-      "ticker": "CSGP",
-      "name": "COSTAR GROUP INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 33.13,
-      "changePct": 8.77,
-      "changeDollar": 2.67,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
-    },
-    {
-      "ticker": "HSAI",
-      "name": "HESAI GROUP SPONSORED ADS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 17.39,
-      "changePct": 8.76,
-      "changeDollar": 1.4,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "U",
-      "name": "UNITY SOFTWARE INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 54.13,
-      "changePct": 8.39,
-      "changeDollar": 4.19,
-      "signal_first_appeared": "2026-12-21 21:39:21 UTC"
-    },
-    {
-      "ticker": "MLYS",
-      "name": "MINERALYS THERAPEUTICS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 13.68,
-      "changePct": 8.23,
-      "changeDollar": 1.04,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 27.35,
+      "changePct": -1.72,
+      "changeDollar": -0.48,
+      "signal_first_appeared": "2026-12-22 01:57:25 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "PDBC",
-      "name": "INVESCO ACTVELY MNGD ETC FD TR OPTIMUM YIELD",
+      "ticker": "BFS",
+      "name": "SAUL CTRS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.84,
-      "changePct": -17.0,
-      "changeDollar": -2.22,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 27.35,
+      "changePct": -1.72,
+      "changeDollar": -0.48,
+      "signal_first_appeared": "2026-12-22 01:57:25 UTC"
     },
     {
-      "ticker": "LITX",
-      "name": "Tradr 2X Long LITE Daily ETF",
+      "ticker": "CPF",
+      "name": "CENTRAL PAC FINL CORP COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.04,
-      "changePct": -15.42,
-      "changeDollar": -1.83,
-      "signal_first_appeared": "2026-12-21 21:39:21 UTC"
+      "price": 32.4,
+      "changePct": -0.49,
+      "changeDollar": -0.16,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "COCO",
-      "name": "VITA COCO CO INC COM",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 55.22,
-      "changePct": -12.32,
-      "changeDollar": -7.76,
-      "signal_first_appeared": "2026-12-21 21:39:21 UTC"
+      "price": 23.06,
+      "changePct": -0.09,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "ELF",
-      "name": "E L F BEAUTY INC COM",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 101.29,
-      "changePct": -9.4,
-      "changeDollar": -10.51,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
-    },
-    {
-      "ticker": "HY",
-      "name": "HYSTER-YALE INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 19.17,
-      "changePct": -8.28,
-      "changeDollar": -1.73,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "SWBI",
-      "name": "SMITH & WESSON BRANDS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 16.14,
-      "changePct": -7.72,
-      "changeDollar": -1.35,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "BBWI",
-      "name": "BATH & BODY WORKS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 13.92,
-      "changePct": -7.32,
-      "changeDollar": -1.1,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
-    },
-    {
-      "ticker": "NAVN",
-      "name": "NAVAN INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 31.79,
-      "changePct": -6.61,
-      "changeDollar": -2.25,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "HAS",
-      "name": "HASBRO INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 105.07,
-      "changePct": -6.5,
-      "changeDollar": -7.3,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "NBIS",
-      "name": "NEBIUS GROUP N.V. SHS CLASS A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 99.37,
-      "changePct": -6.4,
-      "changeDollar": -6.8,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 12.64,
+      "changePct": 2.35,
+      "changeDollar": 0.29,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "ASTS",
-      "name": "AST SPACEMOBILE INC COM CL A",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 32.83,
-      "changePct": 16.75,
-      "changeDollar": 4.71,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
+      "price": 12.64,
+      "changePct": 2.35,
+      "changeDollar": 0.29,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "U",
-      "name": "UNITY SOFTWARE INC COM",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 54.13,
-      "changePct": 8.39,
-      "changeDollar": 4.19,
-      "signal_first_appeared": "2026-12-21 21:39:21 UTC"
+      "price": 23.06,
+      "changePct": -0.09,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "CARS",
-      "name": "CARS COM INC COM",
+      "ticker": "CPF",
+      "name": "CENTRAL PAC FINL CORP COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.93,
-      "changePct": 31.96,
-      "changeDollar": 4.1,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
+      "price": 32.4,
+      "changePct": -0.49,
+      "changeDollar": -0.16,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "CSGP",
-      "name": "COSTAR GROUP INC COM",
+      "ticker": "BFS",
+      "name": "SAUL CTRS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 33.13,
-      "changePct": 8.77,
-      "changeDollar": 2.67,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
-    },
-    {
-      "ticker": "SDGR",
-      "name": "SCHRODINGER INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 26.72,
-      "changePct": 9.37,
-      "changeDollar": 2.29,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 27.35,
+      "changePct": -1.72,
+      "changeDollar": -0.48,
+      "signal_first_appeared": "2026-12-22 01:57:25 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "ELF",
-      "name": "E L F BEAUTY INC COM",
+      "ticker": "BFS",
+      "name": "SAUL CTRS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 101.29,
-      "changePct": -9.4,
-      "changeDollar": -10.51,
-      "signal_first_appeared": "2026-12-21 21:39:19 UTC"
+      "price": 27.35,
+      "changePct": -1.72,
+      "changeDollar": -0.48,
+      "signal_first_appeared": "2026-12-22 01:57:25 UTC"
     },
     {
-      "ticker": "COCO",
-      "name": "VITA COCO CO INC COM",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 55.22,
-      "changePct": -12.32,
-      "changeDollar": -7.76,
-      "signal_first_appeared": "2026-12-21 21:39:21 UTC"
+      "price": 12.64,
+      "changePct": 2.35,
+      "changeDollar": 0.29,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "HAS",
-      "name": "HASBRO INC COM",
+      "ticker": "CPF",
+      "name": "CENTRAL PAC FINL CORP COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 105.07,
-      "changePct": -6.5,
-      "changeDollar": -7.3,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 32.4,
+      "changePct": -0.49,
+      "changeDollar": -0.16,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     },
     {
-      "ticker": "NBIS",
-      "name": "NEBIUS GROUP N.V. SHS CLASS A",
+      "ticker": "TDTT",
+      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 99.37,
-      "changePct": -6.4,
-      "changeDollar": -6.8,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
-    },
-    {
-      "ticker": "NAVN",
-      "name": "NAVAN INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 31.79,
-      "changePct": -6.61,
-      "changeDollar": -2.25,
-      "signal_first_appeared": "2026-12-21 21:39:20 UTC"
+      "price": 23.06,
+      "changePct": -0.09,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-22 01:57:24 UTC"
     }
   ]
 }
