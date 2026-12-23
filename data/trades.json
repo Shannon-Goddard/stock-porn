@@ -9159,6 +9159,104 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 84,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-23",
+        "time": "15:55 PST",
+        "ticker": "SNDQ",
+        "name": "Tradr 2X Short SNDK Daily ETF",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 25.0,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 26.21,
+        "premium": 0.45,
+        "cost": 45.0,
+        "bid": 0.4,
+        "spread": 0.05,
+        "iv_at_entry": 0.9004,
+        "otm_pct": 4.62,
+        "expected_move": {
+          "one_sigma_pct": 4.71,
+          "upper": 27.45,
+          "lower": 24.97,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 11.96,
+        "signal_dollar": 2.8,
+        "signal_first_appeared": "2026-12-23 00:05:04 UTC",
+        "spy_change": null,
+        "macro_active": true,
+        "macro_keywords": [
+          "inflation",
+          "rate hike"
+        ],
+        "iv_rank": 0.5,
+        "volume_ratio": 0.26,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SNDQ PUT | $+2.80 (+11.96%) | dollar_gainer_1 | Strike $25.0 exp 2026-12-24 (1DTE) | IV 90.0% | SPY n/a | MACRO: inflation, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 85,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-23",
+        "time": "15:55 PST",
+        "ticker": "CDNS",
+        "name": "CADENCE DESIGN SYSTEM INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 285.0,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 277.71,
+        "premium": 0.65,
+        "cost": 65.0,
+        "bid": 0.2,
+        "spread": 0.45,
+        "iv_at_entry": 0.3472,
+        "otm_pct": 2.63,
+        "expected_move": {
+          "one_sigma_pct": 1.82,
+          "upper": 282.76,
+          "lower": 272.66,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -13.86,
+        "signal_dollar": -44.7,
+        "signal_first_appeared": "2026-12-23 00:05:03 UTC",
+        "spy_change": null,
+        "macro_active": true,
+        "macro_keywords": [
+          "inflation",
+          "rate hike"
+        ],
+        "iv_rank": -0.147,
+        "volume_ratio": 0.8,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "CDNS CALL | $-44.70 (-13.86%) | dollar_loser_1 | Strike $285.0 exp 2026-12-24 (1DTE) | IV 34.7% | SPY n/a | MACRO: inflation, rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -10177,6 +10275,14 @@
       "trades_entered": [
         82,
         83
+      ],
+      "skipped": []
+    },
+    {
+      "date": "2026-12-23",
+      "trades_entered": [
+        84,
+        85
       ],
       "skipped": []
     }

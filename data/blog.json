@@ -1160,5 +1160,27 @@
     "subtitle": "CDNS closed at $277.71 on 2026-12-23, ranking dollar_loser_1 with -13.86% ($-44.70). Strike $325.0 CALL exp 2026-12-24 (1DTE). IV at entry: 116.6%. Cost: $70.00. News scan: neutral \u2014 decision: sell. Sold at option value $3.8028 (stock open $315.0) at 2026-12-22 09:30:00-05:00. P&L: $+310.28. Left on table: $+0.00. Thesis confirmed. with_thesis. News: sell. P&L: $+310.28.",
     "pnl": 310.28,
     "won": true
+  },
+  {
+    "id": 84,
+    "date": "2026-12-23",
+    "ticker": "SNDQ",
+    "type": "PUT",
+    "trade_id": 84,
+    "title": "SNDQ PUT \u2014 2026-12-23",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 85,
+    "date": "2026-12-23",
+    "ticker": "CDNS",
+    "type": "CALL",
+    "trade_id": 85,
+    "title": "CDNS CALL \u2014 2026-12-23",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
