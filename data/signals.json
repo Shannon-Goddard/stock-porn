@@ -5,244 +5,50 @@
       "name": "TIDAL TRUST II DEFI DA IONQ NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.53,
-      "changePct": 17.32,
-      "changeDollar": 1.85,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
+      "price": 12.66,
+      "changePct": 18.54,
+      "changeDollar": 1.98,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "CYPH",
+      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.8,
+      "changePct": 15.88,
+      "changeDollar": 1.48,
+      "signal_first_appeared": "2026-12-23 00:05:03 UTC"
+    },
+    {
+      "ticker": "ASST",
+      "name": "STRIVE INC CL A COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.8,
+      "changePct": 14.89,
+      "changeDollar": 1.4,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
     },
     {
       "ticker": "SNDQ",
       "name": "Tradr 2X Short SNDK Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 26.47,
-      "changePct": 13.07,
-      "changeDollar": 3.06,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    },
-    {
-      "ticker": "NBIZ",
-      "name": "Tradr 2X Short NBIS Daily ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 37.08,
-      "changePct": 12.84,
-      "changeDollar": 4.22,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    },
-    {
-      "ticker": "KBR",
-      "name": "KBR INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 37.88,
-      "changePct": 5.87,
-      "changeDollar": 2.1,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
+      "price": 26.21,
+      "changePct": 11.96,
+      "changeDollar": 2.8,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
     },
     {
       "ticker": "KODK",
       "name": "EASTMAN KODAK CO COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.66,
-      "changePct": 4.51,
-      "changeDollar": 0.46,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "EXE",
-      "name": "EXPAND ENERGY CORPORATION COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 85.42,
-      "changePct": 4.39,
-      "changeDollar": 3.59,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "APPN",
-      "name": "APPIAN CORP CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 56.93,
-      "changePct": 4.34,
-      "changeDollar": 2.37,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "ZTO",
-      "name": "ZTO EXPRESS CAYMAN INC SPONSORED ADS A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 20.92,
-      "changePct": 3.41,
-      "changeDollar": 0.69,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    },
-    {
-      "ticker": "COLL",
-      "name": "COLLEGIUM PHARMACEUTICAL INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 26.86,
-      "changePct": 3.35,
-      "changeDollar": 0.87,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "SHOE",
-      "name": "SHOE STA GROUP INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 12.49,
-      "changePct": 3.31,
-      "changeDollar": 0.4,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "MRAM",
-      "name": "EVERSPIN TECHNOLOGIES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.94,
-      "changePct": -14.59,
-      "changeDollar": -2.04,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "LEGN",
-      "name": "LEGEND BIOTECH CORP SPONSORED ADS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 16.84,
-      "changePct": -13.77,
-      "changeDollar": -2.69,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "CSBR",
-      "name": "CHAMPIONS ONCOLOGY INC COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.34,
-      "changePct": -13.44,
-      "changeDollar": -1.76,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "CDNS",
-      "name": "CADENCE DESIGN SYSTEM INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 281.83,
-      "changePct": -12.59,
-      "changeDollar": -40.58,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "SKUU",
-      "name": "GRANITESHARES ETF TR 2X LNG SK HYNIX",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.27,
-      "changePct": -9.75,
-      "changeDollar": -1.11,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "SNPS",
-      "name": "SYNOPSYS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 427.03,
-      "changePct": -9.64,
-      "changeDollar": -45.54,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    },
-    {
-      "ticker": "CBRS",
-      "name": "CEREBRAS SYSTEMS INC COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 128.06,
-      "changePct": -9.42,
-      "changeDollar": -13.32,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "USD",
-      "name": "PROSHARES TR PSHS ULT SEMICDT",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 42.51,
-      "changePct": -8.76,
-      "changeDollar": -4.08,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "SHAZ",
-      "name": "SHARONAI HOLDINGS INC COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 29.0,
-      "changePct": -8.49,
-      "changeDollar": -2.69,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "MPWR",
-      "name": "MONOLITHIC PWR SYS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 1416.72,
-      "changePct": -7.56,
-      "changeDollar": -115.82,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    }
-  ],
-  "dollarGainers": [
-    {
-      "ticker": "NBIZ",
-      "name": "Tradr 2X Short NBIS Daily ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 37.08,
-      "changePct": 12.84,
-      "changeDollar": 4.22,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    },
-    {
-      "ticker": "EXE",
-      "name": "EXPAND ENERGY CORPORATION COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 85.42,
-      "changePct": 4.39,
-      "changeDollar": 3.59,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    },
-    {
-      "ticker": "SNDQ",
-      "name": "Tradr 2X Short SNDK Daily ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 26.47,
-      "changePct": 13.07,
-      "changeDollar": 3.06,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
-    },
-    {
-      "ticker": "APPN",
-      "name": "APPIAN CORP CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 56.93,
-      "changePct": 4.34,
-      "changeDollar": 2.37,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
+      "price": 10.93,
+      "changePct": 7.16,
+      "changeDollar": 0.73,
+      "signal_first_appeared": "2026-12-23 00:05:03 UTC"
     },
     {
       "ticker": "KBR",
@@ -252,59 +58,253 @@
       "price": 37.88,
       "changePct": 5.87,
       "changeDollar": 2.1,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
-    }
-  ],
-  "dollarLosers": [
-    {
-      "ticker": "MPWR",
-      "name": "MONOLITHIC PWR SYS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 1416.72,
-      "changePct": -7.56,
-      "changeDollar": -115.82,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
     },
     {
-      "ticker": "SNPS",
-      "name": "SYNOPSYS INC COM",
+      "ticker": "VSNT",
+      "name": "VERSANT MEDIA GROUP INC COM CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 427.03,
-      "changePct": -9.64,
-      "changeDollar": -45.54,
-      "signal_first_appeared": "2026-12-22 19:54:44 UTC"
+      "price": 41.52,
+      "changePct": 5.57,
+      "changeDollar": 2.19,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "HODL",
+      "name": "VanEck Bitcoin ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.29,
+      "changePct": 5.39,
+      "changeDollar": 0.68,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "BITO",
+      "name": "PROSHARES TR BITCOIN ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 12.45,
+      "changePct": 5.24,
+      "changeDollar": 0.62,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "FBTC",
+      "name": "Fidelity Wise Origin Bitcoin Fund",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 40.85,
+      "changePct": 5.23,
+      "changeDollar": 2.03,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "CRDU",
+      "name": "Tradr 2X Long CRDO Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.21,
+      "changePct": -14.82,
+      "changeDollar": -1.95,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
     },
     {
       "ticker": "CDNS",
       "name": "CADENCE DESIGN SYSTEM INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 281.83,
-      "changePct": -12.59,
-      "changeDollar": -40.58,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
+      "price": 277.71,
+      "changePct": -13.86,
+      "changeDollar": -44.7,
+      "signal_first_appeared": "2026-12-23 00:05:03 UTC"
     },
     {
-      "ticker": "CBRS",
-      "name": "CEREBRAS SYSTEMS INC COM CL A",
+      "ticker": "COHR",
+      "name": "COHERENT CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 128.06,
-      "changePct": -9.42,
-      "changeDollar": -13.32,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
+      "price": 248.63,
+      "changePct": -12.62,
+      "changeDollar": -35.91,
+      "signal_first_appeared": "2026-12-23 00:05:03 UTC"
+    },
+    {
+      "ticker": "LEGN",
+      "name": "LEGEND BIOTECH CORP SPONSORED ADS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 17.16,
+      "changePct": -12.14,
+      "changeDollar": -2.37,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "RGTI",
+      "name": "RIGETTI COMPUTING INC COMMON STOCK",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.39,
+      "changePct": -10.88,
+      "changeDollar": -1.39,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "SBIT",
+      "name": "PROSHARES TR ULTRA BITCO ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 81.88,
+      "changePct": -10.6,
+      "changeDollar": -9.71,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
     },
     {
       "ticker": "USD",
       "name": "PROSHARES TR PSHS ULT SEMICDT",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 42.51,
-      "changePct": -8.76,
-      "changeDollar": -4.08,
-      "signal_first_appeared": "2026-12-22 19:54:43 UTC"
+      "price": 42.64,
+      "changePct": -8.48,
+      "changeDollar": -3.95,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "MXL",
+      "name": "MAXLINEAR INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 48.47,
+      "changePct": -8.27,
+      "changeDollar": -4.37,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "KRMN",
+      "name": "KARMAN HLDGS INC COMMON STOCK",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 38.57,
+      "changePct": -7.06,
+      "changeDollar": -2.93,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "SN",
+      "name": "SHARKNINJA INC COM SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 235.76,
+      "changePct": -6.95,
+      "changeDollar": -17.6,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    }
+  ],
+  "dollarGainers": [
+    {
+      "ticker": "SNDQ",
+      "name": "Tradr 2X Short SNDK Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 26.21,
+      "changePct": 11.96,
+      "changeDollar": 2.8,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "VSNT",
+      "name": "VERSANT MEDIA GROUP INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 41.52,
+      "changePct": 5.57,
+      "changeDollar": 2.19,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "KBR",
+      "name": "KBR INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 37.88,
+      "changePct": 5.87,
+      "changeDollar": 2.1,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "FBTC",
+      "name": "Fidelity Wise Origin Bitcoin Fund",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 40.85,
+      "changePct": 5.23,
+      "changeDollar": 2.03,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "IONZ",
+      "name": "TIDAL TRUST II DEFI DA IONQ NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 12.66,
+      "changePct": 18.54,
+      "changeDollar": 1.98,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    }
+  ],
+  "dollarLosers": [
+    {
+      "ticker": "CDNS",
+      "name": "CADENCE DESIGN SYSTEM INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 277.71,
+      "changePct": -13.86,
+      "changeDollar": -44.7,
+      "signal_first_appeared": "2026-12-23 00:05:03 UTC"
+    },
+    {
+      "ticker": "COHR",
+      "name": "COHERENT CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 248.63,
+      "changePct": -12.62,
+      "changeDollar": -35.91,
+      "signal_first_appeared": "2026-12-23 00:05:03 UTC"
+    },
+    {
+      "ticker": "SN",
+      "name": "SHARKNINJA INC COM SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 235.76,
+      "changePct": -6.95,
+      "changeDollar": -17.6,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "SBIT",
+      "name": "PROSHARES TR ULTRA BITCO ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 81.88,
+      "changePct": -10.6,
+      "changeDollar": -9.71,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
+    },
+    {
+      "ticker": "MXL",
+      "name": "MAXLINEAR INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 48.47,
+      "changePct": -8.27,
+      "changeDollar": -4.37,
+      "signal_first_appeared": "2026-12-23 00:05:04 UTC"
     }
   ]
 }
