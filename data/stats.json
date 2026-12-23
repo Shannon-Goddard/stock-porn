@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-21 22:11:17 UTC",
-  "clean_balance": -2378.89,
+  "last_updated": "2026-12-23 14:31:49 UTC",
+  "clean_balance": -468.96,
   "overall": {
-    "total_trades": 79,
-    "wins": 15,
-    "losses": 64,
-    "win_rate": 19.0,
-    "avg_pnl": -31.72,
-    "total_pnl": -2505.63,
+    "total_trades": 83,
+    "wins": 18,
+    "losses": 65,
+    "win_rate": 21.7,
+    "avg_pnl": -7.18,
+    "total_pnl": -595.7,
     "starting_balance": 0.0,
-    "current_balance": -2505.63
+    "current_balance": -595.7
   },
   "by_day_of_week": {
     "Monday": {
@@ -18,14 +18,14 @@
       "avg_pnl": -6.66
     },
     "Tuesday": {
-      "trades": 19,
-      "wins": 5,
-      "avg_pnl": -28.94
+      "trades": 21,
+      "wins": 7,
+      "avg_pnl": 52.54
     },
     "Wednesday": {
-      "trades": 11,
-      "wins": 1,
-      "avg_pnl": -48.31
+      "trades": 13,
+      "wins": 2,
+      "avg_pnl": -21.12
     },
     "Thursday": {
       "trades": 19,
@@ -65,21 +65,21 @@
       "avg_pnl": -45.26
     },
     "Unknown": {
-      "trades": 75,
-      "wins": 14,
-      "avg_pnl": -31.72
+      "trades": 79,
+      "wins": 17,
+      "avg_pnl": -5.93
     }
   },
   "by_signal_rank": {
     "dollar_gainer_1": {
-      "trades": 44,
-      "wins": 11,
-      "avg_pnl": -20.5
+      "trades": 46,
+      "wins": 12,
+      "avg_pnl": -17.64
     },
     "dollar_loser_1": {
-      "trades": 35,
-      "wins": 4,
-      "avg_pnl": -45.79
+      "trades": 37,
+      "wins": 6,
+      "avg_pnl": 5.85
     }
   },
   "spy_correlation": {
@@ -89,21 +89,21 @@
       "call_wins": 1
     },
     "spy_down_days": {
-      "trades": 54,
-      "put_wins": 6,
-      "call_wins": 4
+      "trades": 58,
+      "put_wins": 7,
+      "call_wins": 6
     }
   },
   "fomo": {
-    "avg_left_on_table": -3689.5,
+    "avg_left_on_table": -3397.34,
     "hold_trades": 10,
     "hold_avg_pnl": -39.76,
-    "sell_at_open_trades": 37,
-    "sell_at_open_avg_pnl": 11.59
+    "sell_at_open_trades": 41,
+    "sell_at_open_avg_pnl": 57.04
   },
   "iv_crush": {
-    "samples": 78,
-    "avg_iv_at_entry": 0.8056,
+    "samples": 82,
+    "avg_iv_at_entry": 0.811,
     "avg_iv_at_open": 0.0,
     "avg_crush_dollars": 0.0
   },
@@ -117,22 +117,22 @@
       "correct": 5
     },
     "neutral": {
-      "fired": 53,
-      "correct": 46
+      "fired": 57,
+      "correct": 47
     }
   },
   "methodology_score": {
     "spy_layer": {
-      "predictions": 79,
-      "correct": 7
+      "predictions": 83,
+      "correct": 8
     },
     "sector_layer": {
       "predictions": 0,
       "correct": 0
     },
     "keyword_layer": {
-      "predictions": 75,
-      "correct": 54
+      "predictions": 79,
+      "correct": 55
     },
     "iv_layer": {
       "predictions": 0,
@@ -145,16 +145,16 @@
       "min_sample": 20,
       "buckets": {
         "inside": {
-          "trades": 23,
-          "wins": 9
+          "trades": 24,
+          "wins": 10
         },
         "at_edge": {
-          "trades": 15,
-          "wins": 3
+          "trades": 17,
+          "wins": 4
         },
         "outside": {
-          "trades": 37,
-          "wins": 2
+          "trades": 38,
+          "wins": 3
         }
       }
     },
@@ -163,11 +163,11 @@
       "min_sample": 20,
       "buckets": {
         "with_thesis": {
-          "trades": 20,
-          "wins": 11
+          "trades": 23,
+          "wins": 14
         },
         "against_thesis": {
-          "trades": 21,
+          "trades": 22,
           "wins": 3
         },
         "flat": {
@@ -181,8 +181,8 @@
       "min_sample": 10,
       "buckets": {
         "war": {
-          "trades": 25,
-          "wins": 5
+          "trades": 27,
+          "wins": 7
         },
         "rate hike": {
           "trades": 21,
@@ -193,8 +193,8 @@
           "wins": 0
         },
         "fed": {
-          "trades": 27,
-          "wins": 8
+          "trades": 31,
+          "wins": 11
         },
         "tariff": {
           "trades": 2,
@@ -209,8 +209,8 @@
           "wins": 4
         },
         "pce": {
-          "trades": 2,
-          "wins": 1
+          "trades": 4,
+          "wins": 2
         }
       }
     },
@@ -219,12 +219,12 @@
       "min_sample": 20,
       "buckets": {
         "1dte": {
-          "trades": 19,
-          "wins": 2
+          "trades": 21,
+          "wins": 3
         },
         "2_3dte": {
-          "trades": 33,
-          "wins": 7
+          "trades": 35,
+          "wins": 9
         },
         "4dte_plus": {
           "trades": 23,

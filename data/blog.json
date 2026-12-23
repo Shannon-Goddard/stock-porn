@@ -1111,10 +1111,13 @@
     "ticker": "EXE",
     "type": "PUT",
     "trade_id": 80,
-    "title": "EXE PUT \u2014 2026-12-22",
+    "title": "EXE PUT \u2014 2026-12-22: Made $144.39",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "EXE closed at $85.42 on 2026-12-22, ranking dollar_gainer_1 with +4.39% ($+3.59). Strike $85.0 PUT exp 2026-12-24 (2DTE). IV at entry: 29.8%. Cost: $50.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.9439 (stock open $83.2) at 2026-12-22 09:30:00-05:00. P&L: $+144.39. Left on table: $+28.48. Thesis confirmed. with_thesis. News: sell. P&L: $+144.39.",
+    "pnl": 144.39,
+    "won": true
   },
   {
     "id": 81,
@@ -1122,10 +1125,13 @@
     "ticker": "SNPS",
     "type": "CALL",
     "trade_id": 81,
-    "title": "SNPS CALL \u2014 2026-12-22",
+    "title": "SNPS CALL \u2014 2026-12-22: Made $1508.74",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "SNPS closed at $427.03 on 2026-12-22, ranking dollar_loser_1 with -9.64% ($-45.54). Strike $450.0 CALL exp 2026-12-24 (2DTE). IV at entry: 50.8%. Cost: $90.00. News scan: neutral \u2014 decision: sell. Sold at option value $15.9874 (stock open $463.85) at 2026-12-22 09:30:00-05:00. P&L: $+1508.74. Left on table: $+110.74. Thesis confirmed. with_thesis. News: sell. P&L: $+1508.74.",
+    "pnl": 1508.74,
+    "won": true
   },
   {
     "id": 82,
@@ -1133,10 +1139,13 @@
     "ticker": "SNDQ",
     "type": "PUT",
     "trade_id": 82,
-    "title": "SNDQ PUT \u2014 2026-12-23",
+    "title": "SNDQ PUT \u2014 2026-12-23: Lost $53.48",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "SNDQ closed at $26.21 on 2026-12-23, ranking dollar_gainer_1 with +11.96% ($+2.80). Strike $23.5 PUT exp 2026-12-24 (1DTE). IV at entry: 168.4%. Cost: $60.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.0652 (stock open $26.81) at 2026-12-22 09:30:00-05:00. P&L: $-53.48. Left on table: $+2.35. Stock opened against thesis (+2.29%). Contract OTM at open, premium decayed.",
+    "pnl": -53.48,
+    "won": false
   },
   {
     "id": 83,
@@ -1144,9 +1153,12 @@
     "ticker": "CDNS",
     "type": "CALL",
     "trade_id": 83,
-    "title": "CDNS CALL \u2014 2026-12-23",
+    "title": "CDNS CALL \u2014 2026-12-23: Made $310.28",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "CDNS closed at $277.71 on 2026-12-23, ranking dollar_loser_1 with -13.86% ($-44.70). Strike $325.0 CALL exp 2026-12-24 (1DTE). IV at entry: 116.6%. Cost: $70.00. News scan: neutral \u2014 decision: sell. Sold at option value $3.8028 (stock open $315.0) at 2026-12-22 09:30:00-05:00. P&L: $+310.28. Left on table: $+0.00. Thesis confirmed. with_thesis. News: sell. P&L: $+310.28.",
+    "pnl": 310.28,
+    "won": true
   }
 ]
