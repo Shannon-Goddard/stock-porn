@@ -8671,6 +8671,104 @@
       "fomo": null,
       "post_mortem": null,
       "ai_notes": null
+    },
+    {
+      "id": 82,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-23",
+        "time": "15:55 PST",
+        "ticker": "SNDQ",
+        "name": "Tradr 2X Short SNDK Daily ETF",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 23.5,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 26.21,
+        "premium": 0.6,
+        "cost": 60.0,
+        "bid": 0.05,
+        "spread": 0.55,
+        "iv_at_entry": 1.6836,
+        "otm_pct": 10.34,
+        "expected_move": {
+          "one_sigma_pct": 8.81,
+          "upper": 28.52,
+          "lower": 23.9,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 11.96,
+        "signal_dollar": 2.8,
+        "signal_first_appeared": "2026-12-23 00:05:04 UTC",
+        "spy_change": -0.38,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "pce"
+        ],
+        "iv_rank": 0.493,
+        "volume_ratio": 0.41,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SNDQ PUT | $+2.80 (+11.96%) | dollar_gainer_1 | Strike $23.5 exp 2026-12-24 (1DTE) | IV 168.4% | SPY -0.38% | MACRO: fed, pce"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 83,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-23",
+        "time": "15:55 PST",
+        "ticker": "CDNS",
+        "name": "CADENCE DESIGN SYSTEM INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 325.0,
+        "expiration": "2026-12-24",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 277.71,
+        "premium": 0.7,
+        "cost": 70.0,
+        "bid": null,
+        "spread": null,
+        "iv_at_entry": 1.166,
+        "otm_pct": 17.03,
+        "expected_move": {
+          "one_sigma_pct": 6.1,
+          "upper": 294.66,
+          "lower": 260.76,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -13.86,
+        "signal_dollar": -44.7,
+        "signal_first_appeared": "2026-12-23 00:05:03 UTC",
+        "spy_change": -0.38,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "pce"
+        ],
+        "iv_rank": 1.33,
+        "volume_ratio": 1.72,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "CDNS CALL | $-44.70 (-13.86%) | dollar_loser_1 | Strike $325.0 exp 2026-12-24 (1DTE) | IV 116.6% | SPY -0.38% | MACRO: fed, pce"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -9683,6 +9781,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "trades_entered": [
+        82,
+        83
+      ],
+      "skipped": []
     }
   ]
 }

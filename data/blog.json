@@ -1126,5 +1126,27 @@
     "youtube_id": null,
     "images": [],
     "published": true
+  },
+  {
+    "id": 82,
+    "date": "2026-12-23",
+    "ticker": "SNDQ",
+    "type": "PUT",
+    "trade_id": 82,
+    "title": "SNDQ PUT \u2014 2026-12-23",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 83,
+    "date": "2026-12-23",
+    "ticker": "CDNS",
+    "type": "CALL",
+    "trade_id": 83,
+    "title": "CDNS CALL \u2014 2026-12-23",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
