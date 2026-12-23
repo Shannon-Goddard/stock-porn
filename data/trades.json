@@ -8617,7 +8617,46 @@
         "sector_etf_change": null,
         "auto_note": "EXE PUT | $+3.59 (+4.39%) | dollar_gainer_1 | Strike $85.0 exp 2026-12-24 (2DTE) | IV 29.8% | SPY -0.38% | MACRO: fed, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-23 14:25:41 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
+            "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+            "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
+            "Is $2 Million Enough To Retire At 65?",
+            "Is 65 Too Late For A Roth Conversion?",
+            "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: \u2018Serious Money\u2019",
+            "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+            "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
+            "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much"
+          ],
+          "spx": [
+            "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+            "Update: US Equity Futures Mixed on Chip Worries, Infation Reports",
+            "Santa Claus rally: When does it happen, and should investors trade on it?",
+            "Is Freeport-McMoRan Stock Increasing Your Market Risk?",
+            "S&P 500 set for subdued open after inflation data; AI worries linger",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Is Cisco Stock Riskier Than Its Run Suggests?",
+            "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter-than-expected",
+            "1 Dividend Stock Up 16% This Year That Still Looks Reasonable",
+            "Why Is AMD Stock Falling?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -8666,7 +8705,57 @@
         "sector_etf_change": null,
         "auto_note": "SNPS CALL | $-45.54 (-9.64%) | dollar_loser_1 | Strike $450.0 exp 2026-12-24 (2DTE) | IV 50.8% | SPY -0.38% | MACRO: fed, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-23 14:25:41 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+            "How Much Further Could Cadence Stock Fall?",
+            "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure",
+            "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia\u2019s Rebound",
+            "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: \u201cCritical Milestone\u201d",
+            "CleanSpark Sinks 7% as KBW Cuts Target on Quantum Fears: \u201cCryptographic Uncertainty Keeps Us Sidelined\u201d",
+            "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
+            "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
+            "Anthropic latest launch hits Autodesk, Synopsys shares Monday",
+            "The Open Question Under Synopsys Stock's Price"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
+            "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+            "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
+            "Is $2 Million Enough To Retire At 65?",
+            "Is 65 Too Late For A Roth Conversion?",
+            "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: \u2018Serious Money\u2019",
+            "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+            "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
+            "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much"
+          ],
+          "spx": [
+            "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+            "Update: US Equity Futures Mixed on Chip Worries, Infation Reports",
+            "Santa Claus rally: When does it happen, and should investors trade on it?",
+            "Is Freeport-McMoRan Stock Increasing Your Market Risk?",
+            "S&P 500 set for subdued open after inflation data; AI worries linger",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Is Cisco Stock Riskier Than Its Run Suggests?",
+            "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter-than-expected",
+            "1 Dividend Stock Up 16% This Year That Still Looks Reasonable",
+            "Why Is AMD Stock Falling?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -8715,7 +8804,46 @@
         "sector_etf_change": null,
         "auto_note": "SNDQ PUT | $+2.80 (+11.96%) | dollar_gainer_1 | Strike $23.5 exp 2026-12-24 (1DTE) | IV 168.4% | SPY -0.38% | MACRO: fed, pce"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-23 14:25:41 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
+            "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+            "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
+            "Is $2 Million Enough To Retire At 65?",
+            "Is 65 Too Late For A Roth Conversion?",
+            "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: \u2018Serious Money\u2019",
+            "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+            "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
+            "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much"
+          ],
+          "spx": [
+            "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+            "Update: US Equity Futures Mixed on Chip Worries, Infation Reports",
+            "Santa Claus rally: When does it happen, and should investors trade on it?",
+            "Is Freeport-McMoRan Stock Increasing Your Market Risk?",
+            "S&P 500 set for subdued open after inflation data; AI worries linger",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Is Cisco Stock Riskier Than Its Run Suggests?",
+            "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter-than-expected",
+            "1 Dividend Stock Up 16% This Year That Still Looks Reasonable",
+            "Why Is AMD Stock Falling?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -8764,7 +8892,57 @@
         "sector_etf_change": null,
         "auto_note": "CDNS CALL | $-44.70 (-13.86%) | dollar_loser_1 | Strike $325.0 exp 2026-12-24 (1DTE) | IV 116.6% | SPY -0.38% | MACRO: fed, pce"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-23 14:25:41 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+            "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
+            "How Much Further Could Cadence Stock Fall?",
+            "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure",
+            "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: \u201cCritical Milestone\u201d",
+            "CleanSpark Sinks 7% as KBW Cuts Target on Quantum Fears: \u201cCryptographic Uncertainty Keeps Us Sidelined\u201d",
+            "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
+            "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
+            "The Open Question Under Synopsys Stock's Price",
+            "How Has Synopsys's Growth Story Changed?"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
+            "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+            "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
+            "Is $2 Million Enough To Retire At 65?",
+            "Is 65 Too Late For A Roth Conversion?",
+            "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: \u2018Serious Money\u2019",
+            "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+            "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
+            "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much"
+          ],
+          "spx": [
+            "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+            "Update: US Equity Futures Mixed on Chip Worries, Infation Reports",
+            "Santa Claus rally: When does it happen, and should investors trade on it?",
+            "Is Freeport-McMoRan Stock Increasing Your Market Risk?",
+            "S&P 500 set for subdued open after inflation data; AI worries linger",
+            "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+            "Is Cisco Stock Riskier Than Its Run Suggests?",
+            "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter-than-expected",
+            "1 Dividend Stock Up 16% This Year That Still Looks Reasonable",
+            "Why Is AMD Stock Falling?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
