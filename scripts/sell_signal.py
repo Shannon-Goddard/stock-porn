@@ -62,11 +62,17 @@ def get_intraday_candles(ticker, today_str):
             return json.load(f)
     try:
         t = yf.Ticker(ticker)
-        df = t.history(period='1d', interval='1m')
+        # period='2d' ensures we get today's session even when run pre-market.
+        # Filter to only candles whose date matches today_str (ET date).
+        df = t.history(period='2d', interval='1m')
         if df is None or df.empty:
             return []
         candles = []
         for ts, row in df.iterrows():
+            # ts is timezone-aware (ET). Compare date portion to today_str.
+            candle_date = ts.strftime('%Y-%m-%d')
+            if candle_date != today_str:
+                continue
             candles.append({
                 'time':   str(ts),
                 'open':   round(float(row['Open']), 4),
@@ -75,6 +81,9 @@ def get_intraday_candles(ticker, today_str):
                 'close':  round(float(row['Close']), 4),
                 'volume': int(row['Volume'])
             })
+        if not candles:
+            print(f"  No candles for {ticker} on {today_str} (got {len(df)} rows total)")
+            return []
         with open(candle_path, 'w', encoding='utf-8') as f:
             json.dump(candles, f)
         return candles
@@ -507,7 +516,12 @@ def update_blog(blog, trade):
             break
 
 def main():
-    today_str = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    # Use ET date — candle timestamps are in ET, sell runs at 9:31 AM ET
+    from datetime import timezone as tz
+    import zoneinfo
+    et = zoneinfo.ZoneInfo('America/New_York')
+    now_et    = datetime.now(et)
+    today_str = now_et.strftime('%Y-%m-%d')
     now_pst   = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S PST')
     print(f"sell_signal.py — {now_pst}")
 
