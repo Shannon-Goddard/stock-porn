@@ -1,14 +1,14 @@
 {
   "signals": {
-    "last_updated": "2026-12-23 00:05:05 UTC",
+    "last_updated": "2026-12-24 19:29:38 UTC",
     "filter_counts": {
       "total": 5325,
       "no_data": 0,
-      "bad_values": 4053,
-      "zero_change": 38,
-      "below_min_price": 292,
-      "below_min_volume": 394,
-      "passed": 548
+      "bad_values": 4055,
+      "zero_change": 44,
+      "below_min_price": 300,
+      "below_min_volume": 459,
+      "passed": 467
     }
   },
   "stocks_optionable": {
