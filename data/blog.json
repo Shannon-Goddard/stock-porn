@@ -1182,5 +1182,27 @@
     "youtube_id": null,
     "images": [],
     "published": true
+  },
+  {
+    "id": 86,
+    "date": "2026-12-24",
+    "ticker": "FBTC",
+    "type": "PUT",
+    "trade_id": 86,
+    "title": "FBTC PUT \u2014 2026-12-24",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 87,
+    "date": "2026-12-24",
+    "ticker": "CDNS",
+    "type": "CALL",
+    "trade_id": 87,
+    "title": "CDNS CALL \u2014 2026-12-24",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

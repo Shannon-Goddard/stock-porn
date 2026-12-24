@@ -9257,6 +9257,102 @@
       "fomo": null,
       "post_mortem": null,
       "ai_notes": null
+    },
+    {
+      "id": 86,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-24",
+        "time": "15:55 PST",
+        "ticker": "FBTC",
+        "name": "Fidelity Wise Origin Bitcoin Fund",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 39.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 7,
+        "T_at_entry": 0.019178,
+        "stock_price_at_entry": 40.85,
+        "premium": 0.95,
+        "cost": 95.0,
+        "bid": 0.5,
+        "spread": 0.45,
+        "iv_at_entry": 0.6455,
+        "otm_pct": 4.53,
+        "expected_move": {
+          "one_sigma_pct": 8.94,
+          "upper": 44.5,
+          "lower": 37.2,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 5.23,
+        "signal_dollar": 2.03,
+        "signal_first_appeared": "2026-12-23 00:05:04 UTC",
+        "spy_change": null,
+        "macro_active": true,
+        "macro_keywords": [
+          "rate hike"
+        ],
+        "iv_rank": 1.399,
+        "volume_ratio": 0.9,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "FBTC PUT | $+2.03 (+5.23%) | dollar_gainer_1 | Strike $39.0 exp 2026-12-31 (7DTE) | IV 64.5% | SPY n/a | MACRO: rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 87,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-24",
+        "time": "15:55 PST",
+        "ticker": "CDNS",
+        "name": "CADENCE DESIGN SYSTEM INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 305.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 7,
+        "T_at_entry": 0.019178,
+        "stock_price_at_entry": 277.71,
+        "premium": 0.5,
+        "cost": 50.0,
+        "bid": 0.3,
+        "spread": 0.2,
+        "iv_at_entry": 0.4038,
+        "otm_pct": 9.83,
+        "expected_move": {
+          "one_sigma_pct": 5.59,
+          "upper": 293.24,
+          "lower": 262.18,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -13.86,
+        "signal_dollar": -44.7,
+        "signal_first_appeared": "2026-12-23 00:05:03 UTC",
+        "spy_change": null,
+        "macro_active": true,
+        "macro_keywords": [
+          "rate hike"
+        ],
+        "iv_rank": 1.868,
+        "volume_ratio": 1.02,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "CDNS CALL | $-44.70 (-13.86%) | dollar_loser_1 | Strike $305.0 exp 2026-12-31 (7DTE) | IV 40.4% | SPY n/a | MACRO: rate hike"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -10285,6 +10381,33 @@
         85
       ],
       "skipped": []
+    },
+    {
+      "date": "2026-12-24",
+      "trades_entered": [
+        86,
+        87
+      ],
+      "skipped": [
+        {
+          "ticker": "SNDQ",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VSNT",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "KBR",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
     }
   ]
 }
