@@ -1216,5 +1216,27 @@
     "subtitle": "CDNS closed at $277.71 on 2026-12-24, ranking dollar_loser_1 with -13.86% ($-44.70). Strike $305.0 CALL exp 2026-12-31 (7DTE). IV at entry: 40.4%. Cost: $50.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.2305 (stock open $275.51) at 2026-12-23 09:30:00-05:00. P&L: $-26.95. Left on table: $+9.79. Stock opened against thesis (-0.79%). Contract OTM at open, premium decayed.",
     "pnl": -26.95,
     "won": false
+  },
+  {
+    "id": 88,
+    "date": "2026-12-24",
+    "ticker": "GNRC",
+    "type": "PUT",
+    "trade_id": 88,
+    "title": "GNRC PUT \u2014 2026-12-24",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 89,
+    "date": "2026-12-24",
+    "ticker": "AXTI",
+    "type": "CALL",
+    "trade_id": 89,
+    "title": "AXTI CALL \u2014 2026-12-24",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

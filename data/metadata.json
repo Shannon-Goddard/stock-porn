@@ -21,26 +21,26 @@
   "paper_trade_entry": {
     "date": "2026-12-24",
     "trades_entered": [
-      86,
-      87
+      88,
+      89
     ],
     "skipped": [
       {
-        "ticker": "SNDQ",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
+        "ticker": "SBIT",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "VSNT",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
+        "ticker": "SMTC",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "KBR",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
+        "ticker": "GEO",
+        "type": "CALL",
+        "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       }
     ]

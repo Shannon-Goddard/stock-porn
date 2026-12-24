@@ -9739,6 +9739,106 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 88,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-24",
+        "time": "15:55 PST",
+        "ticker": "GNRC",
+        "name": "GENERAC HLDGS INC COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 220.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 7,
+        "T_at_entry": 0.019178,
+        "stock_price_at_entry": 239.55,
+        "premium": 1.0,
+        "cost": 100.0,
+        "bid": 0.4,
+        "spread": 0.6,
+        "iv_at_entry": 0.4922,
+        "otm_pct": 8.16,
+        "expected_move": {
+          "one_sigma_pct": 6.82,
+          "upper": 255.88,
+          "lower": 223.22,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 6.41,
+        "signal_dollar": 14.43,
+        "signal_first_appeared": "2026-12-24 19:29:37 UTC",
+        "spy_change": 0.79,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike",
+          "china"
+        ],
+        "iv_rank": 0.746,
+        "volume_ratio": 1.15,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "GNRC PUT | $+14.43 (+6.41%) | dollar_gainer_1 | Strike $220.0 exp 2026-12-31 (7DTE) | IV 49.2% | SPY +0.79% | MACRO: fed, rate hike, china"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 89,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-24",
+        "time": "15:55 PST",
+        "ticker": "AXTI",
+        "name": "AXT INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 37.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 7,
+        "T_at_entry": 0.019178,
+        "stock_price_at_entry": 35.21,
+        "premium": 1.0,
+        "cost": 100.0,
+        "bid": 0.65,
+        "spread": 0.35,
+        "iv_at_entry": 0.7314,
+        "otm_pct": 5.08,
+        "expected_move": {
+          "one_sigma_pct": 10.13,
+          "upper": 38.78,
+          "lower": 31.64,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -3.8,
+        "signal_dollar": -1.39,
+        "signal_first_appeared": "2026-12-24 19:29:37 UTC",
+        "spy_change": 0.79,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "rate hike",
+          "china"
+        ],
+        "iv_rank": 0.236,
+        "volume_ratio": 0.45,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "AXTI CALL | $-1.39 (-3.80%) | dollar_loser_1 | Strike $37.0 exp 2026-12-31 (7DTE) | IV 73.1% | SPY +0.79% | MACRO: fed, rate hike, china"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -10791,6 +10891,33 @@
           "ticker": "KBR",
           "type": "PUT",
           "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "trades_entered": [
+        88,
+        89
+      ],
+      "skipped": [
+        {
+          "ticker": "SBIT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SMTC",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "GEO",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
