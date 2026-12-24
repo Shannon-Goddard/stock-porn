@@ -1167,10 +1167,13 @@
     "ticker": "SNDQ",
     "type": "PUT",
     "trade_id": 84,
-    "title": "SNDQ PUT \u2014 2026-12-23",
+    "title": "SNDQ PUT \u2014 2026-12-23: Lost $42.99",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "SNDQ closed at $26.21 on 2026-12-23, ranking dollar_gainer_1 with +11.96% ($+2.80). Strike $25.0 PUT exp 2026-12-24 (1DTE). IV at entry: 90.0%. Cost: $45.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.0201 (stock open $27.14) at 2026-12-23 09:30:00-05:00. P&L: $-42.99. Left on table: $+4.26. Stock opened against thesis (+3.55%). Contract OTM at open, premium decayed.",
+    "pnl": -42.99,
+    "won": false
   },
   {
     "id": 85,
@@ -1178,10 +1181,13 @@
     "ticker": "CDNS",
     "type": "CALL",
     "trade_id": 85,
-    "title": "CDNS CALL \u2014 2026-12-23",
+    "title": "CDNS CALL \u2014 2026-12-23: Lost $58.69",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "CDNS closed at $277.71 on 2026-12-23, ranking dollar_loser_1 with -13.86% ($-44.70). Strike $285.0 CALL exp 2026-12-24 (1DTE). IV at entry: 34.7%. Cost: $65.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.0631 (stock open $275.51) at 2026-12-23 09:30:00-05:00. P&L: $-58.69. Left on table: $+10.70. Stock opened against thesis (-0.79%). Contract OTM at open, premium decayed.",
+    "pnl": -58.69,
+    "won": false
   },
   {
     "id": 86,
@@ -1189,10 +1195,13 @@
     "ticker": "FBTC",
     "type": "PUT",
     "trade_id": 86,
-    "title": "FBTC PUT \u2014 2026-12-24",
+    "title": "FBTC PUT \u2014 2026-12-24: Lost $19.98",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "FBTC closed at $40.85 on 2026-12-24, ranking dollar_gainer_1 with +5.23% ($+2.03). Strike $39.0 PUT exp 2026-12-31 (7DTE). IV at entry: 64.5%. Cost: $95.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.7502 (stock open $40.59) at 2026-12-23 09:30:00-05:00. P&L: $-19.98. Left on table: $+14.38. Thesis did not play out. Gap: -0.64% (with_thesis). No single dominant factor.",
+    "pnl": -19.98,
+    "won": false
   },
   {
     "id": 87,
@@ -1200,9 +1209,12 @@
     "ticker": "CDNS",
     "type": "CALL",
     "trade_id": 87,
-    "title": "CDNS CALL \u2014 2026-12-24",
+    "title": "CDNS CALL \u2014 2026-12-24: Lost $26.95",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "CDNS closed at $277.71 on 2026-12-24, ranking dollar_loser_1 with -13.86% ($-44.70). Strike $305.0 CALL exp 2026-12-31 (7DTE). IV at entry: 40.4%. Cost: $50.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.2305 (stock open $275.51) at 2026-12-23 09:30:00-05:00. P&L: $-26.95. Left on table: $+9.79. Stock opened against thesis (-0.79%). Contract OTM at open, premium decayed.",
+    "pnl": -26.95,
+    "won": false
   }
 ]
