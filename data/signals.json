@@ -1,44 +1,64 @@
 {
   "topGainers": [
     {
-      "ticker": "QMCO",
-      "name": "QUANTUM CORP COM",
+      "ticker": "CYPH",
+      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 20.86,
-      "changePct": 6.59,
-      "changeDollar": 1.29,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 13.59,
+      "changePct": 12.5,
+      "changeDollar": 1.51,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
-      "ticker": "GNRC",
-      "name": "GENERAC HLDGS INC COM",
+      "ticker": "ARQQ",
+      "name": "ARQIT QUANTUM INC COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 239.55,
-      "changePct": 6.41,
-      "changeDollar": 14.43,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "price": 19.27,
+      "changePct": 9.18,
+      "changeDollar": 1.62,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
-      "ticker": "TPR",
-      "name": "TAPESTRY INC COM",
+      "ticker": "XE",
+      "name": "X-ENERGY INC COM CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 129.87,
-      "changePct": 5.79,
-      "changeDollar": 7.11,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 10.75,
+      "changePct": 7.39,
+      "changeDollar": 0.74,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
-      "ticker": "DLLL",
-      "name": "GRANITESHARES ETF TR 2X LONG DELL ETF",
+      "ticker": "MSTR",
+      "name": "STRATEGY INC CL A NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 11.71,
-      "changePct": 4.93,
-      "changeDollar": 0.55,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "price": 65.9,
+      "changePct": 7.31,
+      "changeDollar": 4.49,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
+    },
+    {
+      "ticker": "MGNI",
+      "name": "MAGNITE INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 33.27,
+      "changePct": 5.62,
+      "changeDollar": 1.77,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
+    },
+    {
+      "ticker": "IBIT",
+      "name": "ISHARES BITCOIN TRUST ETF SHS BEN INT",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 28.1,
+      "changePct": 5.36,
+      "changeDollar": 1.43,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
       "ticker": "WIX",
@@ -48,7 +68,27 @@
       "price": 59.17,
       "changePct": 4.8,
       "changeDollar": 2.71,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
+    },
+    {
+      "ticker": "SMPL",
+      "name": "SIMPLY GOOD FOODS CO COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.47,
+      "changePct": 4.42,
+      "changeDollar": 0.57,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
+    },
+    {
+      "ticker": "LVS",
+      "name": "LAS VEGAS SANDS CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 36.61,
+      "changePct": 3.98,
+      "changeDollar": 1.4,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
       "ticker": "CRI",
@@ -58,69 +98,39 @@
       "price": 34.7,
       "changePct": 3.71,
       "changeDollar": 1.24,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
-    },
-    {
-      "ticker": "DRN",
-      "name": "DIREXION SHARES ETF TRUST DAI REA BUL ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.01,
-      "changePct": 3.57,
-      "changeDollar": 0.38,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
-    },
-    {
-      "ticker": "CWEN",
-      "name": "CLEARWAY ENERGY INC CL C",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 33.44,
-      "changePct": 3.5,
-      "changeDollar": 1.13,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
-    },
-    {
-      "ticker": "ORCX",
-      "name": "TIDAL TRUST II DEFIANCE DAILY",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 12.03,
-      "changePct": 3.44,
-      "changeDollar": 0.4,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
-    },
-    {
-      "ticker": "SOXS",
-      "name": "DIREXION SHARES ETF TRUST DAI SEM 3X ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 36.97,
-      "changePct": 2.95,
-      "changeDollar": 1.06,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "SBIT",
-      "name": "PROSHARES TR ULTRA BITCO ETF",
+      "ticker": "ASTX",
+      "name": "Tradr 2X Long ASTS Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 72.86,
-      "changePct": -10.45,
-      "changeDollar": -8.5,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 18.06,
+      "changePct": -5.4,
+      "changeDollar": -1.03,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
-      "ticker": "GEO",
-      "name": "GEO GROUP INC COM",
+      "ticker": "REAL",
+      "name": "THE REALREAL INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 32.92,
-      "changePct": -4.14,
-      "changeDollar": -1.42,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "price": 12.9,
+      "changePct": -4.94,
+      "changeDollar": -0.67,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
+    },
+    {
+      "ticker": "BEX",
+      "name": "Tradr 2X Long BE Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.0,
+      "changePct": -4.15,
+      "changeDollar": -0.65,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
       "ticker": "AXTI",
@@ -130,27 +140,37 @@
       "price": 35.21,
       "changePct": -3.8,
       "changeDollar": -1.39,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
-      "ticker": "SMTC",
-      "name": "SEMTECH CORP COM",
+      "ticker": "BEP",
+      "name": "BROOKFIELD RENEWABLE ENERGY PARTNERSHIP UNIT",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 112.11,
-      "changePct": -3.75,
-      "changeDollar": -4.37,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 34.61,
+      "changePct": -3.59,
+      "changeDollar": -1.29,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
-      "ticker": "CSTM",
-      "name": "CONSTELLIUM SE CL A SHS",
+      "ticker": "SOXL",
+      "name": "DIREXION SHARES ETF TRUST DAI SEM BUL ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 20.92,
-      "changePct": -3.19,
-      "changeDollar": -0.69,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "price": 38.77,
+      "changePct": -3.2,
+      "changeDollar": -1.28,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
+    },
+    {
+      "ticker": "ABVX",
+      "name": "ABIVAX SA SPONSORED ADS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 79.41,
+      "changePct": -2.98,
+      "changeDollar": -2.44,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
       "ticker": "POWI",
@@ -160,27 +180,7 @@
       "price": 44.91,
       "changePct": -2.86,
       "changeDollar": -1.32,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
-    },
-    {
-      "ticker": "GDS",
-      "name": "GDS HLDGS LTD SPONSORED ADS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 13.46,
-      "changePct": -2.75,
-      "changeDollar": -0.38,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
-    },
-    {
-      "ticker": "ANRO",
-      "name": "ALTO NEUROSCIENCE INC COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 34.23,
-      "changePct": -2.67,
-      "changeDollar": -0.94,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
       "ticker": "MUU",
@@ -190,39 +190,29 @@
       "price": 13.49,
       "changePct": -2.67,
       "changeDollar": -0.37,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
-      "ticker": "BOIL",
-      "name": "PROSHARES TR II ULTRA BLOOMBERG",
+      "ticker": "TER",
+      "name": "TERADYNE INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 17.71,
-      "changePct": -2.64,
-      "changeDollar": -0.48,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 220.35,
+      "changePct": -2.67,
+      "changeDollar": -6.04,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "GNRC",
-      "name": "GENERAC HLDGS INC COM",
+      "ticker": "MSTR",
+      "name": "STRATEGY INC CL A NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 239.55,
-      "changePct": 6.41,
-      "changeDollar": 14.43,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
-    },
-    {
-      "ticker": "TPR",
-      "name": "TAPESTRY INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 129.87,
-      "changePct": 5.79,
-      "changeDollar": 7.11,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 65.9,
+      "changePct": 7.31,
+      "changeDollar": 4.49,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
       "ticker": "WIX",
@@ -232,59 +222,59 @@
       "price": 59.17,
       "changePct": 4.8,
       "changeDollar": 2.71,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
-      "ticker": "QMCO",
-      "name": "QUANTUM CORP COM",
+      "ticker": "MGNI",
+      "name": "MAGNITE INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 20.86,
-      "changePct": 6.59,
-      "changeDollar": 1.29,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 33.27,
+      "changePct": 5.62,
+      "changeDollar": 1.77,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
-      "ticker": "CRI",
-      "name": "CARTERS INC COM",
+      "ticker": "ARQQ",
+      "name": "ARQIT QUANTUM INC COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 34.7,
-      "changePct": 3.71,
-      "changeDollar": 1.24,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "price": 19.27,
+      "changePct": 9.18,
+      "changeDollar": 1.62,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
+    },
+    {
+      "ticker": "CYPH",
+      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.59,
+      "changePct": 12.5,
+      "changeDollar": 1.51,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "SBIT",
-      "name": "PROSHARES TR ULTRA BITCO ETF",
+      "ticker": "TER",
+      "name": "TERADYNE INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 72.86,
-      "changePct": -10.45,
-      "changeDollar": -8.5,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "price": 220.35,
+      "changePct": -2.67,
+      "changeDollar": -6.04,
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
     },
     {
-      "ticker": "SMTC",
-      "name": "SEMTECH CORP COM",
+      "ticker": "ABVX",
+      "name": "ABIVAX SA SPONSORED ADS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 112.11,
-      "changePct": -3.75,
-      "changeDollar": -4.37,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
-    },
-    {
-      "ticker": "GEO",
-      "name": "GEO GROUP INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 32.92,
-      "changePct": -4.14,
-      "changeDollar": -1.42,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "price": 79.41,
+      "changePct": -2.98,
+      "changeDollar": -2.44,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
       "ticker": "AXTI",
@@ -294,7 +284,7 @@
       "price": 35.21,
       "changePct": -3.8,
       "changeDollar": -1.39,
-      "signal_first_appeared": "2026-12-24 19:29:37 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     },
     {
       "ticker": "POWI",
@@ -304,7 +294,17 @@
       "price": 44.91,
       "changePct": -2.86,
       "changeDollar": -1.32,
-      "signal_first_appeared": "2026-12-24 19:29:38 UTC"
+      "signal_first_appeared": "2026-12-25 19:16:45 UTC"
+    },
+    {
+      "ticker": "BEP",
+      "name": "BROOKFIELD RENEWABLE ENERGY PARTNERSHIP UNIT",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 34.61,
+      "changePct": -3.59,
+      "changeDollar": -1.29,
+      "signal_first_appeared": "2026-12-25 19:16:44 UTC"
     }
   ]
 }
