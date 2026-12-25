@@ -1223,10 +1223,13 @@
     "ticker": "GNRC",
     "type": "PUT",
     "trade_id": 88,
-    "title": "GNRC PUT \u2014 2026-12-24",
+    "title": "GNRC PUT \u2014 2026-12-24: Made $162.72",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "GNRC closed at $239.55 on 2026-12-24, ranking dollar_gainer_1 with +6.41% ($+14.43). Strike $220.0 PUT exp 2026-12-31 (7DTE). IV at entry: 49.2%. Cost: $100.00. News scan: bullish \u2014 decision: sell. Sold at option value $2.6272 (stock open $228.78) at 2026-12-24 09:30:00-05:00. P&L: $+162.72. Left on table: $+1.60. Thesis confirmed. with_thesis. News: sell. P&L: $+162.72.",
+    "pnl": 162.72,
+    "won": true
   },
   {
     "id": 89,
@@ -1234,9 +1237,12 @@
     "ticker": "AXTI",
     "type": "CALL",
     "trade_id": 89,
-    "title": "AXTI CALL \u2014 2026-12-24",
+    "title": "AXTI CALL \u2014 2026-12-24: Made $12.23",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "AXTI closed at $35.21 on 2026-12-24, ranking dollar_loser_1 with -3.80% ($-1.39). Strike $37.0 CALL exp 2026-12-31 (7DTE). IV at entry: 73.1%. Cost: $100.00. News scan: bearish \u2014 decision: sell. Sold at option value $1.1223 (stock open $36.19) at 2026-12-24 09:30:00-05:00. P&L: $+12.23. Left on table: $+57.24. Thesis confirmed. with_thesis. News: sell. P&L: $+12.23.",
+    "pnl": 12.23,
+    "won": true
   }
 ]
