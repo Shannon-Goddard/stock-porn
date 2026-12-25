@@ -1,166 +1,116 @@
 {
   "topGainers": [
     {
-      "ticker": "USAX",
-      "name": "Tradr 2X Long USAR Daily ETF",
+      "ticker": "IREN",
+      "name": "IREN LIMITED ORDINARY SHARES",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 14.17,
-      "changePct": 9.34,
-      "changeDollar": 1.21,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 13.74,
+      "changePct": 8.62,
+      "changeDollar": 1.09,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "ASST",
-      "name": "STRIVE INC CL A COM",
+      "ticker": "SOLT",
+      "name": "VOLATILITY SHS TR 2X SOLANA ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.15,
-      "changePct": 7.33,
-      "changeDollar": 0.83,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 17.96,
+      "changePct": 6.52,
+      "changeDollar": 1.1,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
-      "ticker": "MSTR",
-      "name": "STRATEGY INC CL A NEW",
+      "ticker": "KODK",
+      "name": "EASTMAN KODAK CO COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 65.9,
-      "changePct": 7.31,
-      "changeDollar": 4.49,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 11.16,
+      "changePct": 4.4,
+      "changeDollar": 0.47,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "QMCO",
-      "name": "QUANTUM CORP COM",
+      "ticker": "U",
+      "name": "UNITY SOFTWARE INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 20.86,
-      "changePct": 6.59,
-      "changeDollar": 1.29,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 53.49,
+      "changePct": 4.11,
+      "changeDollar": 2.11,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
-      "ticker": "GNRC",
-      "name": "GENERAC HLDGS INC COM",
+      "ticker": "GEL",
+      "name": "GENESIS ENERGY L P UNIT LTD PARTN",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 239.55,
-      "changePct": 6.41,
-      "changeDollar": 14.43,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 13.01,
+      "changePct": 3.75,
+      "changeDollar": 0.47,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "HSAI",
-      "name": "HESAI GROUP SPONSORED ADS",
+      "ticker": "CRBG",
+      "name": "COREBRIDGE FINL INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 17.77,
-      "changePct": 5.71,
-      "changeDollar": 0.96,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 32.95,
+      "changePct": 3.45,
+      "changeDollar": 1.1,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "IBIT",
-      "name": "ISHARES BITCOIN TRUST ETF SHS BEN INT",
+      "ticker": "TSCO",
+      "name": "TRACTOR SUPPLY CO COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.1,
-      "changePct": 5.36,
-      "changeDollar": 1.43,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 36.53,
+      "changePct": 3.31,
+      "changeDollar": 1.17,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
-      "ticker": "EZBC",
-      "name": "Franklin Bitcoin ETF",
+      "ticker": "GRAL",
+      "name": "GRAIL INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.66,
-      "changePct": 5.29,
-      "changeDollar": 1.44,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
+      "price": 90.39,
+      "changePct": 3.3,
+      "changeDollar": 2.89,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "GBTC",
-      "name": "GRAYSCALE BITCOIN TRUST ETF SHS REP COM UT",
+      "ticker": "EQH",
+      "name": "EQUITABLE HLDGS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 38.2,
-      "changePct": 5.23,
-      "changeDollar": 1.9,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 51.15,
+      "changePct": 3.17,
+      "changeDollar": 1.57,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "WYY",
-      "name": "WIDEPOINT CORP COMMON",
+      "ticker": "GPK",
+      "name": "GRAPHIC PACKAGING HLDG CO COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.46,
-      "changePct": 5.23,
-      "changeDollar": 0.52,
-      "signal_first_appeared": "2026-12-25 23:33:19 UTC"
+      "price": 10.71,
+      "changePct": 3.08,
+      "changeDollar": 0.32,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "REAL",
-      "name": "THE REALREAL INC COM",
+      "ticker": "SBIT",
+      "name": "PROSHARES TR ULTRA BITCO ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.9,
-      "changePct": -4.94,
-      "changeDollar": -0.67,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
-    },
-    {
-      "ticker": "BEX",
-      "name": "Tradr 2X Long BE Daily ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 15.0,
-      "changePct": -4.15,
-      "changeDollar": -0.65,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
-    },
-    {
-      "ticker": "AXTI",
-      "name": "AXT INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 35.21,
-      "changePct": -3.8,
-      "changeDollar": -1.39,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
-    },
-    {
-      "ticker": "SMTC",
-      "name": "SEMTECH CORP COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 112.11,
-      "changePct": -3.75,
-      "changeDollar": -4.37,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
-    },
-    {
-      "ticker": "TSEM",
-      "name": "TOWER SEMICONDUCTOR LTD SHS NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 133.07,
-      "changePct": -3.71,
-      "changeDollar": -5.13,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
-    },
-    {
-      "ticker": "BEP",
-      "name": "BROOKFIELD RENEWABLE ENERGY PARTNERSHIP UNIT",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 34.61,
-      "changePct": -3.59,
-      "changeDollar": -1.29,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
+      "price": 72.86,
+      "changePct": -10.45,
+      "changeDollar": -8.5,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
       "ticker": "SA",
@@ -170,7 +120,27 @@
       "price": 23.88,
       "changePct": -3.12,
       "changeDollar": -0.77,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
+    },
+    {
+      "ticker": "VERA",
+      "name": "VERA THERAPEUTICS INC CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 29.52,
+      "changePct": -3.09,
+      "changeDollar": -0.94,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
+    },
+    {
+      "ticker": "BOOT",
+      "name": "BOOT BARN HLDGS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 126.67,
+      "changePct": -2.85,
+      "changeDollar": -3.71,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
       "ticker": "FAZ",
@@ -180,121 +150,131 @@
       "price": 33.45,
       "changePct": -2.82,
       "changeDollar": -0.97,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "MLYS",
-      "name": "MINERALYS THERAPEUTICS INC COM",
+      "ticker": "GDS",
+      "name": "GDS HLDGS LTD SPONSORED ADS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 13.16,
-      "changePct": -2.81,
+      "price": 13.46,
+      "changePct": -2.75,
       "changeDollar": -0.38,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "UVXY",
-      "name": "ProShares Ultra VIX Short-Term Futures ETF",
+      "ticker": "MUU",
+      "name": "DIREXION SHARES ETF TRUST DLY MU BULL 2X",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 16.64,
-      "changePct": -2.8,
+      "price": 13.49,
+      "changePct": -2.67,
+      "changeDollar": -0.37,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
+    },
+    {
+      "ticker": "BOIL",
+      "name": "PROSHARES TR II ULTRA BLOOMBERG",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 17.71,
+      "changePct": -2.64,
       "changeDollar": -0.48,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SPACEMOBILE INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 27.83,
+      "changePct": -2.56,
+      "changeDollar": -0.73,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
+    },
+    {
+      "ticker": "RGTZ",
+      "name": "TIDAL TRUST II DEFIANCE DLY TRG",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.11,
+      "changePct": -2.46,
+      "changeDollar": -0.28,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "GNRC",
-      "name": "GENERAC HLDGS INC COM",
+      "ticker": "GRAL",
+      "name": "GRAIL INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 239.55,
-      "changePct": 6.41,
-      "changeDollar": 14.43,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 90.39,
+      "changePct": 3.3,
+      "changeDollar": 2.89,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "MSTR",
-      "name": "STRATEGY INC CL A NEW",
+      "ticker": "U",
+      "name": "UNITY SOFTWARE INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 65.9,
-      "changePct": 7.31,
-      "changeDollar": 4.49,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 53.49,
+      "changePct": 4.11,
+      "changeDollar": 2.11,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
-      "ticker": "GBTC",
-      "name": "GRAYSCALE BITCOIN TRUST ETF SHS REP COM UT",
+      "ticker": "EQH",
+      "name": "EQUITABLE HLDGS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 38.2,
-      "changePct": 5.23,
-      "changeDollar": 1.9,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 51.15,
+      "changePct": 3.17,
+      "changeDollar": 1.57,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
-      "ticker": "EZBC",
-      "name": "Franklin Bitcoin ETF",
+      "ticker": "TSCO",
+      "name": "TRACTOR SUPPLY CO COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.66,
-      "changePct": 5.29,
-      "changeDollar": 1.44,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
+      "price": 36.53,
+      "changePct": 3.31,
+      "changeDollar": 1.17,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
-      "ticker": "IBIT",
-      "name": "ISHARES BITCOIN TRUST ETF SHS BEN INT",
+      "ticker": "SOLT",
+      "name": "VOLATILITY SHS TR 2X SOLANA ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.1,
-      "changePct": 5.36,
-      "changeDollar": 1.43,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 17.96,
+      "changePct": 6.52,
+      "changeDollar": 1.1,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "TSEM",
-      "name": "TOWER SEMICONDUCTOR LTD SHS NEW",
+      "ticker": "SBIT",
+      "name": "PROSHARES TR ULTRA BITCO ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 133.07,
-      "changePct": -3.71,
-      "changeDollar": -5.13,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
+      "price": 72.86,
+      "changePct": -10.45,
+      "changeDollar": -8.5,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     },
     {
-      "ticker": "SMTC",
-      "name": "SEMTECH CORP COM",
+      "ticker": "BOOT",
+      "name": "BOOT BARN HLDGS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 112.11,
-      "changePct": -3.75,
-      "changeDollar": -4.37,
-      "signal_first_appeared": "2026-12-25 23:33:18 UTC"
-    },
-    {
-      "ticker": "AXTI",
-      "name": "AXT INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 35.21,
-      "changePct": -3.8,
-      "changeDollar": -1.39,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
-    },
-    {
-      "ticker": "BEP",
-      "name": "BROOKFIELD RENEWABLE ENERGY PARTNERSHIP UNIT",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 34.61,
-      "changePct": -3.59,
-      "changeDollar": -1.29,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
+      "price": 126.67,
+      "changePct": -2.85,
+      "changeDollar": -3.71,
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
     },
     {
       "ticker": "FAZ",
@@ -304,7 +284,27 @@
       "price": 33.45,
       "changePct": -2.82,
       "changeDollar": -0.97,
-      "signal_first_appeared": "2026-12-25 23:33:17 UTC"
+      "signal_first_appeared": "2026-12-25 23:40:04 UTC"
+    },
+    {
+      "ticker": "VERA",
+      "name": "VERA THERAPEUTICS INC CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 29.52,
+      "changePct": -3.09,
+      "changeDollar": -0.94,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
+    },
+    {
+      "ticker": "SA",
+      "name": "SEABRIDGE GOLD INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 23.88,
+      "changePct": -3.12,
+      "changeDollar": -0.77,
+      "signal_first_appeared": "2026-12-25 23:40:05 UTC"
     }
   ]
 }
