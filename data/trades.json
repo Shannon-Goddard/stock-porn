@@ -9784,7 +9784,58 @@
         "sector_etf_change": null,
         "auto_note": "GNRC PUT | $+14.43 (+6.41%) | dollar_gainer_1 | Strike $220.0 exp 2026-12-31 (7DTE) | IV 49.2% | SPY +0.79% | MACRO: fed, rate hike, china"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-25 14:25:36 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "jumps"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "jumps": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+            "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
+            "US Equity Indexes End Higher After US Trade Truce With China",
+            "Generac\u2019s \u2018Bulk Power Overhang Is Over,\u2019 Says Jefferies After DOE\u2019s Power Grid Security Proposal \u2014 GNRC Stock Tracks Best Day In A Month",
+            "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+            "Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%",
+            "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security"
+          ],
+          "spy": [
+            "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+            "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+            "When Do I Have to Start Taking IRA Withdrawals?",
+            "Cliff Cornell and the Truth About Zoomer Wealth",
+            "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+            "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That\u2019s After a 30% Drop in Seven Weeks",
+            "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
+            "Will The Santa Claus Rally Save 2027?",
+            "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week"
+          ],
+          "spx": [
+            "AstraZeneca\u2019s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
+            "Crypto\u2019s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027",
+            "Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know",
+            "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
+            "Investors Heavily Search The Boeing Company (BA): Here is What You Need to Know",
+            "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
+            "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
+            "Wells Fargo & Company (WFC) is Attracting Investor Attention: Here is What You Should Know",
+            "McKesson Corporation (MCK) is Attracting Investor Attention: Here is What You Should Know",
+            "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -9834,7 +9885,57 @@
         "sector_etf_change": null,
         "auto_note": "AXTI CALL | $-1.39 (-3.80%) | dollar_loser_1 | Strike $37.0 exp 2026-12-31 (7DTE) | IV 73.1% | SPY +0.79% | MACRO: fed, rate hike, china"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-25 14:25:36 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bearish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [
+          "warning",
+          "plunges"
+        ],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "bearish ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {
+          "warning": null,
+          "plunges": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Is AXTI Stock's Fall A Bargain Or A Warning?",
+            "CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It\u2019s Sinking 10% as China Chip Curbs Hit Optical Stocks",
+            "3 US Chip Supply Chain Stocks That Could Benefit From New AI Export Rules",
+            "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
+          ],
+          "spy": [
+            "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+            "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+            "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+            "When Do I Have to Start Taking IRA Withdrawals?",
+            "Cliff Cornell and the Truth About Zoomer Wealth",
+            "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+            "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That\u2019s After a 30% Drop in Seven Weeks",
+            "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
+            "Will The Santa Claus Rally Save 2027?",
+            "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week"
+          ],
+          "spx": [
+            "AstraZeneca\u2019s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
+            "Crypto\u2019s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027",
+            "Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know",
+            "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
+            "Investors Heavily Search The Boeing Company (BA): Here is What You Need to Know",
+            "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
+            "Investors Heavily Search Vistra Corp. (VST): Here is What You Need to Know",
+            "Wells Fargo & Company (WFC) is Attracting Investor Attention: Here is What You Should Know",
+            "McKesson Corporation (MCK) is Attracting Investor Attention: Here is What You Should Know",
+            "Here is What to Know Beyond Why SoFi Technologies, Inc. (SOFI) is a Trending Stock"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
