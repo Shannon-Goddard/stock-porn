@@ -10048,6 +10048,102 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 90,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-26",
+        "time": "15:55 PST",
+        "ticker": "U",
+        "name": "UNITY SOFTWARE INC COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 52.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 5,
+        "T_at_entry": 0.013699,
+        "stock_price_at_entry": 53.49,
+        "premium": 0.76,
+        "cost": 76.0,
+        "bid": 0.46,
+        "spread": 0.3,
+        "iv_at_entry": 0.5112,
+        "otm_pct": 2.79,
+        "expected_move": {
+          "one_sigma_pct": 5.98,
+          "upper": 56.69,
+          "lower": 50.29,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 4.11,
+        "signal_dollar": 2.11,
+        "signal_first_appeared": "2026-12-25 23:40:05 UTC",
+        "spy_change": 0.79,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.055,
+        "volume_ratio": 0.47,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "U PUT | $+2.11 (+4.11%) | dollar_gainer_1 | Strike $52.0 exp 2026-12-31 (5DTE) | IV 51.1% | SPY +0.79% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 91,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-26",
+        "time": "15:55 PST",
+        "ticker": "SA",
+        "name": "SEABRIDGE GOLD INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 24.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 5,
+        "T_at_entry": 0.013699,
+        "stock_price_at_entry": 23.88,
+        "premium": 0.85,
+        "cost": 85.0,
+        "bid": 0.55,
+        "spread": 0.3,
+        "iv_at_entry": 0.6191,
+        "otm_pct": 0.5,
+        "expected_move": {
+          "one_sigma_pct": 7.25,
+          "upper": 25.61,
+          "lower": 22.15,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -3.12,
+        "signal_dollar": -0.77,
+        "signal_first_appeared": "2026-12-25 23:40:05 UTC",
+        "spy_change": 0.79,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.452,
+        "volume_ratio": 0.59,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SA CALL | $-0.77 (-3.12%) | dollar_loser_1 | Strike $24.0 exp 2026-12-31 (5DTE) | IV 61.9% | SPY +0.79% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -11125,6 +11221,45 @@
         },
         {
           "ticker": "GEO",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "trades_entered": [
+        90,
+        91
+      ],
+      "skipped": [
+        {
+          "ticker": "GRAL",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SBIT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "BOOT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "FAZ",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VERA",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"

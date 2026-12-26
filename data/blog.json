@@ -1244,5 +1244,27 @@
     "subtitle": "AXTI closed at $35.21 on 2026-12-24, ranking dollar_loser_1 with -3.80% ($-1.39). Strike $37.0 CALL exp 2026-12-31 (7DTE). IV at entry: 73.1%. Cost: $100.00. News scan: bearish \u2014 decision: sell. Sold at option value $1.1223 (stock open $36.19) at 2026-12-24 09:30:00-05:00. P&L: $+12.23. Left on table: $+57.24. Thesis confirmed. with_thesis. News: sell. P&L: $+12.23.",
     "pnl": 12.23,
     "won": true
+  },
+  {
+    "id": 90,
+    "date": "2026-12-26",
+    "ticker": "U",
+    "type": "PUT",
+    "trade_id": 90,
+    "title": "U PUT \u2014 2026-12-26",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 91,
+    "date": "2026-12-26",
+    "ticker": "SA",
+    "type": "CALL",
+    "trade_id": 91,
+    "title": "SA CALL \u2014 2026-12-26",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
