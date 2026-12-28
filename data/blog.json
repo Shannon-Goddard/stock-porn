@@ -1272,5 +1272,27 @@
     "subtitle": "SA closed at $23.88 on 2026-12-26, ranking dollar_loser_1 with -3.12% ($-0.77). Strike $24.0 CALL exp 2026-12-31 (5DTE). IV at entry: 61.9%. Cost: $85.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.2713 (stock open $24.92) at 2026-12-24 09:30:00-05:00. P&L: $+42.13. Left on table: $+24.55. Thesis confirmed. with_thesis. News: sell. P&L: $+42.13.",
     "pnl": 42.13,
     "won": true
+  },
+  {
+    "id": 92,
+    "date": "2026-12-28",
+    "ticker": "U",
+    "type": "PUT",
+    "trade_id": 92,
+    "title": "U PUT \u2014 2026-12-28",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 93,
+    "date": "2026-12-28",
+    "ticker": "SA",
+    "type": "CALL",
+    "trade_id": 93,
+    "title": "SA CALL \u2014 2026-12-28",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

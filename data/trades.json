@@ -10337,6 +10337,104 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 92,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-28",
+        "time": "15:55 PST",
+        "ticker": "U",
+        "name": "UNITY SOFTWARE INC COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 53.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 53.49,
+        "premium": 0.7,
+        "cost": 70.0,
+        "bid": 0.43,
+        "spread": 0.27,
+        "iv_at_entry": 0.4854,
+        "otm_pct": 0.92,
+        "expected_move": {
+          "one_sigma_pct": 4.4,
+          "upper": 55.84,
+          "lower": 51.14,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 4.11,
+        "signal_dollar": 2.11,
+        "signal_first_appeared": "2026-12-25 23:40:05 UTC",
+        "spy_change": -0.25,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "taiwan"
+        ],
+        "iv_rank": 0.306,
+        "volume_ratio": 0.96,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "U PUT | $+2.11 (+4.11%) | dollar_gainer_1 | Strike $53.0 exp 2026-12-31 (3DTE) | IV 48.5% | SPY -0.25% | MACRO: fed, taiwan"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 93,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-28",
+        "time": "15:55 PST",
+        "ticker": "SA",
+        "name": "SEABRIDGE GOLD INC COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 24.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 3,
+        "T_at_entry": 0.008219,
+        "stock_price_at_entry": 23.88,
+        "premium": 0.25,
+        "cost": 25.0,
+        "bid": 0.15,
+        "spread": 0.1,
+        "iv_at_entry": 0.5664,
+        "otm_pct": 0.5,
+        "expected_move": {
+          "one_sigma_pct": 5.13,
+          "upper": 25.11,
+          "lower": 22.65,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -3.12,
+        "signal_dollar": -0.77,
+        "signal_first_appeared": "2026-12-25 23:40:05 UTC",
+        "spy_change": -0.25,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "taiwan"
+        ],
+        "iv_rank": 0.175,
+        "volume_ratio": 0.28,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SA CALL | $-0.77 (-3.12%) | dollar_loser_1 | Strike $24.0 exp 2026-12-31 (3DTE) | IV 56.6% | SPY -0.25% | MACRO: fed, taiwan"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -11425,6 +11523,45 @@
       "trades_entered": [
         90,
         91
+      ],
+      "skipped": [
+        {
+          "ticker": "GRAL",
+          "type": "PUT",
+          "rank": "dollar_gainer_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "SBIT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "BOOT",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "FAZ",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "VERA",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "trades_entered": [
+        92,
+        93
       ],
       "skipped": [
         {
