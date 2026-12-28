@@ -10091,7 +10091,53 @@
         "sector_etf_change": null,
         "auto_note": "U PUT | $+2.11 (+4.11%) | dollar_gainer_1 | Strike $52.0 exp 2026-12-31 (5DTE) | IV 51.1% | SPY +0.79% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-28 14:25:49 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "warning"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "\u2018Everywhere we look, the Creator Economy is winning.\u2019 Platforms that embrace user-generated content are beating \u2018closed\u2019 rivals, analyst says",
+            "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News",
+            "What\u2019s Behind Unity Software (U) Shares Moving Today?",
+            "Does First GAAP Profit Change The Bull Case For Unity Software (U)?"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+            "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+            "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
+            "4 Commodity ETFs that Thumped the S&P 500 in 2026",
+            "Google Stock: Is A Vote Worth 1.3% More?",
+            "S&P 500 Earnings Calls: About 1,200 Records, Few Regrets",
+            "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally \u2014 ELF, HAS And SIG Drag",
+            "Greg Abel\u2019s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+            "Jim Cramer Says Reinvesting Dividends Is Where \u2018Some Big Money Can Be Made\u2019",
+            "He Lets an AI Chatbot Talk Him Into Moving His $900,000 401(k) to Cash. Two Years Later He\u2019s $130,000 Behind and Still Waiting for the Market Crash"
+          ],
+          "spx": [
+            "The stock market's January trend could pay off big for investors in 2027",
+            "Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.",
+            "For Apple Stock, Memory Costs Matter More Than Demand",
+            "Update: US Military Attack on Cuba Weighs on Equity Futures Pre-Bell",
+            "Cipher Digital's Debt Is The Risk Behind Its Leases",
+            "Stock futures sink after U.S. airstrikes against Cuba",
+            "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+            "Why Ciena Stock's Fall Hasn't Made It Safer",
+            "Stock market today: Dow, S&P 500, Nasdaq futures slip following US strike on Cuba",
+            "Is Broadcom Stock Still A Buy Right Now?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -10139,7 +10185,48 @@
         "sector_etf_change": null,
         "auto_note": "SA CALL | $-0.77 (-3.12%) | dollar_loser_1 | Strike $24.0 exp 2026-12-31 (5DTE) | IV 61.9% | SPY +0.79% | MACRO: war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-28 14:25:49 PST",
+        "gap_days": 2,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bearish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "warning"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+            "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+            "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
+            "4 Commodity ETFs that Thumped the S&P 500 in 2026",
+            "Google Stock: Is A Vote Worth 1.3% More?",
+            "S&P 500 Earnings Calls: About 1,200 Records, Few Regrets",
+            "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally \u2014 ELF, HAS And SIG Drag",
+            "Greg Abel\u2019s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+            "Jim Cramer Says Reinvesting Dividends Is Where \u2018Some Big Money Can Be Made\u2019",
+            "He Lets an AI Chatbot Talk Him Into Moving His $900,000 401(k) to Cash. Two Years Later He\u2019s $130,000 Behind and Still Waiting for the Market Crash"
+          ],
+          "spx": [
+            "The stock market's January trend could pay off big for investors in 2027",
+            "Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.",
+            "For Apple Stock, Memory Costs Matter More Than Demand",
+            "Update: US Military Attack on Cuba Weighs on Equity Futures Pre-Bell",
+            "Cipher Digital's Debt Is The Risk Behind Its Leases",
+            "Stock futures sink after U.S. airstrikes against Cuba",
+            "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+            "Why Ciena Stock's Fall Hasn't Made It Safer",
+            "Stock market today: Dow, S&P 500, Nasdaq futures slip following US strike on Cuba",
+            "Is Broadcom Stock Still A Buy Right Now?"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
