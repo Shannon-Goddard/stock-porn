@@ -440,6 +440,77 @@
         4,
         5
       ]
+    },
+    {
+      "id": 7,
+      "written_date": "2026-12-28",
+      "resolve_by": "2027-02-22",
+      "sector": "Crypto",
+      "signal_etf": "BITO",
+      "direction": "bullish",
+      "thesis": "Sector rotation signal: Crypto. BITO +7.56% (1wk) / +3.90% (2wk) vs SPY. Options flow anomaly on BITO: 8.28x avg call volume. Top keywords this week: 'futures', 'higher', 'rally', 'equity', 'santa'. Direction: bullish. Top picks: MSTR (+22.9% wk), CLSK (+18.6% wk), COIN (+17.5% wk).",
+      "evidence": {
+        "etf_week_return": 7.56,
+        "etf_two_week_return": 3.9,
+        "options_flow_ratio": 8.28,
+        "top_keywords": [
+          "futures",
+          "higher",
+          "rally",
+          "equity",
+          "santa",
+          "claus",
+          "nasdaq",
+          "years",
+          "inflation",
+          "china"
+        ],
+        "spy_week_return": 3.27
+      },
+      "top_keywords": [
+        "futures",
+        "higher",
+        "rally",
+        "equity",
+        "santa",
+        "claus",
+        "nasdaq",
+        "years",
+        "inflation",
+        "china"
+      ],
+      "picks": [
+        {
+          "ticker": "MSTR",
+          "direction": "bullish",
+          "price_at_prediction": 65.9,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "CLSK",
+          "direction": "bullish",
+          "price_at_prediction": 5.29,
+          "price_at_resolution": null,
+          "pct_change": null
+        },
+        {
+          "ticker": "COIN",
+          "direction": "bullish",
+          "price_at_prediction": 101.72,
+          "price_at_resolution": null,
+          "pct_change": null
+        }
+      ],
+      "status": "open",
+      "resolution": null,
+      "linked_thesis_ids": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
     }
   ]
 }
