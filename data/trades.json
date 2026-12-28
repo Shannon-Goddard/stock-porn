@@ -10381,7 +10381,51 @@
         "sector_etf_change": null,
         "auto_note": "U PUT | $+2.11 (+4.11%) | dollar_gainer_1 | Strike $53.0 exp 2026-12-31 (3DTE) | IV 48.5% | SPY -0.25% | MACRO: fed, taiwan"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-28 23:54:06 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "\u2018Everywhere we look, the Creator Economy is winning.\u2019 Platforms that embrace user-generated content are beating \u2018closed\u2019 rivals, analyst says",
+            "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News",
+            "What\u2019s Behind Unity Software (U) Shares Moving Today?",
+            "Does First GAAP Profit Change The Bull Case For Unity Software (U)?"
+          ],
+          "spy": [
+            "Home Depot or Lowe\u2019s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+            "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
+            "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
+            "US Attacks Cuba: 5 Things Investors Must Know",
+            "The US Struck Cuba. Stocks Rose In The Week After 11 Of 16 Past Strikes",
+            "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here\u2019s Why You Shouldn\u2019t Use It.",
+            "Gold, Silver Or Copper For $100,000 In 2027?",
+            "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
+            "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
+            "Chipotle Made Long-Term Investors a Fortune but the Last 5 Years Tell a Different Story"
+          ],
+          "spx": [
+            "The bull market looks strong, but an earnings shock could send stocks tumbling",
+            "How Moderna stock soared 750% to become the S&P 500's top performer",
+            "The stock market's January trend could pay off big for investors in 2027",
+            "Why Is IONQ Stock Up After Hours?",
+            "Why Vera Therapeutics Stock Topped the Market Today",
+            "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
+            "Stock Market Today, Dec. 28: UWM Holdings Rises but Remains Down 90% Since Its IPO. Could Lower Mortgage Rates Spark a Comeback?",
+            "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
+            "Stock Market Today, Dec. 28: Stellantis Slides as Italy Asks for Updated National Investment Plan",
+            "Stock market sinks after U.S. airstrikes against Cuba"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -10430,7 +10474,46 @@
         "sector_etf_change": null,
         "auto_note": "SA CALL | $-0.77 (-3.12%) | dollar_loser_1 | Strike $24.0 exp 2026-12-31 (3DTE) | IV 56.6% | SPY -0.25% | MACRO: fed, taiwan"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-28 23:54:06 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "Home Depot or Lowe\u2019s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+            "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
+            "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
+            "US Attacks Cuba: 5 Things Investors Must Know",
+            "The US Struck Cuba. Stocks Rose In The Week After 11 Of 16 Past Strikes",
+            "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here\u2019s Why You Shouldn\u2019t Use It.",
+            "Gold, Silver Or Copper For $100,000 In 2027?",
+            "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
+            "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
+            "Chipotle Made Long-Term Investors a Fortune but the Last 5 Years Tell a Different Story"
+          ],
+          "spx": [
+            "The bull market looks strong, but an earnings shock could send stocks tumbling",
+            "How Moderna stock soared 750% to become the S&P 500's top performer",
+            "The stock market's January trend could pay off big for investors in 2027",
+            "Why Is IONQ Stock Up After Hours?",
+            "Why Vera Therapeutics Stock Topped the Market Today",
+            "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
+            "Stock Market Today, Dec. 28: UWM Holdings Rises but Remains Down 90% Since Its IPO. Could Lower Mortgage Rates Spark a Comeback?",
+            "Stock Market Today, Dec. 28: Grab Shares Slip Amid Tech Sector Decline as Traders Eye Full-Year Earnings Next",
+            "Stock Market Today, Dec. 28: Stellantis Slides as Italy Asks for Updated National Investment Plan",
+            "Stock market sinks after U.S. airstrikes against Cuba"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
