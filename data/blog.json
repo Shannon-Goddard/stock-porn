@@ -1279,10 +1279,13 @@
     "ticker": "U",
     "type": "PUT",
     "trade_id": 92,
-    "title": "U PUT \u2014 2026-12-28",
+    "title": "U PUT \u2014 2026-12-28: Made $17.38",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "U closed at $53.49 on 2026-12-28, ranking dollar_gainer_1 with +4.11% ($+2.11). Strike $53.0 PUT exp 2026-12-31 (3DTE). IV at entry: 48.5%. Cost: $70.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.8738 (stock open $53.095) at 2026-12-28 09:30:00-05:00. P&L: $+17.38. Left on table: $+52.72. Thesis confirmed. with_thesis. News: sell. P&L: $+17.38.",
+    "pnl": 17.38,
+    "won": true
   },
   {
     "id": 93,
@@ -1290,9 +1293,12 @@
     "ticker": "SA",
     "type": "CALL",
     "trade_id": 93,
-    "title": "SA CALL \u2014 2026-12-28",
+    "title": "SA CALL \u2014 2026-12-28: Lost $2.26",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "SA closed at $23.88 on 2026-12-28, ranking dollar_loser_1 with -3.12% ($-0.77). Strike $24.0 CALL exp 2026-12-31 (3DTE). IV at entry: 56.6%. Cost: $25.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.2274 (stock open $23.34) at 2026-12-28 09:30:00-05:00. P&L: $-2.26. Left on table: $+12.54. Stock opened against thesis (-2.26%). Contract OTM at open, premium decayed.",
+    "pnl": -2.26,
+    "won": false
   }
 ]
