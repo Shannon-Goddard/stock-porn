@@ -1251,10 +1251,13 @@
     "ticker": "U",
     "type": "PUT",
     "trade_id": 90,
-    "title": "U PUT \u2014 2026-12-26",
+    "title": "U PUT \u2014 2026-12-26: Made $38.25",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "U closed at $53.49 on 2026-12-26, ranking dollar_gainer_1 with +4.11% ($+2.11). Strike $52.0 PUT exp 2026-12-31 (5DTE). IV at entry: 51.1%. Cost: $76.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.1425 (stock open $52.17) at 2026-12-24 09:30:00-05:00. P&L: $+38.25. Left on table: $+45.61. Thesis confirmed. with_thesis. News: sell. P&L: $+38.25.",
+    "pnl": 38.25,
+    "won": true
   },
   {
     "id": 91,
@@ -1262,9 +1265,12 @@
     "ticker": "SA",
     "type": "CALL",
     "trade_id": 91,
-    "title": "SA CALL \u2014 2026-12-26",
+    "title": "SA CALL \u2014 2026-12-26: Made $42.13",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "SA closed at $23.88 on 2026-12-26, ranking dollar_loser_1 with -3.12% ($-0.77). Strike $24.0 CALL exp 2026-12-31 (5DTE). IV at entry: 61.9%. Cost: $85.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.2713 (stock open $24.92) at 2026-12-24 09:30:00-05:00. P&L: $+42.13. Left on table: $+24.55. Thesis confirmed. with_thesis. News: sell. P&L: $+42.13.",
+    "pnl": 42.13,
+    "won": true
   }
 ]
