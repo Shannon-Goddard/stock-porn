@@ -10624,6 +10624,104 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 94,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-29",
+        "time": "15:55 PST",
+        "ticker": "TER",
+        "name": "TERADYNE INC COM",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 207.5,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 228.06,
+        "premium": 1.0,
+        "cost": 100.0,
+        "bid": null,
+        "spread": null,
+        "iv_at_entry": 0.7314,
+        "otm_pct": 9.02,
+        "expected_move": {
+          "one_sigma_pct": 5.41,
+          "upper": 240.41,
+          "lower": 215.71,
+          "strike_position": "outside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 3.5,
+        "signal_dollar": 7.71,
+        "signal_first_appeared": "2026-12-29 02:44:25 UTC",
+        "spy_change": -0.22,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "taiwan"
+        ],
+        "iv_rank": 0.225,
+        "volume_ratio": 0.78,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "TER PUT | $+7.71 (+3.50%) | dollar_gainer_1 | Strike $207.5 exp 2026-12-31 (2DTE) | IV 73.1% | SPY -0.22% | MACRO: fed, taiwan"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 95,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-29",
+        "time": "15:55 PST",
+        "ticker": "EXE",
+        "name": "EXPAND ENERGY CORPORATION COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 83.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 82.36,
+        "premium": 0.9,
+        "cost": 90.0,
+        "bid": 0.25,
+        "spread": 0.65,
+        "iv_at_entry": 0.3989,
+        "otm_pct": 0.78,
+        "expected_move": {
+          "one_sigma_pct": 2.95,
+          "upper": 84.79,
+          "lower": 79.93,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -4.39,
+        "signal_dollar": -3.78,
+        "signal_first_appeared": "2026-12-29 02:44:24 UTC",
+        "spy_change": -0.22,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "taiwan"
+        ],
+        "iv_rank": 3.027,
+        "volume_ratio": 0.86,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "EXE CALL | $-3.78 (-4.39%) | dollar_loser_1 | Strike $83.0 exp 2026-12-31 (2DTE) | IV 39.9% | SPY -0.22% | MACRO: fed, taiwan"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -11784,6 +11882,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "trades_entered": [
+        94,
+        95
+      ],
+      "skipped": []
     }
   ]
 }

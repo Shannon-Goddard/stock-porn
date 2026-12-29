@@ -19,42 +19,11 @@
     "non_optionable": 0
   },
   "paper_trade_entry": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "trades_entered": [
-      92,
-      93
+      94,
+      95
     ],
-    "skipped": [
-      {
-        "ticker": "GRAL",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "SBIT",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "BOOT",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "FAZ",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "VERA",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      }
-    ]
+    "skipped": []
   }
 }

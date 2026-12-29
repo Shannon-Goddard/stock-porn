@@ -1300,5 +1300,27 @@
     "subtitle": "SA closed at $23.88 on 2026-12-28, ranking dollar_loser_1 with -3.12% ($-0.77). Strike $24.0 CALL exp 2026-12-31 (3DTE). IV at entry: 56.6%. Cost: $25.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.2274 (stock open $23.34) at 2026-12-28 09:30:00-05:00. P&L: $-2.26. Left on table: $+12.54. Stock opened against thesis (-2.26%). Contract OTM at open, premium decayed.",
     "pnl": -2.26,
     "won": false
+  },
+  {
+    "id": 94,
+    "date": "2026-12-29",
+    "ticker": "TER",
+    "type": "PUT",
+    "trade_id": 94,
+    "title": "TER PUT \u2014 2026-12-29",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 95,
+    "date": "2026-12-29",
+    "ticker": "EXE",
+    "type": "CALL",
+    "trade_id": 95,
+    "title": "EXE CALL \u2014 2026-12-29",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]
