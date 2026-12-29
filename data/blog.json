@@ -1307,10 +1307,13 @@
     "ticker": "TER",
     "type": "PUT",
     "trade_id": 94,
-    "title": "TER PUT \u2014 2026-12-29",
+    "title": "TER PUT \u2014 2026-12-29: Made $25.26",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "TER closed at $228.06 on 2026-12-29, ranking dollar_gainer_1 with +3.50% ($+7.71). Strike $207.5 PUT exp 2026-12-31 (2DTE). IV at entry: 73.1%. Cost: $100.00. News scan: neutral \u2014 decision: sell. Sold at option value $1.2526 (stock open $217.27) at 2026-12-28 09:30:00-05:00. P&L: $+25.26. Left on table: $+14.82. Thesis confirmed. with_thesis. News: sell. P&L: $+25.26.",
+    "pnl": 25.26,
+    "won": true
   },
   {
     "id": 95,
@@ -1318,9 +1321,12 @@
     "ticker": "EXE",
     "type": "CALL",
     "trade_id": 95,
-    "title": "EXE CALL \u2014 2026-12-29",
+    "title": "EXE CALL \u2014 2026-12-29: Made $161.53",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "EXE closed at $82.36 on 2026-12-29, ranking dollar_loser_1 with -4.39% ($-3.78). Strike $83.0 CALL exp 2026-12-31 (2DTE). IV at entry: 39.9%. Cost: $90.00. News scan: neutral \u2014 decision: sell. Sold at option value $2.5153 (stock open $85.25) at 2026-12-28 09:30:00-05:00. P&L: $+161.53. Left on table: $+23.71. Thesis confirmed. with_thesis. News: sell. P&L: $+161.53.",
+    "pnl": 161.53,
+    "won": true
   }
 ]
