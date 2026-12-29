@@ -1,6 +1,26 @@
 {
   "topGainers": [
     {
+      "ticker": "YOU",
+      "name": "CLEAR SECURE INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 58.12,
+      "changePct": 6.54,
+      "changeDollar": 3.57,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
+    },
+    {
+      "ticker": "PLAY",
+      "name": "DAVE & BUSTERS ENTMT INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.03,
+      "changePct": 6.25,
+      "changeDollar": 0.59,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
+    },
+    {
       "ticker": "BOOT",
       "name": "BOOT BARN HLDGS INC COM",
       "sector": "Unknown",
@@ -8,17 +28,7 @@
       "price": 133.79,
       "changePct": 5.62,
       "changeDollar": 7.12,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
-    },
-    {
-      "ticker": "DLTR",
-      "name": "DOLLAR TREE INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 153.58,
-      "changePct": 4.26,
-      "changeDollar": 6.27,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
       "ticker": "SBIT",
@@ -28,17 +38,27 @@
       "price": 75.96,
       "changePct": 4.25,
       "changeDollar": 3.1,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
-      "ticker": "ASO",
-      "name": "ACADEMY SPORTS & OUTDOORS INC COM",
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH CORP COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 58.99,
-      "changePct": 3.65,
-      "changeDollar": 2.08,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
+      "price": 185.93,
+      "changePct": 3.84,
+      "changeDollar": 6.88,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
+    },
+    {
+      "ticker": "ANF",
+      "name": "ABERCROMBIE & FITCH CO CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 193.04,
+      "changePct": 3.57,
+      "changeDollar": 6.65,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
       "ticker": "TER",
@@ -48,79 +68,49 @@
       "price": 228.06,
       "changePct": 3.5,
       "changeDollar": 7.71,
-      "signal_first_appeared": "2026-12-28 23:20:38 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
-      "ticker": "LULU",
-      "name": "LULULEMON ATHLETICA INC COM",
+      "ticker": "KSS",
+      "name": "KOHLS CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 99.08,
-      "changePct": 3.02,
-      "changeDollar": 2.9,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 22.62,
+      "changePct": 2.91,
+      "changeDollar": 0.64,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
-      "ticker": "IRE",
-      "name": "TIDAL TRUST II DEFI DA IREN ETF",
+      "ticker": "NXT",
+      "name": "NEXTPOWER INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 18.57,
-      "changePct": 2.94,
-      "changeDollar": 0.53,
-      "signal_first_appeared": "2026-12-28 23:20:38 UTC"
+      "price": 77.11,
+      "changePct": 2.85,
+      "changeDollar": 2.14,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
-      "ticker": "IREX",
-      "name": "Tradr 2X Long IREN Daily ETF",
+      "ticker": "TGT",
+      "name": "TARGET CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 11.38,
-      "changePct": 2.89,
-      "changeDollar": 0.32,
-      "signal_first_appeared": "2026-12-28 23:20:38 UTC"
-    },
-    {
-      "ticker": "BURL",
-      "name": "BURLINGTON STORES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 221.57,
-      "changePct": 2.7,
-      "changeDollar": 5.83,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
-    },
-    {
-      "ticker": "BBY",
-      "name": "BEST BUY INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 94.98,
-      "changePct": 2.51,
-      "changeDollar": 2.33,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
+      "price": 162.17,
+      "changePct": 2.67,
+      "changeDollar": 4.22,
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "BOIL",
-      "name": "PROSHARES TR II ULTRA BLOOMBERG",
+      "ticker": "ROBN",
+      "name": "T-Rex 2X Long HOOD Daily Target ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 15.71,
-      "changePct": -11.29,
-      "changeDollar": -2.0,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
-    },
-    {
-      "ticker": "MRNA",
-      "name": "MODERNA INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 234.82,
-      "changePct": -6.39,
-      "changeDollar": -16.04,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 11.85,
+      "changePct": -7.2,
+      "changeDollar": -0.92,
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
       "ticker": "UVXY",
@@ -130,37 +120,17 @@
       "price": 15.63,
       "changePct": -6.07,
       "changeDollar": -1.01,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
-      "ticker": "RGTI",
-      "name": "RIGETTI COMPUTING INC COMMON STOCK",
+      "ticker": "ARQQ",
+      "name": "ARQIT QUANTUM INC COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.23,
-      "changePct": -5.1,
-      "changeDollar": -0.55,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
-    },
-    {
-      "ticker": "WRBY",
-      "name": "WARBY PARKER INC CL A COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 18.33,
-      "changePct": -4.73,
-      "changeDollar": -0.91,
-      "signal_first_appeared": "2026-12-28 23:20:38 UTC"
-    },
-    {
-      "ticker": "IONQ",
-      "name": "IONQ INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 29.57,
-      "changePct": -4.67,
-      "changeDollar": -1.45,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 18.17,
+      "changePct": -5.71,
+      "changeDollar": -1.1,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
       "ticker": "EXE",
@@ -170,7 +140,17 @@
       "price": 82.36,
       "changePct": -4.39,
       "changeDollar": -3.78,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
+    },
+    {
+      "ticker": "HSAI",
+      "name": "HESAI GROUP SPONSORED ADS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 16.99,
+      "changePct": -4.39,
+      "changeDollar": -0.78,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
       "ticker": "EYE",
@@ -180,7 +160,7 @@
       "price": 17.99,
       "changePct": -4.1,
       "changeDollar": -0.77,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
       "ticker": "RKLB",
@@ -190,17 +170,37 @@
       "price": 54.21,
       "changePct": -3.95,
       "changeDollar": -2.23,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
-      "ticker": "FLY",
-      "name": "FIREFLY AEROSPACE INC COM",
+      "ticker": "YINN",
+      "name": "DIREXION SHARES ETF TRUST DA FT CH BU ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 19.2,
-      "changePct": -3.86,
-      "changeDollar": -0.77,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 19.7,
+      "changePct": -3.62,
+      "changeDollar": -0.74,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
+    },
+    {
+      "ticker": "CRCT",
+      "name": "CRICUT INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.24,
+      "changePct": -3.4,
+      "changeDollar": -0.36,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
+    },
+    {
+      "ticker": "GRND",
+      "name": "GRINDR INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 17.68,
+      "changePct": -3.39,
+      "changeDollar": -0.62,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     }
   ],
   "dollarGainers": [
@@ -212,7 +212,7 @@
       "price": 228.06,
       "changePct": 3.5,
       "changeDollar": 7.71,
-      "signal_first_appeared": "2026-12-28 23:20:38 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
       "ticker": "BOOT",
@@ -222,50 +222,40 @@
       "price": 133.79,
       "changePct": 5.62,
       "changeDollar": 7.12,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
-      "ticker": "DLTR",
-      "name": "DOLLAR TREE INC COM",
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH CORP COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 153.58,
-      "changePct": 4.26,
-      "changeDollar": 6.27,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
+      "price": 185.93,
+      "changePct": 3.84,
+      "changeDollar": 6.88,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
-      "ticker": "BURL",
-      "name": "BURLINGTON STORES INC COM",
+      "ticker": "ANF",
+      "name": "ABERCROMBIE & FITCH CO CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 221.57,
-      "changePct": 2.7,
-      "changeDollar": 5.83,
-      "signal_first_appeared": "2026-12-28 23:20:36 UTC"
+      "price": 193.04,
+      "changePct": 3.57,
+      "changeDollar": 6.65,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
-      "ticker": "SBIT",
-      "name": "PROSHARES TR ULTRA BITCO ETF",
+      "ticker": "TGT",
+      "name": "TARGET CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 75.96,
-      "changePct": 4.25,
-      "changeDollar": 3.1,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 162.17,
+      "changePct": 2.67,
+      "changeDollar": 4.22,
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     }
   ],
   "dollarLosers": [
-    {
-      "ticker": "MRNA",
-      "name": "MODERNA INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 234.82,
-      "changePct": -6.39,
-      "changeDollar": -16.04,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
-    },
     {
       "ticker": "EXE",
       "name": "EXPAND ENERGY CORPORATION COM",
@@ -274,7 +264,7 @@
       "price": 82.36,
       "changePct": -4.39,
       "changeDollar": -3.78,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
       "ticker": "RKLB",
@@ -284,27 +274,37 @@
       "price": 54.21,
       "changePct": -3.95,
       "changeDollar": -2.23,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     },
     {
-      "ticker": "BOIL",
-      "name": "PROSHARES TR II ULTRA BLOOMBERG",
+      "ticker": "ARQQ",
+      "name": "ARQIT QUANTUM INC COM NEW",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 15.71,
-      "changePct": -11.29,
-      "changeDollar": -2.0,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 18.17,
+      "changePct": -5.71,
+      "changeDollar": -1.1,
+      "signal_first_appeared": "2026-12-29 02:44:24 UTC"
     },
     {
-      "ticker": "IONQ",
-      "name": "IONQ INC COM",
+      "ticker": "UVXY",
+      "name": "ProShares Ultra VIX Short-Term Futures ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 29.57,
-      "changePct": -4.67,
-      "changeDollar": -1.45,
-      "signal_first_appeared": "2026-12-28 23:20:37 UTC"
+      "price": 15.63,
+      "changePct": -6.07,
+      "changeDollar": -1.01,
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
+    },
+    {
+      "ticker": "ROBN",
+      "name": "T-Rex 2X Long HOOD Daily Target ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.85,
+      "changePct": -7.2,
+      "changeDollar": -0.92,
+      "signal_first_appeared": "2026-12-29 02:44:25 UTC"
     }
   ]
 }
