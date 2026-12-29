@@ -10956,7 +10956,46 @@
         "sector_etf_change": null,
         "auto_note": "RBRK PUT | $+5.43 (+3.78%) | dollar_gainer_1 | Strike $143.0 exp 2026-12-31 (2DTE) | IV 56.4% | SPY -0.33% | No macro triggers"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-29 21:24:47 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [],
+          "spy": [
+            "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+            "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+            "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+            "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+            "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
+            "MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying",
+            "Case-Shiller Moderates, and Notes on Export Controls Act",
+            "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+            "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+            "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+          ],
+          "spx": [
+            "Buying the dip could be a dangerous stock market habit in 2027",
+            "Investors who panicked in November may be kicking themselves in 2027",
+            "S&P 500 breaks below its 50-Day moving average: Is it time to buy?",
+            "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
+            "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+            "Tech Names Are Dragging Markets in the Last Week of the Year. Stocks Fell.",
+            "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+            "Aptiv Is Out of the S&P 500, and It\u2019s Going Strait to the Small-Cap Index",
+            "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+            "Why USA Rare Earth Stock Is Gaining Today"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -11002,7 +11041,48 @@
         "sector_etf_change": null,
         "auto_note": "SOXL CALL | $-2.53 (-6.38%) | dollar_loser_1 | Strike $39.0 exp 2026-12-31 (2DTE) | IV 112.5% | SPY -0.33% | No macro triggers"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-29 21:24:47 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "neutral",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?"
+          ],
+          "spy": [
+            "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+            "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+            "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+            "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+            "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
+            "MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying",
+            "Case-Shiller Moderates, and Notes on Export Controls Act",
+            "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+            "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+            "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell"
+          ],
+          "spx": [
+            "Buying the dip could be a dangerous stock market habit in 2027",
+            "Investors who panicked in November may be kicking themselves in 2027",
+            "S&P 500 breaks below its 50-Day moving average: Is it time to buy?",
+            "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
+            "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+            "Tech Names Are Dragging Markets in the Last Week of the Year. Stocks Fell.",
+            "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+            "Aptiv Is Out of the S&P 500, and It\u2019s Going Strait to the Small-Cap Index",
+            "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+            "Why USA Rare Earth Stock Is Gaining Today"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
