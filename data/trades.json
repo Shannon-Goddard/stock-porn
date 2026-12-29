@@ -10668,7 +10668,51 @@
         "sector_etf_change": null,
         "auto_note": "TER PUT | $+7.71 (+3.50%) | dollar_gainer_1 | Strike $207.5 exp 2026-12-31 (2DTE) | IV 73.1% | SPY -0.22% | MACRO: fed, taiwan"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-29 14:25:39 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "surge"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "MKSI vs. TER: Which Stock Is the Better Value Option?",
+            "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+            "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+            "7 ETF Investment Themes Likely to Prevail in 2027",
+            "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
+            "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
+            "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
+            "5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
+            "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
+            "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase",
+            "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
+          ],
+          "spx": [
+            "The biggest stock winners of 2026",
+            "Dell Stock Has Surged Nearly 180% in 2026. Can the Rally Continue Through 2027?",
+            "Why Cuba isn\u2019t moving markets",
+            "Update: US Equity Futures Drop Slightly Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+            "Chevron Owners Are Watching The Wrong Price",
+            "Carnival's $2.3 Billion Fuel Bill Matters More Than Cuba",
+            "Zacks Investment Ideas feature highlights: Sunoco, Lockheed Martin and Altria Group",
+            "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+            "Why Caterpillar Is More Than A Data-Center Power Stock"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -10717,7 +10761,50 @@
         "sector_etf_change": null,
         "auto_note": "EXE CALL | $-3.78 (-4.39%) | dollar_loser_1 | Strike $83.0 exp 2026-12-31 (2DTE) | IV 39.9% | SPY -0.22% | MACRO: fed, taiwan"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-29 14:25:39 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [],
+        "spy_keywords": [],
+        "spx_keywords": [
+          "surge"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Is Expand Energy Stock Underperforming the Nasdaq?"
+          ],
+          "spy": [
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+            "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+            "7 ETF Investment Themes Likely to Prevail in 2027",
+            "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
+            "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
+            "Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
+            "5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
+            "Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
+            "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase",
+            "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
+          ],
+          "spx": [
+            "The biggest stock winners of 2026",
+            "Dell Stock Has Surged Nearly 180% in 2026. Can the Rally Continue Through 2027?",
+            "Why Cuba isn\u2019t moving markets",
+            "Update: US Equity Futures Drop Slightly Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+            "Chevron Owners Are Watching The Wrong Price",
+            "Carnival's $2.3 Billion Fuel Bill Matters More Than Cuba",
+            "Zacks Investment Ideas feature highlights: Sunoco, Lockheed Martin and Altria Group",
+            "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+            "Why Caterpillar Is More Than A Data-Center Power Stock"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
