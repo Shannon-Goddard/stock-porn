@@ -1328,5 +1328,27 @@
     "subtitle": "EXE closed at $82.36 on 2026-12-29, ranking dollar_loser_1 with -4.39% ($-3.78). Strike $83.0 CALL exp 2026-12-31 (2DTE). IV at entry: 39.9%. Cost: $90.00. News scan: neutral \u2014 decision: sell. Sold at option value $2.5153 (stock open $85.25) at 2026-12-28 09:30:00-05:00. P&L: $+161.53. Left on table: $+23.71. Thesis confirmed. with_thesis. News: sell. P&L: $+161.53.",
     "pnl": 161.53,
     "won": true
+  },
+  {
+    "id": 96,
+    "date": "2026-12-29",
+    "ticker": "RBRK",
+    "type": "PUT",
+    "trade_id": 96,
+    "title": "RBRK PUT \u2014 2026-12-29",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 97,
+    "date": "2026-12-29",
+    "ticker": "SOXL",
+    "type": "CALL",
+    "trade_id": 97,
+    "title": "SOXL CALL \u2014 2026-12-29",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

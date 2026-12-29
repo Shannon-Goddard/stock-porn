@@ -10915,6 +10915,98 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 96,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-29",
+        "time": "15:55 PST",
+        "ticker": "RBRK",
+        "name": "RUBRIK INC. CL A",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 143.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 149.16,
+        "premium": 0.9,
+        "cost": 90.0,
+        "bid": 0.7,
+        "spread": 0.2,
+        "iv_at_entry": 0.564,
+        "otm_pct": 4.13,
+        "expected_move": {
+          "one_sigma_pct": 4.17,
+          "upper": 155.39,
+          "lower": 142.93,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 3.78,
+        "signal_dollar": 5.43,
+        "signal_first_appeared": "2026-12-29 20:43:28 UTC",
+        "spy_change": -0.33,
+        "macro_active": false,
+        "macro_keywords": [],
+        "iv_rank": 0.216,
+        "volume_ratio": 0.72,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "RBRK PUT | $+5.43 (+3.78%) | dollar_gainer_1 | Strike $143.0 exp 2026-12-31 (2DTE) | IV 56.4% | SPY -0.33% | No macro triggers"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 97,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-29",
+        "time": "15:55 PST",
+        "ticker": "SOXL",
+        "name": "DIREXION SHARES ETF TRUST DAI SEM BUL ETF",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 39.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 2,
+        "T_at_entry": 0.005479,
+        "stock_price_at_entry": 37.1,
+        "premium": 0.73,
+        "cost": 73.0,
+        "bid": 0.7,
+        "spread": 0.03,
+        "iv_at_entry": 1.125,
+        "otm_pct": 5.12,
+        "expected_move": {
+          "one_sigma_pct": 8.33,
+          "upper": 40.19,
+          "lower": 34.01,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -6.38,
+        "signal_dollar": -2.53,
+        "signal_first_appeared": "2026-12-29 20:43:27 UTC",
+        "spy_change": -0.33,
+        "macro_active": false,
+        "macro_keywords": [],
+        "iv_rank": -0.235,
+        "volume_ratio": 0.44,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SOXL CALL | $-2.53 (-6.38%) | dollar_loser_1 | Strike $39.0 exp 2026-12-31 (2DTE) | IV 112.5% | SPY -0.33% | No macro triggers"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -12081,6 +12173,14 @@
       "trades_entered": [
         94,
         95
+      ],
+      "skipped": []
+    },
+    {
+      "date": "2026-12-29",
+      "trades_entered": [
+        96,
+        97
       ],
       "skipped": []
     }
