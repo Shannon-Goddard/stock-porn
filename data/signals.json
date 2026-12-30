@@ -1,310 +1,90 @@
 {
   "topGainers": [
     {
-      "ticker": "CYPH",
-      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 15.6,
-      "changePct": 13.62,
-      "changeDollar": 1.87,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
+      "price": 12.98,
+      "changePct": 1.49,
+      "changeDollar": 0.19,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     },
     {
-      "ticker": "UTI",
-      "name": "UNIVERSAL TECHNICAL INST INC COM",
+      "ticker": "JMST",
+      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 28.64,
-      "changePct": 6.07,
-      "changeDollar": 1.64,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "BRBR",
-      "name": "BELLRING BRANDS INC COMMON STOCK",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 17.99,
-      "changePct": 4.59,
-      "changeDollar": 0.79,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "CMBT",
-      "name": "CMB.TECH NV SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 21.75,
-      "changePct": 4.42,
-      "changeDollar": 0.92,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "SHOE",
-      "name": "SHOE STA GROUP INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 12.65,
-      "changePct": 4.29,
-      "changeDollar": 0.52,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "AKAM",
-      "name": "AKAMAI TECHNOLOGIES INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 122.15,
-      "changePct": 4.14,
-      "changeDollar": 4.86,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "RBRK",
-      "name": "RUBRIK INC. CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 149.16,
-      "changePct": 3.78,
-      "changeDollar": 5.43,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "TIC",
-      "name": "TIC SOLUTIONS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.69,
-      "changePct": 3.48,
-      "changeDollar": 0.36,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "JMKE",
-      "name": "JERSEY MIKES SUBS INC COM SHS CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 18.63,
-      "changePct": 3.27,
-      "changeDollar": 0.59,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "TRMD",
-      "name": "TORM PLC SHS CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 40.76,
-      "changePct": 3.16,
-      "changeDollar": 1.25,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
+      "price": 50.85,
+      "changePct": -0.04,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "SOXL",
-      "name": "DIREXION SHARES ETF TRUST DAI SEM BUL ETF",
+      "ticker": "JMST",
+      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 37.1,
-      "changePct": -6.38,
-      "changeDollar": -2.53,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
+      "price": 50.85,
+      "changePct": -0.04,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     },
     {
-      "ticker": "AVEX",
-      "name": "AEVEX CORP COM CL A",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 18.93,
-      "changePct": -5.54,
-      "changeDollar": -1.11,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "NEBX",
-      "name": "Tradr 2X Long NBIS Daily ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.01,
-      "changePct": -5.39,
-      "changeDollar": -0.57,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "NVDL",
-      "name": "GRANITESHARES ETF TR 2X LONG NVDA ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.06,
-      "changePct": -5.23,
-      "changeDollar": -0.61,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "DFTX",
-      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 32.5,
-      "changePct": -5.08,
-      "changeDollar": -1.74,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "UPST",
-      "name": "UPSTART HLDGS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 16.98,
-      "changePct": -4.87,
-      "changeDollar": -0.87,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "ROBN",
-      "name": "T-Rex 2X Long HOOD Daily Target ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.29,
-      "changePct": -4.73,
-      "changeDollar": -0.56,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "CDE",
-      "name": "COEUR MNG INC COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.65,
-      "changePct": -4.35,
-      "changeDollar": -0.53,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "FIGR",
-      "name": "FIGURE TECHNOLOGY SOLUTIO COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 25.02,
-      "changePct": -4.25,
-      "changeDollar": -1.11,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "ORCX",
-      "name": "TIDAL TRUST II DEFIANCE DAILY",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 11.1,
-      "changePct": -4.06,
-      "changeDollar": -0.47,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
+      "price": 12.98,
+      "changePct": 1.49,
+      "changeDollar": 0.19,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "RBRK",
-      "name": "RUBRIK INC. CL A",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 149.16,
-      "changePct": 3.78,
-      "changeDollar": 5.43,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
+      "price": 12.98,
+      "changePct": 1.49,
+      "changeDollar": 0.19,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     },
     {
-      "ticker": "AKAM",
-      "name": "AKAMAI TECHNOLOGIES INC COM",
+      "ticker": "JMST",
+      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 122.15,
-      "changePct": 4.14,
-      "changeDollar": 4.86,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "CYPH",
-      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 15.6,
-      "changePct": 13.62,
-      "changeDollar": 1.87,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "UTI",
-      "name": "UNIVERSAL TECHNICAL INST INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 28.64,
-      "changePct": 6.07,
-      "changeDollar": 1.64,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
-    },
-    {
-      "ticker": "TRMD",
-      "name": "TORM PLC SHS CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 40.76,
-      "changePct": 3.16,
-      "changeDollar": 1.25,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
+      "price": 50.85,
+      "changePct": -0.04,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "SOXL",
-      "name": "DIREXION SHARES ETF TRUST DAI SEM BUL ETF",
+      "ticker": "MSDL",
+      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 37.1,
-      "changePct": -6.38,
-      "changeDollar": -2.53,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
+      "price": 12.98,
+      "changePct": 1.49,
+      "changeDollar": 0.19,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     },
     {
-      "ticker": "DFTX",
-      "name": "DEFINIUM THERAPEUTICS INC COM SHS",
+      "ticker": "JMST",
+      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 32.5,
-      "changePct": -5.08,
-      "changeDollar": -1.74,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "AVEX",
-      "name": "AEVEX CORP COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 18.93,
-      "changePct": -5.54,
-      "changeDollar": -1.11,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "FIGR",
-      "name": "FIGURE TECHNOLOGY SOLUTIO COM CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 25.02,
-      "changePct": -4.25,
-      "changeDollar": -1.11,
-      "signal_first_appeared": "2026-12-29 20:43:27 UTC"
-    },
-    {
-      "ticker": "UPST",
-      "name": "UPSTART HLDGS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 16.98,
-      "changePct": -4.87,
-      "changeDollar": -0.87,
-      "signal_first_appeared": "2026-12-29 20:43:28 UTC"
+      "price": 50.85,
+      "changePct": -0.04,
+      "changeDollar": -0.02,
+      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
     }
   ]
 }
