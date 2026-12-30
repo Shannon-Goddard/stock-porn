@@ -1,90 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "AVPT",
+      "name": "AVEPOINT INC COM CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.98,
-      "changePct": 1.49,
-      "changeDollar": 0.19,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 21.9,
+      "changePct": 12.77,
+      "changeDollar": 2.48,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
     },
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "RBRK",
+      "name": "RUBRIK INC. CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.85,
-      "changePct": -0.04,
-      "changeDollar": -0.02,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 162.22,
+      "changePct": 8.57,
+      "changeDollar": 12.8,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "ALLT",
+      "name": "ALLOT LTD SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.71,
+      "changePct": 7.75,
+      "changeDollar": 0.77,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "S",
+      "name": "SENTINELONE INC CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 39.25,
+      "changePct": 7.3,
+      "changeDollar": 2.67,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "PLAY",
+      "name": "DAVE & BUSTERS ENTMT INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.64,
+      "changePct": 6.93,
+      "changeDollar": 0.69,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "SOXS",
+      "name": "DIREXION SHARES ETF TRUST DAI SEM 3X ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 40.55,
+      "changePct": 6.54,
+      "changeDollar": 2.49,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "NVDQ",
+      "name": "T-Rex 2X Inverse NVIDIA Daily Target ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.26,
+      "changePct": 6.33,
+      "changeDollar": 0.67,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 29.92,
+      "changePct": 6.1,
+      "changeDollar": 1.72,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "SNK",
+      "name": "GraniteShares 2x Short SpaceX Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.19,
+      "changePct": 6.07,
+      "changeDollar": 0.64,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "VITL",
+      "name": "VITAL FARMS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.02,
+      "changePct": 5.47,
+      "changeDollar": 0.52,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "IRE",
+      "name": "TIDAL TRUST II DEFI DA IREN ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.85,
-      "changePct": -0.04,
-      "changeDollar": -0.02,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 16.08,
+      "changePct": -15.46,
+      "changeDollar": -2.94,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
     },
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "ASTX",
+      "name": "Tradr 2X Long ASTS Daily ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.98,
-      "changePct": 1.49,
-      "changeDollar": 0.19,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 13.93,
+      "changePct": -14.49,
+      "changeDollar": -2.36,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "ELVN",
+      "name": "ENLIVEN THERAPEUTICS INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 44.4,
+      "changePct": -8.45,
+      "changeDollar": -4.1,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "HUT",
+      "name": "HUT 8 CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 53.06,
+      "changePct": -7.69,
+      "changeDollar": -4.42,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "LOFF",
+      "name": "DIREXION SHARES ETF TRUST DLY SPCX BULL 2X",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 14.51,
+      "changePct": -6.51,
+      "changeDollar": -1.01,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "SPCF",
+      "name": "PROSHARES TR ULTRA SPACEX",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 14.25,
+      "changePct": -6.5,
+      "changeDollar": -0.99,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "SEDG",
+      "name": "SOLAREDGE TECHNOLOGIES INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 19.53,
+      "changePct": -6.47,
+      "changeDollar": -1.35,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "REPL",
+      "name": "REPLIMUNE GROUP INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 22.4,
+      "changePct": -6.43,
+      "changeDollar": -1.54,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "APLD",
+      "name": "APPLIED DIGITAL CORP COM NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.94,
+      "changePct": -6.42,
+      "changeDollar": -0.75,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "NVDU",
+      "name": "DIREXION SHARES ETF TRUST DLY NVDA BULL 2X",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 42.23,
+      "changePct": -6.36,
+      "changeDollar": -2.87,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "RBRK",
+      "name": "RUBRIK INC. CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.98,
-      "changePct": 1.49,
-      "changeDollar": 0.19,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 162.22,
+      "changePct": 8.57,
+      "changeDollar": 12.8,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
     },
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "S",
+      "name": "SENTINELONE INC CL A",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.85,
-      "changePct": -0.04,
-      "changeDollar": -0.02,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 39.25,
+      "changePct": 7.3,
+      "changeDollar": 2.67,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "SOXS",
+      "name": "DIREXION SHARES ETF TRUST DAI SEM 3X ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 40.55,
+      "changePct": 6.54,
+      "changeDollar": 2.49,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "AVPT",
+      "name": "AVEPOINT INC COM CL A",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 21.9,
+      "changePct": 12.77,
+      "changeDollar": 2.48,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 29.92,
+      "changePct": 6.1,
+      "changeDollar": 1.72,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "MSDL",
-      "name": "MORGAN STANLEY DIRECT LENDING COM SHS",
+      "ticker": "HUT",
+      "name": "HUT 8 CORP COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 12.98,
-      "changePct": 1.49,
-      "changeDollar": 0.19,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 53.06,
+      "changePct": -7.69,
+      "changeDollar": -4.42,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
     },
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "ELVN",
+      "name": "ENLIVEN THERAPEUTICS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.85,
-      "changePct": -0.04,
-      "changeDollar": -0.02,
-      "signal_first_appeared": "2026-12-30 01:03:54 UTC"
+      "price": 44.4,
+      "changePct": -8.45,
+      "changeDollar": -4.1,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "IRE",
+      "name": "TIDAL TRUST II DEFI DA IREN ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 16.08,
+      "changePct": -15.46,
+      "changeDollar": -2.94,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
+    },
+    {
+      "ticker": "NVDU",
+      "name": "DIREXION SHARES ETF TRUST DLY NVDA BULL 2X",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 42.23,
+      "changePct": -6.36,
+      "changeDollar": -2.87,
+      "signal_first_appeared": "2026-12-30 20:11:46 UTC"
+    },
+    {
+      "ticker": "ASTX",
+      "name": "Tradr 2X Long ASTS Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.93,
+      "changePct": -14.49,
+      "changeDollar": -2.36,
+      "signal_first_appeared": "2026-12-30 20:11:47 UTC"
     }
   ]
 }
