@@ -1356,5 +1356,27 @@
     "subtitle": "SOXL closed at $37.1 on 2026-12-29, ranking dollar_loser_1 with -6.38% ($-2.53). Strike $39.0 CALL exp 2026-12-31 (2DTE). IV at entry: 112.5%. Cost: $73.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.8721 (stock open $38.07) at 2026-12-29 09:30:00-05:00. P&L: $+14.21. Left on table: $+46.51. Thesis confirmed. with_thesis. News: sell. P&L: $+14.21.",
     "pnl": 14.21,
     "won": true
+  },
+  {
+    "id": 98,
+    "date": "2026-12-30",
+    "ticker": "RBRK",
+    "type": "PUT",
+    "trade_id": 98,
+    "title": "RBRK PUT \u2014 2026-12-30",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 99,
+    "date": "2026-12-30",
+    "ticker": "HUT",
+    "type": "CALL",
+    "trade_id": 99,
+    "title": "HUT CALL \u2014 2026-12-30",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

@@ -20,32 +20,10 @@
   },
   "paper_trade_entry": {
     "date": "2026-12-30",
-    "trades_entered": [],
-    "skipped": [
-      {
-        "ticker": "MSDL",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "JMST",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "MSDL",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "JMST",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      }
-    ]
+    "trades_entered": [
+      98,
+      99
+    ],
+    "skipped": []
   }
 }

@@ -11191,6 +11191,104 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 98,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-30",
+        "time": "15:55 PST",
+        "ticker": "RBRK",
+        "name": "RUBRIK INC. CL A",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 155.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 162.22,
+        "premium": 0.25,
+        "cost": 25.0,
+        "bid": 0.15,
+        "spread": 0.1,
+        "iv_at_entry": 0.54,
+        "otm_pct": 4.45,
+        "expected_move": {
+          "one_sigma_pct": 2.83,
+          "upper": 166.81,
+          "lower": 157.63,
+          "strike_position": "at_edge"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 8.57,
+        "signal_dollar": 12.8,
+        "signal_first_appeared": "2026-12-30 20:11:47 UTC",
+        "spy_change": -0.83,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "war"
+        ],
+        "iv_rank": 0.436,
+        "volume_ratio": 1.51,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "RBRK PUT | $+12.80 (+8.57%) | dollar_gainer_1 | Strike $155.0 exp 2026-12-31 (1DTE) | IV 54.0% | SPY -0.83% | MACRO: fed, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 99,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-30",
+        "time": "15:55 PST",
+        "ticker": "HUT",
+        "name": "HUT 8 CORP COM",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 55.0,
+        "expiration": "2026-12-31",
+        "dte_at_entry": 1,
+        "T_at_entry": 0.00274,
+        "stock_price_at_entry": 53.06,
+        "premium": 0.57,
+        "cost": 57.0,
+        "bid": 0.37,
+        "spread": 0.2,
+        "iv_at_entry": 0.7031,
+        "otm_pct": 3.66,
+        "expected_move": {
+          "one_sigma_pct": 3.68,
+          "upper": 55.01,
+          "lower": 51.11,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -7.69,
+        "signal_dollar": -4.42,
+        "signal_first_appeared": "2026-12-30 20:11:46 UTC",
+        "spy_change": -0.83,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed",
+          "war"
+        ],
+        "iv_rank": -0.056,
+        "volume_ratio": 0.61,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "HUT CALL | $-4.42 (-7.69%) | dollar_loser_1 | Strike $55.0 exp 2026-12-31 (1DTE) | IV 70.3% | SPY -0.83% | MACRO: fed, war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -12397,6 +12495,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "trades_entered": [
+        98,
+        99
+      ],
+      "skipped": []
     }
   ]
 }
