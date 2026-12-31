@@ -11235,7 +11235,68 @@
         "sector_etf_change": null,
         "auto_note": "RBRK PUT | $+12.80 (+8.57%) | dollar_gainer_1 | Strike $155.0 exp 2026-12-31 (1DTE) | IV 54.0% | SPY -0.83% | MACRO: fed, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-31 14:25:36 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "bullish",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [
+          "soars",
+          "jumps"
+        ],
+        "spy_keywords": [
+          "surge",
+          "weak"
+        ],
+        "spx_keywords": [
+          "jumps"
+        ],
+        "decision": "sell",
+        "decision_reason": "bullish ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {
+          "soars": null,
+          "jumps": null
+        },
+        "raw_headlines": {
+          "ticker": [
+            "Can AvePoint Stock Keep Surging Before Margins Catch Up?",
+            "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
+            "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
+            "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+            "Why Are Investors Rushing Into Rubrik (RBRK) Ahead of 2027?",
+            "Why Rubrik Stock Crushed the Market on Wednesday",
+            "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
+            "What Did Rubrik Show Before Its Stock Took Off?",
+            "Rubrik CEO Calls for \"AI Speed Recovery\" as the Stock Jumps 10.9%",
+            "BlackBerry Soars 12% as Google\u2019s Gemini Code Theft Lifts Cyber Stocks: Google Urges \u201cCollective Defense\u201d"
+          ],
+          "spy": [
+            "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+            "Google AI Breach Echoes SolarWinds. Here\u2019s What Cybersecurity Stocks Did in the Year After.",
+            "Google Stock At $282: What If Search Keeps Slowing?",
+            "2 Silver ETFs to Watch for Outsized Volume in Trading",
+            "Nvidia Stock Fell 27%. Is It Time To Sell?",
+            "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally",
+            "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+            "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+            "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps",
+            "The stock market's easy-money era is over, and investors need a new game plan for 2027",
+            "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+            "Wall Street set to finish challenging December on a cautious note",
+            "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
+            "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+            "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers",
+            "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
+            "Did SentinelOne Change As Much As Its Stock?",
+            "BTIG Strategist Jonathan Krinsky Expects S&P 500 to Decline Towards 6,600 Before Establishing a Market Bottom"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
@@ -11284,7 +11345,54 @@
         "sector_etf_change": null,
         "auto_note": "HUT CALL | $-4.42 (-7.69%) | dollar_loser_1 | Strike $55.0 exp 2026-12-31 (1DTE) | IV 70.3% | SPY -0.83% | MACRO: fed, war"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-31 14:25:36 PST",
+        "gap_days": 1,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "neutral",
+        "spx_sentiment": "bullish",
+        "keywords_found": [],
+        "spy_keywords": [
+          "surge",
+          "weak"
+        ],
+        "spx_keywords": [
+          "jumps"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for CALL thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?",
+            "MARA Is Down 71% From Its June High. What Will It Take to Get Back to $16?"
+          ],
+          "spy": [
+            "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+            "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+            "Google AI Breach Echoes SolarWinds. Here\u2019s What Cybersecurity Stocks Did in the Year After.",
+            "Google Stock At $282: What If Search Keeps Slowing?",
+            "2 Silver ETFs to Watch for Outsized Volume in Trading",
+            "Nvidia Stock Fell 27%. Is It Time To Sell?",
+            "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally",
+            "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+            "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+            "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps",
+            "The stock market's easy-money era is over, and investors need a new game plan for 2027",
+            "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+            "Wall Street set to finish challenging December on a cautious note",
+            "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
+            "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+            "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers",
+            "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
+            "Did SentinelOne Change As Much As Its Stock?",
+            "BTIG Strategist Jonathan Krinsky Expects S&P 500 to Decline Towards 6,600 Before Establishing a Market Bottom"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
