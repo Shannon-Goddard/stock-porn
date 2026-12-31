@@ -1363,10 +1363,13 @@
     "ticker": "RBRK",
     "type": "PUT",
     "trade_id": 98,
-    "title": "RBRK PUT \u2014 2026-12-30",
+    "title": "RBRK PUT \u2014 2026-12-30: Made $328.82",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "RBRK closed at $162.22 on 2026-12-30, ranking dollar_gainer_1 with +8.57% ($+12.80). Strike $155.0 PUT exp 2026-12-31 (1DTE). IV at entry: 54.0%. Cost: $25.00. News scan: bullish \u2014 decision: sell. Sold at option value $3.5382 (stock open $152.1) at 2026-12-30 09:30:00-05:00. P&L: $+328.82. Left on table: $+0.00. Thesis confirmed. with_thesis. News: sell. P&L: $+328.82.",
+    "pnl": 328.82,
+    "won": true
   },
   {
     "id": 99,
@@ -1374,9 +1377,12 @@
     "ticker": "HUT",
     "type": "CALL",
     "trade_id": 99,
-    "title": "HUT CALL \u2014 2026-12-30",
+    "title": "HUT CALL \u2014 2026-12-30: Made $203.31",
     "youtube_id": null,
     "images": [],
-    "published": true
+    "published": true,
+    "subtitle": "HUT closed at $53.06 on 2026-12-30, ranking dollar_loser_1 with -7.69% ($-4.42). Strike $55.0 CALL exp 2026-12-31 (1DTE). IV at entry: 70.3%. Cost: $57.00. News scan: neutral \u2014 decision: sell. Sold at option value $2.6031 (stock open $57.48) at 2026-12-30 09:30:00-05:00. P&L: $+203.31. Left on table: $+25.18. Thesis confirmed. with_thesis. News: sell. P&L: $+203.31.",
+    "pnl": 203.31,
+    "won": true
   }
 ]
