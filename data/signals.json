@@ -1,310 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "CYPH",
-      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
+      "ticker": "HBM",
+      "name": "HUDBAY MINERALS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 19.95,
-      "changePct": 24.3,
-      "changeDollar": 3.9,
-      "signal_first_appeared": "2026-12-31 00:46:33 UTC"
+      "price": 20.48,
+      "changePct": 13.27,
+      "changeDollar": 2.4,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "IREZ",
-      "name": "Tradr 2X Short IREN Daily ETF",
+      "ticker": "PPLT",
+      "name": "ABRDN PLATINUM ETF TRUST PHYSCL PLATM SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.15,
-      "changePct": 15.58,
-      "changeDollar": 3.12,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 13.15,
+      "changePct": 5.88,
+      "changeDollar": 0.73,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "ALLT",
-      "name": "ALLOT LTD SHS",
+      "ticker": "PALL",
+      "name": "ABRDN PALLADIUM ETF TRUST PHYSICAL PALLADM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 10.9,
-      "changePct": 9.66,
-      "changeDollar": 0.96,
-      "signal_first_appeared": "2026-12-31 00:46:33 UTC"
+      "price": 17.18,
+      "changePct": 5.53,
+      "changeDollar": 0.9,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "NTSK",
-      "name": "NETSKOPE INC CL A",
+      "ticker": "SIVR",
+      "name": "ABRDN SILVER ETF TRUST PHYSCL SILVR SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 44.88,
-      "changePct": 8.17,
-      "changeDollar": 3.39,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 40.28,
+      "changePct": 5.09,
+      "changeDollar": 1.95,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "UVIX",
+      "name": "2x Long VIX Futures ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 30.84,
+      "changePct": 5.08,
+      "changeDollar": 1.49,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "TECK",
+      "name": "TECK RESOURCES LTD CL B",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 50.76,
+      "changePct": 5.03,
+      "changeDollar": 2.43,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
+    },
+    {
+      "ticker": "USO",
+      "name": "UNITED STS OIL FD LP UNITS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 136.3,
+      "changePct": 4.6,
+      "changeDollar": 5.99,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
+    },
+    {
+      "ticker": "GCT",
+      "name": "GIGACLOUD TECHNOLOGY INC CLASS A ORD",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 64.64,
+      "changePct": 4.58,
+      "changeDollar": 2.83,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "PLAY",
+      "name": "DAVE & BUSTERS ENTMT INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.15,
+      "changePct": 4.4,
+      "changeDollar": 0.47,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "PICK",
+      "name": "iShares MSCI Global Metals & Mining Producers ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 50.58,
+      "changePct": 3.84,
+      "changeDollar": 1.87,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
+    }
+  ],
+  "topLosers": [
+    {
+      "ticker": "ZSL",
+      "name": "PROSHARES TR II ULTRA SHORT SILV",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 48.13,
+      "changePct": -10.56,
+      "changeDollar": -5.68,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
+    },
+    {
+      "ticker": "CHPT",
+      "name": "CHARGEPOINT HOLDINGS INC COM SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 11.18,
+      "changePct": -6.68,
+      "changeDollar": -0.8,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
       "ticker": "WOLF",
       "name": "WOLFSPEED INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 27.55,
-      "changePct": 6.33,
-      "changeDollar": 1.64,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 25.73,
+      "changePct": -6.61,
+      "changeDollar": -1.82,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     },
     {
-      "ticker": "IONQ",
-      "name": "IONQ INC COM",
+      "ticker": "FTAI",
+      "name": "FTAI AVIATION LTD SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 33.92,
-      "changePct": 5.83,
-      "changeDollar": 1.87,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 181.35,
+      "changePct": -6.19,
+      "changeDollar": -11.97,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "RPD",
-      "name": "RAPID7 INC COM",
+      "ticker": "NCLH",
+      "name": "NORWEGIAN CRUISE LINE HLDGS LT SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.9,
-      "changePct": 5.01,
-      "changeDollar": 1.14,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "MITK",
-      "name": "MITEK SYS INC COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 19.04,
-      "changePct": 4.9,
-      "changeDollar": 0.89,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "OKTA",
-      "name": "OKTA INC CL A",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 254.05,
-      "changePct": 4.76,
-      "changeDollar": 11.55,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "TZA",
-      "name": "DIREXION SHARES ETF TRUST DAILY SMALL CAP",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 53.95,
-      "changePct": 4.74,
-      "changeDollar": 2.44,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    }
-  ],
-  "topLosers": [
-    {
-      "ticker": "ELVN",
-      "name": "ENLIVEN THERAPEUTICS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 44.93,
-      "changePct": -7.36,
-      "changeDollar": -3.57,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "OLN",
-      "name": "OLIN CORP COM PAR $1",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 13.88,
-      "changePct": -7.22,
-      "changeDollar": -1.08,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "NAIL",
-      "name": "DIREXION SHARES ETF TRUST DAIL HO SUPP ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 21.26,
-      "changePct": -6.92,
-      "changeDollar": -1.58,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "APLD",
-      "name": "APPLIED DIGITAL CORP COM NEW",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 10.94,
-      "changePct": -6.42,
-      "changeDollar": -0.75,
-      "signal_first_appeared": "2026-12-31 00:46:33 UTC"
-    },
-    {
-      "ticker": "NOG",
-      "name": "NORTHERN OIL & GAS INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 19.83,
-      "changePct": -6.33,
-      "changeDollar": -1.34,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "GOLD",
-      "name": "GOLD COM INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 34.51,
-      "changePct": -5.97,
-      "changeDollar": -2.19,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "KMX",
-      "name": "CARMAX INC COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 57.42,
-      "changePct": -5.73,
-      "changeDollar": -3.49,
-      "signal_first_appeared": "2026-12-31 00:46:33 UTC"
-    },
-    {
-      "ticker": "AIQ",
-      "name": "GLOBAL X FDS ARTIFICIAL ETF",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 55.66,
-      "changePct": -5.55,
-      "changeDollar": -3.27,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
-    },
-    {
-      "ticker": "SHOO",
-      "name": "MADDEN STEVEN LTD COM",
-      "sector": "Unknown",
-      "sector_etf": null,
-      "price": 28.67,
+      "price": 17.02,
       "changePct": -5.29,
-      "changeDollar": -1.6,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "changeDollar": -0.95,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     },
     {
-      "ticker": "DBMF",
-      "name": "IM GLOBAL PARTNER FUNDS IMGP DBI MAN ETF",
+      "ticker": "PRM",
+      "name": "PERIMETER SOLUTIONS INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 30.5,
-      "changePct": -5.13,
-      "changeDollar": -1.65,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 27.37,
+      "changePct": -4.9,
+      "changeDollar": -1.41,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
+    },
+    {
+      "ticker": "TMF",
+      "name": "DIREXION SHARES ETF TRUST DLY 20 YR TRESUR",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 25.74,
+      "changePct": -4.77,
+      "changeDollar": -1.29,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "AXTI",
+      "name": "AXT INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 30.79,
+      "changePct": -4.7,
+      "changeDollar": -1.52,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "HAWK",
+      "name": "HAWKEYE 360 INC COM SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 21.31,
+      "changePct": -4.65,
+      "changeDollar": -1.04,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
+    },
+    {
+      "ticker": "BEX",
+      "name": "Tradr 2X Long BE Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.39,
+      "changePct": -4.56,
+      "changeDollar": -0.64,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "OKTA",
-      "name": "OKTA INC CL A",
+      "ticker": "USO",
+      "name": "UNITED STS OIL FD LP UNITS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 254.05,
-      "changePct": 4.76,
-      "changeDollar": 11.55,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 136.3,
+      "changePct": 4.6,
+      "changeDollar": 5.99,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     },
     {
-      "ticker": "CYPH",
-      "name": "CYPHERPUNK TECHNOLOGIES INC COM NEW",
+      "ticker": "GCT",
+      "name": "GIGACLOUD TECHNOLOGY INC CLASS A ORD",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 19.95,
-      "changePct": 24.3,
-      "changeDollar": 3.9,
-      "signal_first_appeared": "2026-12-31 00:46:33 UTC"
+      "price": 64.64,
+      "changePct": 4.58,
+      "changeDollar": 2.83,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "NTSK",
-      "name": "NETSKOPE INC CL A",
+      "ticker": "TECK",
+      "name": "TECK RESOURCES LTD CL B",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 44.88,
-      "changePct": 8.17,
-      "changeDollar": 3.39,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 50.76,
+      "changePct": 5.03,
+      "changeDollar": 2.43,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     },
     {
-      "ticker": "IREZ",
-      "name": "Tradr 2X Short IREN Daily ETF",
+      "ticker": "HBM",
+      "name": "HUDBAY MINERALS INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.15,
-      "changePct": 15.58,
-      "changeDollar": 3.12,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 20.48,
+      "changePct": 13.27,
+      "changeDollar": 2.4,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "TZA",
-      "name": "DIREXION SHARES ETF TRUST DAILY SMALL CAP",
+      "ticker": "SIVR",
+      "name": "ABRDN SILVER ETF TRUST PHYSCL SILVR SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 53.95,
-      "changePct": 4.74,
-      "changeDollar": 2.44,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 40.28,
+      "changePct": 5.09,
+      "changeDollar": 1.95,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "ELVN",
-      "name": "ENLIVEN THERAPEUTICS INC COM",
+      "ticker": "FTAI",
+      "name": "FTAI AVIATION LTD SHS",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 44.93,
-      "changePct": -7.36,
-      "changeDollar": -3.57,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 181.35,
+      "changePct": -6.19,
+      "changeDollar": -11.97,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "KMX",
-      "name": "CARMAX INC COM",
+      "ticker": "ZSL",
+      "name": "PROSHARES TR II ULTRA SHORT SILV",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 57.42,
-      "changePct": -5.73,
-      "changeDollar": -3.49,
-      "signal_first_appeared": "2026-12-31 00:46:33 UTC"
+      "price": 48.13,
+      "changePct": -10.56,
+      "changeDollar": -5.68,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     },
     {
-      "ticker": "AIQ",
-      "name": "GLOBAL X FDS ARTIFICIAL ETF",
+      "ticker": "WOLF",
+      "name": "WOLFSPEED INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 55.66,
-      "changePct": -5.55,
-      "changeDollar": -3.27,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 25.73,
+      "changePct": -6.61,
+      "changeDollar": -1.82,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     },
     {
-      "ticker": "GOLD",
-      "name": "GOLD COM INC COM",
+      "ticker": "AXTI",
+      "name": "AXT INC COM",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 34.51,
-      "changePct": -5.97,
-      "changeDollar": -2.19,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 30.79,
+      "changePct": -4.7,
+      "changeDollar": -1.52,
+      "signal_first_appeared": "2026-12-31 20:29:55 UTC"
     },
     {
-      "ticker": "DBMF",
-      "name": "IM GLOBAL PARTNER FUNDS IMGP DBI MAN ETF",
+      "ticker": "PRM",
+      "name": "PERIMETER SOLUTIONS INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 30.5,
-      "changePct": -5.13,
-      "changeDollar": -1.65,
-      "signal_first_appeared": "2026-12-31 00:46:34 UTC"
+      "price": 27.37,
+      "changePct": -4.9,
+      "changeDollar": -1.41,
+      "signal_first_appeared": "2026-12-31 20:29:56 UTC"
     }
   ]
 }
