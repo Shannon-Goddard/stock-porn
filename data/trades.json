@@ -11547,7 +11547,57 @@
         "sector_etf_change": null,
         "auto_note": "USO PUT | $+5.99 (+4.60%) | dollar_gainer_1 | Strike $131.0 exp 2027-01-06 (6DTE) | IV 38.1% | SPY -0.92% | MACRO: fed"
       },
-      "news_scan": null,
+      "news_scan": {
+        "scanned_at": "2026-12-31 20:58:35 PST",
+        "gap_days": 0,
+        "ticker_sentiment": "neutral",
+        "spy_sentiment": "bullish",
+        "spx_sentiment": "bullish",
+        "keywords_found": [],
+        "spy_keywords": [
+          "surge"
+        ],
+        "spx_keywords": [
+          "surge",
+          "jumps"
+        ],
+        "decision": "sell",
+        "decision_reason": "neutral ticker sentiment \u2014 no confirmation for PUT thesis, sell at open",
+        "keyword_outcomes": {},
+        "raw_headlines": {
+          "ticker": [
+            "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+            "Sector Update: Energy Stocks Decline Premarket Wednesday",
+            "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+            "Sector Update: Energy Stocks Gain Pre-Bell Tuesday",
+            "Oil Is Up, But Transocean's Revenue Barely Moved"
+          ],
+          "spy": [
+            "Roth Conversions: Your Tax Bracket Is Only A Start",
+            "AI Boom Or Bust? Plan $1 Million For Both",
+            "Growth May Slow. Is Your S&P 500 Fund Safe?",
+            "How the Mag 7 became the Lag 7 in 2026",
+            "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
+            "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
+            "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+            "This Boring Dollar Fund Beat the S&P 500 in 2026",
+            "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+            "Bitcoin (BTC-USD) Today: What the Cryptocurrency\u2019s Latest Rally Tells Investors They Should Watch Next"
+          ],
+          "spx": [
+            "Stock market today: Dow, S&P 500, Nasdaq fall as oil jumps in 2026's final trading day",
+            "In 2026, geopolitics took a front seat for investors",
+            "Wall Street sees S&P 500 rising in 2027 \u2014 but it's split on how high it can go",
+            "The S&P 500's P/E fell this year, but there's no stock clearance sale",
+            "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+            "The stock market's easy-money era is over, and investors need a new game plan for 2027",
+            "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+            "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
+            "Is Dell Stock A Real Bargain After Its Drop?",
+            "How the Mag 7 became the Lag 7 in 2026"
+          ]
+        }
+      },
       "exit": null,
       "fomo": null,
       "post_mortem": null,
