@@ -20,64 +20,36 @@
   },
   "paper_trade_entry": {
     "date": "2026-12-31",
-    "trades_entered": [],
+    "trades_entered": [
+      100
+    ],
     "skipped": [
       {
-        "ticker": "OKTA",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "CYPH",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "NTSK",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "IREZ",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "TZA",
-        "type": "PUT",
-        "rank": "dollar_gainer_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "ELVN",
+        "ticker": "FTAI",
         "type": "CALL",
         "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "KMX",
+        "ticker": "ZSL",
         "type": "CALL",
         "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "AIQ",
+        "ticker": "WOLF",
         "type": "CALL",
         "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "GOLD",
+        "ticker": "AXTI",
         "type": "CALL",
         "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
       },
       {
-        "ticker": "DBMF",
+        "ticker": "PRM",
         "type": "CALL",
         "rank": "dollar_loser_1",
         "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"

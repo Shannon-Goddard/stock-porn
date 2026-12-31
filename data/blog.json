@@ -1384,5 +1384,16 @@
     "subtitle": "HUT closed at $53.06 on 2026-12-30, ranking dollar_loser_1 with -7.69% ($-4.42). Strike $55.0 CALL exp 2026-12-31 (1DTE). IV at entry: 70.3%. Cost: $57.00. News scan: neutral \u2014 decision: sell. Sold at option value $2.6031 (stock open $57.48) at 2026-12-30 09:30:00-05:00. P&L: $+203.31. Left on table: $+25.18. Thesis confirmed. with_thesis. News: sell. P&L: $+203.31.",
     "pnl": 203.31,
     "won": true
+  },
+  {
+    "id": 100,
+    "date": "2026-12-31",
+    "ticker": "USO",
+    "type": "PUT",
+    "trade_id": 100,
+    "title": "USO PUT \u2014 2026-12-31",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

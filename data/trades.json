@@ -11504,6 +11504,54 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 100,
+      "status": "open",
+      "entry": {
+        "date": "2026-12-31",
+        "time": "15:55 PST",
+        "ticker": "USO",
+        "name": "UNITED STS OIL FD LP UNITS",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 131.0,
+        "expiration": "2027-01-06",
+        "dte_at_entry": 6,
+        "T_at_entry": 0.016438,
+        "stock_price_at_entry": 136.3,
+        "premium": 0.95,
+        "cost": 95.0,
+        "bid": 0.86,
+        "spread": 0.09,
+        "iv_at_entry": 0.3809,
+        "otm_pct": 3.89,
+        "expected_move": {
+          "one_sigma_pct": 4.88,
+          "upper": 142.96,
+          "lower": 129.64,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 4.6,
+        "signal_dollar": 5.99,
+        "signal_first_appeared": "2026-12-31 20:29:56 UTC",
+        "spy_change": -0.92,
+        "macro_active": true,
+        "macro_keywords": [
+          "fed"
+        ],
+        "iv_rank": 1.852,
+        "volume_ratio": 1.42,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "USO PUT | $+5.99 (+4.60%) | dollar_gainer_1 | Strike $131.0 exp 2027-01-06 (6DTE) | IV 38.1% | SPY -0.92% | MACRO: fed"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -12779,6 +12827,44 @@
         },
         {
           "ticker": "DBMF",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "trades_entered": [
+        100
+      ],
+      "skipped": [
+        {
+          "ticker": "FTAI",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "ZSL",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "WOLF",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "AXTI",
+          "type": "CALL",
+          "rank": "dollar_loser_1",
+          "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
+        },
+        {
+          "ticker": "PRM",
           "type": "CALL",
           "rank": "dollar_loser_1",
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
