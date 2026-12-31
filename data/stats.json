@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-31 14:31:24 UTC",
-  "clean_balance": 416.08,
+  "last_updated": "2026-12-31 20:59:29 UTC",
+  "clean_balance": 398.15,
   "overall": {
-    "total_trades": 99,
+    "total_trades": 100,
     "wins": 29,
-    "losses": 70,
-    "win_rate": 29.3,
-    "avg_pnl": 2.92,
-    "total_pnl": 289.34,
+    "losses": 71,
+    "win_rate": 29.0,
+    "avg_pnl": 2.71,
+    "total_pnl": 271.41,
     "starting_balance": 0.0,
-    "current_balance": 289.34
+    "current_balance": 271.41
   },
   "by_day_of_week": {
     "Monday": {
@@ -28,9 +28,9 @@
       "avg_pnl": 9.17
     },
     "Thursday": {
-      "trades": 23,
+      "trades": 24,
       "wins": 4,
-      "avg_pnl": -36.43
+      "avg_pnl": -35.66
     },
     "Friday": {
       "trades": 8,
@@ -65,16 +65,16 @@
       "avg_pnl": -45.26
     },
     "Unknown": {
-      "trades": 95,
+      "trades": 96,
       "wins": 28,
-      "avg_pnl": 4.39
+      "avg_pnl": 4.16
     }
   },
   "by_signal_rank": {
     "dollar_gainer_1": {
-      "trades": 54,
+      "trades": 55,
       "wins": 18,
-      "avg_pnl": -5.04
+      "avg_pnl": -5.27
     },
     "dollar_loser_1": {
       "trades": 45,
@@ -89,21 +89,21 @@
       "call_wins": 3
     },
     "spy_down_days": {
-      "trades": 66,
+      "trades": 67,
       "put_wins": 11,
       "call_wins": 9
     }
   },
   "fomo": {
-    "avg_left_on_table": -2580.03,
+    "avg_left_on_table": -2542.07,
     "hold_trades": 10,
     "hold_avg_pnl": -39.76,
-    "sell_at_open_trades": 57,
-    "sell_at_open_avg_pnl": 56.56
+    "sell_at_open_trades": 58,
+    "sell_at_open_avg_pnl": 55.28
   },
   "iv_crush": {
-    "samples": 98,
-    "avg_iv_at_entry": 0.7782,
+    "samples": 99,
+    "avg_iv_at_entry": 0.7742,
     "avg_iv_at_open": 0.0,
     "avg_crush_dollars": 0.0
   },
@@ -117,13 +117,13 @@
       "correct": 5
     },
     "neutral": {
-      "fired": 70,
-      "correct": 52
+      "fired": 71,
+      "correct": 53
     }
   },
   "methodology_score": {
     "spy_layer": {
-      "predictions": 95,
+      "predictions": 96,
       "correct": 14
     },
     "sector_layer": {
@@ -131,8 +131,8 @@
       "correct": 0
     },
     "keyword_layer": {
-      "predictions": 95,
-      "correct": 60
+      "predictions": 96,
+      "correct": 61
     },
     "iv_layer": {
       "predictions": 0,
@@ -145,7 +145,7 @@
       "min_sample": 20,
       "buckets": {
         "inside": {
-          "trades": 35,
+          "trades": 36,
           "wins": 18
         },
         "at_edge": {
@@ -163,7 +163,7 @@
       "min_sample": 20,
       "buckets": {
         "with_thesis": {
-          "trades": 35,
+          "trades": 36,
           "wins": 25
         },
         "against_thesis": {
@@ -193,7 +193,7 @@
           "wins": 2
         },
         "fed": {
-          "trades": 39,
+          "trades": 40,
           "wins": 18
         },
         "tariff": {
@@ -231,7 +231,7 @@
           "wins": 14
         },
         "4dte_plus": {
-          "trades": 29,
+          "trades": 30,
           "wins": 9
         }
       }

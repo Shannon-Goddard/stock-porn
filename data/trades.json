@@ -9,8 +9,8 @@
       4
     ]
   },
-  "balance": 289.34,
-  "clean_balance": 416.08,
+  "balance": 271.41,
+  "clean_balance": 398.15,
   "starting_balance": 0.0,
   "first_trade_date": "2026-08-24",
   "trades": [
@@ -11507,7 +11507,7 @@
     },
     {
       "id": 100,
-      "status": "open",
+      "status": "closed",
       "entry": {
         "date": "2026-12-31",
         "time": "15:55 PST",
@@ -11598,9 +11598,62 @@
           ]
         }
       },
-      "exit": null,
-      "fomo": null,
-      "post_mortem": null,
+      "exit": {
+        "date": "2026-12-31",
+        "time": "2026-12-31 09:30:00-05:00",
+        "stock_open_price": 136.17,
+        "sell_option_price": 0.7707,
+        "sell_contract_value": 77.07,
+        "sell_trigger": "sell_at_open",
+        "gap_direction": "with_thesis",
+        "gap_pct": -0.1,
+        "pnl": -17.93
+      },
+      "fomo": {
+        "sell_contract_value": 77.07,
+        "sell_pnl": -17.93,
+        "theta_burned_at_sell": -0.0,
+        "theta_per_min": -0.038456,
+        "day_high": {
+          "stock_price": 136.91,
+          "time": "2026-12-31 09:59:00-05:00",
+          "bs_contract_value": 62.19,
+          "theoretical_pnl": -32.81
+        },
+        "day_low": {
+          "stock_price": 136.1,
+          "time": "2026-12-31 09:30:00-05:00",
+          "bs_contract_value": 78.49,
+          "theoretical_pnl": -16.51
+        },
+        "best_case": {
+          "value": 78.49,
+          "pnl": -16.51,
+          "time": "2026-12-31 09:30:00-05:00"
+        },
+        "worst_case": {
+          "value": 62.19,
+          "pnl": -32.81,
+          "time": "2026-12-31 09:59:00-05:00"
+        },
+        "left_on_table": 1.42,
+        "theta_note": "6DTE: Theta minimal at open, stock direction dominates. Est. $0.00 burned"
+      },
+      "post_mortem": {
+        "generated_at": "2026-12-31 20:59:29 UTC",
+        "outcome": "loss",
+        "pnl": -17.93,
+        "primary_reason": "Thesis did not play out. Gap: -0.10% (with_thesis). No single dominant factor.",
+        "factors": [
+          "gap_confirmed_thesis (-0.10%)",
+          "strike_inside_expected_move",
+          "news_decision_sell_correct",
+          "macro_active: fed",
+          "left_on_table: $+1.42 (+1.5% of cost)",
+          "spy_day: -0.92%"
+        ],
+        "ai_notes": null
+      },
       "ai_notes": null
     }
   ],
