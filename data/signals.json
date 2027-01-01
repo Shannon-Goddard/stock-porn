@@ -1,90 +1,310 @@
 {
   "topGainers": [
     {
-      "ticker": "TDTT",
-      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
+      "ticker": "RGTZ",
+      "name": "TIDAL TRUST II DEFIANCE DLY TRG",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.04,
-      "changePct": -0.17,
-      "changeDollar": -0.04,
-      "signal_first_appeared": "2027-01-01 01:02:58 UTC"
+      "price": 12.78,
+      "changePct": 10.36,
+      "changeDollar": 1.2,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     },
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "UCO",
+      "name": "PROSHARES TR II ULTA BLMBG 2017",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.81,
-      "changePct": -0.22,
-      "changeDollar": -0.11,
-      "signal_first_appeared": "2027-01-01 01:02:59 UTC"
+      "price": 47.44,
+      "changePct": 7.89,
+      "changeDollar": 3.47,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "PALL",
+      "name": "ABRDN PALLADIUM ETF TRUST PHYSICAL PALLADM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 17.13,
+      "changePct": 5.22,
+      "changeDollar": 0.85,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "TMV",
+      "name": "DIREXION SHARES ETF TRUST DAILY 20 YR TREA",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 48.43,
+      "changePct": 5.15,
+      "changeDollar": 2.37,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "PPLT",
+      "name": "ABRDN PLATINUM ETF TRUST PHYSCL PLATM SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 13.05,
+      "changePct": 5.07,
+      "changeDollar": 0.63,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "ERO",
+      "name": "ERO COPPER CORP COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 20.19,
+      "changePct": 4.99,
+      "changeDollar": 0.96,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "MUX",
+      "name": "MCEWEN INC. COM NEW",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.34,
+      "changePct": 4.23,
+      "changeDollar": 0.42,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "PICK",
+      "name": "iShares MSCI Global Metals & Mining Producers ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 50.42,
+      "changePct": 3.51,
+      "changeDollar": 1.71,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "SQQQ",
+      "name": "PROSHARES TR ULTRAPRO SHORT",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 41.38,
+      "changePct": 3.32,
+      "changeDollar": 1.33,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "WEN",
+      "name": "WENDYS CO COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.2,
+      "changePct": 3.03,
+      "changeDollar": 0.3,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     }
   ],
   "topLosers": [
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "ZSL",
+      "name": "PROSHARES TR II ULTRA SHORT SILV",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.81,
-      "changePct": -0.22,
-      "changeDollar": -0.11,
-      "signal_first_appeared": "2027-01-01 01:02:59 UTC"
+      "price": 48.75,
+      "changePct": -9.4,
+      "changeDollar": -5.06,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     },
     {
-      "ticker": "TDTT",
-      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
+      "ticker": "IONX",
+      "name": "TIDAL TRUST II DEF LON ION ETF",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.04,
-      "changePct": -0.17,
-      "changeDollar": -0.04,
-      "signal_first_appeared": "2027-01-01 01:02:58 UTC"
+      "price": 10.25,
+      "changePct": -8.81,
+      "changeDollar": -0.99,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "WOLF",
+      "name": "WOLFSPEED INC COMMON STOCK",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 25.8,
+      "changePct": -6.35,
+      "changeDollar": -1.75,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "JACK",
+      "name": "JACK IN THE BOX INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.12,
+      "changePct": -6.2,
+      "changeDollar": -1.0,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "NCLH",
+      "name": "NORWEGIAN CRUISE LINE HLDGS LT SHS",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 17.06,
+      "changePct": -5.06,
+      "changeDollar": -0.91,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "NAIL",
+      "name": "DIREXION SHARES ETF TRUST DAIL HO SUPP ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 20.28,
+      "changePct": -4.61,
+      "changeDollar": -0.98,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "LFST",
+      "name": "LIFESTANCE HEALTH GROUP INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 14.08,
+      "changePct": -4.54,
+      "changeDollar": -0.67,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "WRBY",
+      "name": "WARBY PARKER INC CL A COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 17.28,
+      "changePct": -4.42,
+      "changeDollar": -0.8,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "SNDG",
+      "name": "Leverage Shares 2X Long SNDK Daily ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.21,
+      "changePct": -4.4,
+      "changeDollar": -0.47,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "SYM",
+      "name": "SYMBOTIC INC CLASS A COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 30.72,
+      "changePct": -4.39,
+      "changeDollar": -1.41,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     }
   ],
   "dollarGainers": [
     {
-      "ticker": "TDTT",
-      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
+      "ticker": "UCO",
+      "name": "PROSHARES TR II ULTA BLMBG 2017",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.04,
-      "changePct": -0.17,
-      "changeDollar": -0.04,
-      "signal_first_appeared": "2027-01-01 01:02:58 UTC"
+      "price": 47.44,
+      "changePct": 7.89,
+      "changeDollar": 3.47,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     },
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "TMV",
+      "name": "DIREXION SHARES ETF TRUST DAILY 20 YR TREA",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.81,
-      "changePct": -0.22,
-      "changeDollar": -0.11,
-      "signal_first_appeared": "2027-01-01 01:02:59 UTC"
+      "price": 48.43,
+      "changePct": 5.15,
+      "changeDollar": 2.37,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "PICK",
+      "name": "iShares MSCI Global Metals & Mining Producers ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 50.42,
+      "changePct": 3.51,
+      "changeDollar": 1.71,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "SQQQ",
+      "name": "PROSHARES TR ULTRAPRO SHORT",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 41.38,
+      "changePct": 3.32,
+      "changeDollar": 1.33,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "RGTZ",
+      "name": "TIDAL TRUST II DEFIANCE DLY TRG",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 12.78,
+      "changePct": 10.36,
+      "changeDollar": 1.2,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     }
   ],
   "dollarLosers": [
     {
-      "ticker": "JMST",
-      "name": "J P MORGAN EXCHANGE TRADED FD ULTRA SHT MUNCPL",
+      "ticker": "ZSL",
+      "name": "PROSHARES TR II ULTRA SHORT SILV",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 50.81,
-      "changePct": -0.22,
-      "changeDollar": -0.11,
-      "signal_first_appeared": "2027-01-01 01:02:59 UTC"
+      "price": 48.75,
+      "changePct": -9.4,
+      "changeDollar": -5.06,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     },
     {
-      "ticker": "TDTT",
-      "name": "FLEXSHARES TR NRTRN TR IBOXX 3",
+      "ticker": "WOLF",
+      "name": "WOLFSPEED INC COMMON STOCK",
       "sector": "Unknown",
       "sector_etf": null,
-      "price": 23.04,
-      "changePct": -0.17,
-      "changeDollar": -0.04,
-      "signal_first_appeared": "2027-01-01 01:02:58 UTC"
+      "price": 25.8,
+      "changePct": -6.35,
+      "changeDollar": -1.75,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "SYM",
+      "name": "SYMBOTIC INC CLASS A COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 30.72,
+      "changePct": -4.39,
+      "changeDollar": -1.41,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
+    },
+    {
+      "ticker": "JACK",
+      "name": "JACK IN THE BOX INC COM",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 15.12,
+      "changePct": -6.2,
+      "changeDollar": -1.0,
+      "signal_first_appeared": "2027-01-01 20:47:34 UTC"
+    },
+    {
+      "ticker": "IONX",
+      "name": "TIDAL TRUST II DEF LON ION ETF",
+      "sector": "Unknown",
+      "sector_etf": null,
+      "price": 10.25,
+      "changePct": -8.81,
+      "changeDollar": -0.99,
+      "signal_first_appeared": "2027-01-01 20:47:35 UTC"
     }
   ]
 }
