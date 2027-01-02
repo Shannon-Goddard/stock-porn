@@ -1398,5 +1398,27 @@
     "subtitle": "USO closed at $136.3 on 2026-12-31, ranking dollar_gainer_1 with +4.60% ($+5.99). Strike $131.0 PUT exp 2027-01-06 (6DTE). IV at entry: 38.1%. Cost: $95.00. News scan: neutral \u2014 decision: sell. Sold at option value $0.7707 (stock open $136.17) at 2026-12-31 09:30:00-05:00. P&L: $-17.93. Left on table: $+1.42. Thesis did not play out. Gap: -0.10% (with_thesis). No single dominant factor.",
     "pnl": -17.93,
     "won": false
+  },
+  {
+    "id": 101,
+    "date": "2027-01-02",
+    "ticker": "FCX",
+    "type": "PUT",
+    "trade_id": 101,
+    "title": "FCX PUT \u2014 2027-01-02",
+    "youtube_id": null,
+    "images": [],
+    "published": true
+  },
+  {
+    "id": 102,
+    "date": "2027-01-02",
+    "ticker": "SCO",
+    "type": "CALL",
+    "trade_id": 102,
+    "title": "SCO CALL \u2014 2027-01-02",
+    "youtube_id": null,
+    "images": [],
+    "published": true
   }
 ]

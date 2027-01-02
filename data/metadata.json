@@ -19,41 +19,11 @@
     "non_optionable": 0
   },
   "paper_trade_entry": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "trades_entered": [
-      100
+      101,
+      102
     ],
-    "skipped": [
-      {
-        "ticker": "FTAI",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "ZSL",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "WOLF",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "AXTI",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      },
-      {
-        "ticker": "PRM",
-        "type": "CALL",
-        "rank": "dollar_loser_1",
-        "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
-      }
-    ]
+    "skipped": []
   }
 }

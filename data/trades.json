@@ -11655,6 +11655,102 @@
         "ai_notes": null
       },
       "ai_notes": null
+    },
+    {
+      "id": 101,
+      "status": "open",
+      "entry": {
+        "date": "2027-01-02",
+        "time": "15:55 PST",
+        "ticker": "FCX",
+        "name": "FREEPORT MCMORAN INC CL B",
+        "sector": "Unknown",
+        "type": "PUT",
+        "strike": 55.0,
+        "expiration": "2027-01-08",
+        "dte_at_entry": 6,
+        "T_at_entry": 0.016438,
+        "stock_price_at_entry": 56.3,
+        "premium": 0.93,
+        "cost": 93.0,
+        "bid": 0.79,
+        "spread": 0.14,
+        "iv_at_entry": 0.4849,
+        "otm_pct": 2.31,
+        "expected_move": {
+          "one_sigma_pct": 6.22,
+          "upper": 59.8,
+          "lower": 52.8,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_gainer_1",
+        "signal_pct": 12.53,
+        "signal_dollar": 6.27,
+        "signal_first_appeared": "2027-01-02 01:01:52 UTC",
+        "spy_change": -0.85,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.391,
+        "volume_ratio": 2.72,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "FCX PUT | $+6.27 (+12.53%) | dollar_gainer_1 | Strike $55.0 exp 2027-01-08 (6DTE) | IV 48.5% | SPY -0.85% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
+    },
+    {
+      "id": 102,
+      "status": "open",
+      "entry": {
+        "date": "2027-01-02",
+        "time": "15:55 PST",
+        "ticker": "SCO",
+        "name": "PROSHARES TR II ULSHT BLOOMB OIL",
+        "sector": "Unknown",
+        "type": "CALL",
+        "strike": 20.5,
+        "expiration": "2027-01-08",
+        "dte_at_entry": 6,
+        "T_at_entry": 0.016438,
+        "stock_price_at_entry": 20.34,
+        "premium": 0.8,
+        "cost": 80.0,
+        "bid": 0.45,
+        "spread": 0.35,
+        "iv_at_entry": 0.6231,
+        "otm_pct": 0.79,
+        "expected_move": {
+          "one_sigma_pct": 7.99,
+          "upper": 21.96,
+          "lower": 18.72,
+          "strike_position": "inside"
+        },
+        "signal_rank": "dollar_loser_1",
+        "signal_pct": -8.09,
+        "signal_dollar": -1.79,
+        "signal_first_appeared": "2027-01-02 01:01:53 UTC",
+        "spy_change": -0.85,
+        "macro_active": true,
+        "macro_keywords": [
+          "war"
+        ],
+        "iv_rank": 0.712,
+        "volume_ratio": 0.82,
+        "sector_etf": null,
+        "sector_etf_change": null,
+        "auto_note": "SCO CALL | $-1.79 (-8.09%) | dollar_loser_1 | Strike $20.5 exp 2027-01-08 (6DTE) | IV 62.3% | SPY -0.85% | MACRO: war"
+      },
+      "news_scan": null,
+      "exit": null,
+      "fomo": null,
+      "post_mortem": null,
+      "ai_notes": null
     }
   ],
   "entry_log": [
@@ -12973,6 +13069,14 @@
           "reason": "no qualifying contract (budget $100, 7d max expiry, OTM filter)"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "trades_entered": [
+        101,
+        102
+      ],
+      "skipped": []
     }
   ]
 }
